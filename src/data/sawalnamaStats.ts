@@ -1,0 +1,23 @@
+export const SAWALNAMA_COUNTS_BY_VOLUME: Record<number, number> = {
+  1: 194,
+  2: 204,
+  3: 796,
+  4: 145,
+  5: 457,
+  6: 459,
+  7: 464,
+  8: 933,
+  9: 719,
+  10: 593,
+  11: 787,
+  12: 697,
+  13: 586,
+  14: 777,
+  15: 177,
+  16: 623,
+  17: 850,
+  18: 442,
+  19: 17,
+  20: 253,
+};
+export const TOTAL_SAWALNAMA_COUNT = 10173;

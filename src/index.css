@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy-canvas: #061124;
+    --navy-surface: #0b1d3d;
+    --navy-elevated: #102852;
+    --navy-border: rgba(147, 197, 253, 0.16);
+    --gold-accent: #e5c158;
+    --font-nastaliq: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Alvi Nastaleeq', serif;
+    --font-quran: 'Amiri Quran', 'Amiri', serif;
+  }
+
+  html {
+    direction: rtl;
+    background-color: #061124;
+    color: #ffffff;
+    font-family: var(--font-nastaliq);
+    font-weight: 700;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #061124;
+    color: #ffffff;
+    font-family: var(--font-nastaliq);
+    font-weight: 700;
+    line-height: 2.35;
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+    font-weight: 700;
+  }
+}
+
+.font-nastaliq {
+  font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Alvi Nastaleeq', serif;
+  font-weight: 700;
+  line-height: 2.35;
+}
+
+.font-quran {
+  font-family: 'Amiri Quran', 'Amiri', serif;
+  font-weight: 700;
+  line-height: 2.3;
+  direction: rtl;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom dark navy scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061124;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #173466;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #234b8e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
