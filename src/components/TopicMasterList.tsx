@@ -1,5 +1,12 @@
 import React, { useMemo, useState } from 'react';
-import { ChevronLeft, Mic, Search } from 'lucide-react';
+import {
+  ChevronLeft,
+  FileDown,
+  FileText,
+  HelpCircle,
+  Mic,
+  Search,
+} from 'lucide-react';
 import { TopicMeta, TopicTabKey } from '../data/topicsManifest';
 import { TOTAL_SAWALNAMA_COUNT } from '../data/sawalnamaStats';
 import { TOTAL_SPEECHES_COUNT } from '../data/speechSeriesManifest';
@@ -10,6 +17,8 @@ interface TopicMasterListProps {
   onSelectTopic: (topicId: string, initialTab?: TopicTabKey) => void;
   onOpenTaqareer: () => void;
   onOpenSawalnama: () => void;
+  onOpenPdfBook: () => void;
+  onOpenTxtBook: () => void;
 }
 
 export const TopicMasterList: React.FC<TopicMasterListProps> = ({
@@ -17,6 +26,8 @@ export const TopicMasterList: React.FC<TopicMasterListProps> = ({
   onSelectTopic,
   onOpenTaqareer,
   onOpenSawalnama,
+  onOpenPdfBook,
+  onOpenTxtBook,
 }) => {
   const [topicFilterQuery, setTopicFilterQuery] = useState<string>('');
 
@@ -30,59 +41,79 @@ export const TopicMasterList: React.FC<TopicMasterListProps> = ({
     });
   }, [topics, topicFilterQuery]);
 
-  return (
-    <section
-      aria-label="مکمل موضوعاتی فہرست"
-      className="px-4 pb-8"
-    >
-      {/* Compact Action Strips: Ready-Made Speeches + Sawalnama */}
-      <div className="mb-4 space-y-2.5">
-        <button
-          type="button"
-          onClick={onOpenTaqareer}
-          className="group flex w-full min-h-[52px] cursor-pointer items-center justify-between gap-3 rounded-xl border border-[#E5C158]/50 bg-gradient-to-l from-[#143266] to-[#0C2044] px-4 py-3 text-right transition-colors hover:border-[#E5C158] hover:from-[#1A3F80]"
-        >
-          <div className="flex min-w-0 items-center gap-2.5">
-            <Mic className="h-4 w-4 shrink-0 text-[#E5C158]" aria-hidden="true" />
-            <div className="min-w-0">
-              <div className="text-xs sm:text-sm font-bold text-[#E5C158] truncate">
-                بنی بنائی تقاریر — {TOTAL_SPEECHES_COUNT.toLocaleString('en-US')} مکمل بیانات (۵۰ تا ۶۰ منٹ)
-              </div>
-              <div className="text-[11px] font-bold text-blue-100/85 truncate">
-                تمام آیات، احادیث، عقائد، مسائل، واقعات اور مشکل الفاظ کے (معنی) سمیت
-              </div>
-            </div>
-          </div>
-          <ChevronLeft
-            className="h-4 w-4 shrink-0 text-[#E5C158] transition-transform group-hover:-translate-x-1"
-            aria-hidden="true"
-          />
-        </button>
+  const equalFolders = [
+    {
+      id: 'taqareer',
+      title: 'بنی بنائی تقاریر',
+      meta: `${TOTAL_SPEECHES_COUNT.toLocaleString('en-US')} بیانات · ۵۰-۶۰ منٹ`,
+      icon: Mic,
+      onClick: onOpenTaqareer,
+    },
+    {
+      id: 'sawalnama',
+      title: 'شرعی سوالنامہ',
+      meta: `${TOTAL_SAWALNAMA_COUNT.toLocaleString('en-US')} سوالات و جوابات`,
+      icon: HelpCircle,
+      onClick: onOpenSawalnama,
+    },
+    {
+      id: 'pdfbook',
+      title: 'مکمل کتاب (PDF)',
+      meta: '۲۰ جلدیں · ۱,۲۸۱ صفحات',
+      icon: FileDown,
+      onClick: onOpenPdfBook,
+    },
+    {
+      id: 'txtbook',
+      title: 'مکمل کتاب (TXT)',
+      meta: 'آسان مطالعہ و ڈاؤنلوڈ',
+      icon: FileText,
+      onClick: onOpenTxtBook,
+    },
+  ];
 
-        <button
-          type="button"
-          onClick={onOpenSawalnama}
-          className="group flex w-full min-h-[48px] cursor-pointer items-center justify-between gap-3 rounded-xl border border-blue-200/20 bg-[#0B1D3D] px-4 py-2.5 text-right transition-colors hover:border-[#E5C158] hover:bg-[#102852]"
-        >
-          <div className="min-w-0">
-            <div className="text-xs sm:text-sm font-bold text-white group-hover:text-[#E5C158] truncate">
-              سوالنامہ — {TOTAL_SAWALNAMA_COUNT.toLocaleString('en-US')} شرعی سوالات و جوابات
-            </div>
-          </div>
-          <ChevronLeft
-            className="h-4 w-4 shrink-0 text-[#E5C158] transition-transform group-hover:-translate-x-1"
-            aria-hidden="true"
-          />
-        </button>
+  return (
+    <section aria-label="مکمل موضوعاتی فہرست" className="px-4 pb-8">
+      {/* Equal-Sized 2x2 Folder Grid for Mobile Display */}
+      <div className="mb-4 grid grid-cols-2 gap-2.5">
+        {equalFolders.map((folder) => {
+          const Icon = folder.icon;
+          return (
+            <button
+              key={folder.id}
+              type="button"
+              onClick={folder.onClick}
+              className="group relative flex h-[92px] w-full cursor-pointer flex-col justify-between overflow-hidden rounded-xl border border-[#E5C158]/35 bg-gradient-to-b from-[#0F264D] to-[#0A1B39] p-3 text-right shadow-sm transition-colors hover:border-[#E5C158] hover:from-[#143266] hover:to-[#0E234A]"
+            >
+              <div className="flex w-full items-center justify-between gap-2">
+                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#E5C158]/35 bg-[#061124]/90 text-[#E5C158]">
+                  <Icon className="h-4 w-4" aria-hidden="true" />
+                </span>
+                <ChevronLeft
+                  className="h-4 w-4 shrink-0 text-[#E5C158]/80 transition-transform group-hover:-translate-x-0.5 group-hover:text-[#E5C158]"
+                  aria-hidden="true"
+                />
+              </div>
+
+              <div className="min-w-0">
+                <div className="truncate text-xs sm:text-sm font-bold text-white group-hover:text-[#E5C158]">
+                  {folder.title}
+                </div>
+                <div className="truncate text-[11px] font-bold text-blue-100/80 tabular-nums">
+                  {folder.meta}
+                </div>
+              </div>
+            </button>
+          );
+        })}
       </div>
 
       {/* Topic Quick Filter & Count Header */}
       <div className="mb-3 flex items-center justify-between gap-2">
-        <h2 className="text-base font-bold text-white">
-          مکمل موضوعاتی فہرست
-        </h2>
+        <h2 className="text-base font-bold text-white">مکمل موضوعاتی فہرست</h2>
         <span className="text-xs font-bold text-[#E5C158] tabular-nums whitespace-nowrap">
-          {filteredTopics.length.toLocaleString('en-US')} از {topics.length.toLocaleString('en-US')} موضوعات
+          {filteredTopics.length.toLocaleString('en-US')} از{' '}
+          {topics.length.toLocaleString('en-US')} موضوعات
         </span>
       </div>
 
@@ -100,7 +131,7 @@ export const TopicMasterList: React.FC<TopicMasterListProps> = ({
         />
       </div>
 
-      {/* Top-to-Bottom Vertical List of All 125 Individual Topics (Zero Grouped Disciplines) */}
+      {/* Top-to-Bottom Vertical List of All 125 Individual Topics */}
       {filteredTopics.length === 0 ? (
         <div className="rounded-xl border border-blue-200/15 bg-[#0B1D3D] p-8 text-center">
           <p className="text-sm font-bold text-white">
@@ -121,7 +152,7 @@ export const TopicMasterList: React.FC<TopicMasterListProps> = ({
               key={topic.id}
               type="button"
               onClick={() => onSelectTopic(topic.id, 'overview')}
-              className="group flex w-full min-h-[60px] cursor-pointer items-center justify-between gap-3 px-4 py-3 text-right transition-colors hover:bg-[#102852] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#E5C158]"
+              className="group flex w-full min-h-[68px] cursor-pointer items-center justify-between gap-3 px-4 py-3 text-right transition-colors hover:bg-[#102852] focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#E5C158]"
             >
               <div className="min-w-0 flex-1">
                 <div className="flex items-baseline gap-2">

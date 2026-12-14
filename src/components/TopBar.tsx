@@ -31,8 +31,8 @@ export const TopBar: React.FC<TopBarProps> = ({
   onOpenBookmarks,
 }) => {
   return (
-    <header className="sticky top-0 z-40 border-b border-[#E5C158]/20 bg-[#061124]/95 backdrop-blur-md">
-      <div className="flex h-12 items-center justify-between gap-1.5 px-2.5 sm:px-4">
+    <header className="sticky top-0 z-40 border-b border-[#E5C158]/25 bg-[#061124]/95 backdrop-blur-md">
+      <div className="flex h-13 items-center justify-between gap-1.5 px-3">
         <button
           type="button"
           onClick={onNavigateHome}
@@ -45,10 +45,10 @@ export const TopBar: React.FC<TopBarProps> = ({
           type="button"
           onClick={onNavigateTxtBook}
           title="مکمل کتاب (20jildall.txt) پڑھیں یا ڈاؤنلوڈ کریں"
-          className={`cursor-pointer inline-flex min-h-[34px] items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border px-2 py-1 text-[11px] font-bold transition-colors ${
+          className={`cursor-pointer inline-flex h-8 items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border px-2 text-[11px] font-bold transition-colors ${
             activeSection === 'txtbook'
               ? 'border-[#E5C158] bg-[#143266] text-[#E5C158]'
-              : 'border-[#E5C158]/50 bg-[#0B1D3D] text-[#E5C158] hover:bg-[#102852] hover:border-[#E5C158]'
+              : 'border-[#E5C158]/45 bg-[#0B1D3D] text-[#E5C158] hover:bg-[#102852] hover:border-[#E5C158]'
           }`}
         >
           <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -61,22 +61,22 @@ export const TopBar: React.FC<TopBarProps> = ({
           <button
             type="button"
             onClick={onNavigateAbout}
-            className={`cursor-pointer inline-flex min-h-[36px] items-center gap-1 whitespace-nowrap px-1.5 text-[11px] sm:text-xs font-bold transition-colors ${
+            className={`cursor-pointer inline-flex h-8 items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border px-2 text-[11px] font-bold transition-colors ${
               activeSection === 'about'
-                ? 'text-[#E5C158] underline underline-offset-4'
-                : 'text-blue-100/85 hover:text-[#E5C158]'
+                ? 'border-[#E5C158] bg-[#143266] text-[#E5C158]'
+                : 'border-blue-200/20 bg-[#0B1D3D] text-blue-100 hover:border-[#E5C158]/60 hover:text-[#E5C158]'
             }`}
           >
-            <Info className="h-3.5 w-3.5" aria-hidden="true" />
+            <Info className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>تعارف</span>
           </button>
 
           <button
             type="button"
             onClick={onOpenBookmarks}
-            className="cursor-pointer inline-flex min-h-[36px] items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#E5C158]/45 bg-[#0B1D3D] px-2.5 py-1 text-[11px] sm:text-xs font-bold text-white transition-colors hover:bg-[#102852] hover:border-[#E5C158]"
+            className="cursor-pointer inline-flex h-8 items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#E5C158]/45 bg-[#0B1D3D] px-2 text-[11px] font-bold text-white transition-colors hover:bg-[#102852] hover:border-[#E5C158]"
           >
-            <Bookmark className="h-3.5 w-3.5 text-[#E5C158]" aria-hidden="true" />
+            <Bookmark className="h-3.5 w-3.5 text-[#E5C158] shrink-0" aria-hidden="true" />
             <span>محفوظ</span>
             {bookmarkCount > 0 && (
               <span className="tabular-nums text-[#E5C158]">({bookmarkCount})</span>

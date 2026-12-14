@@ -147,7 +147,7 @@ export default function App() {
               <section className="px-4 pt-5 pb-4">
                 <div className="rounded-2xl border border-[#E5C158]/30 bg-gradient-to-b from-[#0C2044] to-[#081733] px-4 py-5 text-center shadow-lg">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="w-[68px] shrink-0" aria-hidden="true" />
+                    <span className="w-[74px] shrink-0" aria-hidden="true" />
                     <h1 className="flex-1 text-center text-2xl sm:text-3xl font-bold text-[#E5C158] leading-[2.0] text-balance">
                       بہارِ شریعت ۲۰۲۷
                     </h1>
@@ -158,7 +158,7 @@ export default function App() {
                         window.scrollTo({ top: 0, behavior: 'smooth' });
                       }}
                       title="مکمل کتاب (20jildall.pdf) دیکھیں یا ڈاؤنلوڈ کریں"
-                      className="cursor-pointer shrink-0 inline-flex min-h-[38px] items-center gap-1 rounded-xl border border-[#E5C158]/60 bg-[#061124]/90 px-2.5 py-1.5 text-[11px] sm:text-xs font-bold text-[#E5C158] shadow-sm transition-colors hover:border-[#E5C158] hover:bg-[#143266]"
+                      className="cursor-pointer shrink-0 inline-flex h-8 items-center gap-1 rounded-lg border border-[#E5C158]/50 bg-[#0B1D3D] px-2.5 text-[11px] font-bold text-[#E5C158] transition-colors hover:border-[#E5C158] hover:bg-[#143266]"
                     >
                       <FileDown className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       <span>کتاب PDF</span>
@@ -209,6 +209,14 @@ export default function App() {
                 }}
                 onOpenSawalnama={() => {
                   setView('sawalnama');
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                onOpenPdfBook={() => {
+                  setView('pdfbook');
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                onOpenTxtBook={() => {
+                  setView('txtbook');
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
               />

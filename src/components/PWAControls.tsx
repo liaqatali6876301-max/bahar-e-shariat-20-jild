@@ -42,8 +42,8 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ compact = fa
         onClick={handleClick}
         className={
           compact
-            ? 'cursor-pointer inline-flex min-h-[38px] items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#E5C158]/50 bg-[#102852] px-2.5 py-1 text-[11px] font-bold text-[#E5C158] transition-colors hover:bg-[#173870]'
-            : 'cursor-pointer inline-flex min-h-[42px] items-center justify-center gap-2 rounded-xl border border-[#E5C158] bg-[#143266] px-4 py-2 text-xs sm:text-sm font-bold text-[#E5C158] shadow-md transition-colors hover:bg-[#1A3F80]'
+            ? 'cursor-pointer inline-flex h-8 items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#E5C158]/45 bg-[#102852] px-2 text-[11px] font-bold text-[#E5C158] transition-colors hover:bg-[#173870] hover:border-[#E5C158]'
+            : 'cursor-pointer inline-flex h-9 items-center justify-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border border-[#E5C158]/70 bg-[#143266] px-3 text-xs font-bold text-[#E5C158] transition-colors hover:bg-[#1A3F80]'
         }
       >
         <Download className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -124,57 +124,51 @@ export const OfflineAndInstallStrip: React.FC = () => {
 
   return (
     <section className="px-4 pb-3">
-      <div className="rounded-2xl border border-[#E5C158]/25 bg-[#081733] p-3.5 space-y-2.5">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2 text-xs font-bold text-white">
+      <div className="rounded-xl border border-[#E5C158]/25 bg-[#081733] px-3.5 py-2.5 space-y-2">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex min-w-0 items-center gap-2 text-xs font-bold text-white">
             {isComplete ? (
               <>
                 <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true" />
-                <span className="text-emerald-300">
-                  مکمل ایپ آف لائن دستیاب ہے ({cachedCount}/{totalChunks} حصے محفوظ)
+                <span className="truncate text-emerald-300">
+                  آف لائن دستیاب ({cachedCount}/{totalChunks})
                 </span>
               </>
             ) : (
               <>
                 <CloudDownload className="h-4 w-4 shrink-0 text-[#E5C158]" aria-hidden="true" />
-                <span>
-                  آف لائن استعمال: {cachedCount} از {totalChunks} حصے محفوظ
+                <span className="truncate">
+                  آف لائن محفوظ ({cachedCount}/{totalChunks})
                 </span>
               </>
             )}
           </div>
 
-          {!isInstalled && <PWAInstallButton />}
-        </div>
-
-        {!isComplete && (
-          <>
-            <div className="h-1.5 w-full overflow-hidden rounded-full bg-[#040D1E]">
-              <div
-                className="h-full bg-[#E5C158] transition-all duration-300"
-                style={{ width: `${percent}%` }}
-              />
-            </div>
-
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="text-[11px] font-bold text-blue-100/80 leading-[1.9]">
-                بغیر انٹرنیٹ تمام ۱۲۵ موضوعات، تقاریر اور سوالنامہ چلانے کے لیے محفوظ کریں۔
-              </p>
+          <div className="flex items-center gap-1.5 shrink-0">
+            {!isComplete && (
               <button
                 type="button"
                 disabled={isSyncing || !isOnline}
                 onClick={syncAllChunks}
-                className="cursor-pointer inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-[#E5C158]/70 bg-[#102852] px-3 py-1 text-xs font-bold text-[#E5C158] hover:bg-[#173870] disabled:cursor-not-allowed disabled:opacity-55 whitespace-nowrap"
+                className="cursor-pointer inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#E5C158]/60 bg-[#102852] px-2.5 text-xs font-bold text-[#E5C158] hover:bg-[#173870] disabled:cursor-not-allowed disabled:opacity-55 whitespace-nowrap"
               >
                 <CloudDownload className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>
-                  {isSyncing
-                    ? `محفوظ ہو رہا ہے (${cachedCount}/${totalChunks})...`
-                    : 'مکمل کتاب آف لائن محفوظ کریں'}
+                  {isSyncing ? `${cachedCount}/${totalChunks}` : 'آف لائن محفوظ'}
                 </span>
               </button>
-            </div>
-          </>
+            )}
+            {!isInstalled && <PWAInstallButton />}
+          </div>
+        </div>
+
+        {!isComplete && (
+          <div className="h-1.5 w-full overflow-hidden rounded-full bg-[#040D1E]">
+            <div
+              className="h-full bg-[#E5C158] transition-all duration-300"
+              style={{ width: `${percent}%` }}
+            />
+          </div>
         )}
 
         {error && (
