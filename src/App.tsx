@@ -13,6 +13,7 @@ import { SawalnamaView } from './components/SawalnamaView';
 import { SearchResultsView } from './components/SearchResultsView';
 import { BookmarksDrawer } from './components/BookmarksDrawer';
 import { AboutBookView } from './components/AboutBookView';
+import { OfflineAndInstallStrip, OfflineIndicator } from './components/PWAControls';
 
 const BOOKMARKS_STORAGE_KEY = 'bahar_shariat_topic_bookmarks_v2';
 
@@ -180,6 +181,8 @@ export default function App() {
                 </div>
               </section>
 
+              <OfflineAndInstallStrip />
+
               {/* Top-to-Bottom List of All 125 Standalone Topics */}
               <TopicMasterList
                 topics={ALL_TOPICS}
@@ -313,6 +316,8 @@ export default function App() {
           onRemoveBookmark={handleRemoveBookmark}
           onOpenBookmark={(topicId, tab) => handleOpenTopic(topicId, tab)}
         />
+
+        <OfflineIndicator />
       </div>
     </div>
   );

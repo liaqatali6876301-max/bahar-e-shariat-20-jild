@@ -8,6 +8,7 @@ import {
   Mic,
   Search,
 } from 'lucide-react';
+import { PWAInstallButton } from './PWAControls';
 
 interface TopBarProps {
   activeSection: 'home' | 'tashreeh' | 'taqareer' | 'sawalnama' | 'search' | 'about';
@@ -30,7 +31,7 @@ export const TopBar: React.FC<TopBarProps> = ({
 }) => {
   return (
     <header className="sticky top-0 z-40 border-b border-[#E5C158]/20 bg-[#061124]/95 backdrop-blur-md">
-      <div className="flex h-12 items-center justify-between gap-3 px-4">
+      <div className="flex h-12 items-center justify-between gap-2 px-4">
         <button
           type="button"
           onClick={onNavigateHome}
@@ -39,7 +40,9 @@ export const TopBar: React.FC<TopBarProps> = ({
           بہارِ شریعت ۲۰۲۷
         </button>
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-2 shrink-0">
+          <PWAInstallButton compact />
+
           <button
             type="button"
             onClick={onNavigateAbout}
