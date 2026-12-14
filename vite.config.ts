@@ -75,7 +75,7 @@ export default defineConfig(() => {
               },
             },
             {
-              urlPattern: /^\/data\/.*\.json$/i,
+              urlPattern: /^\/data\/.*\.(json|txt|pdf)$/i,
               handler: 'CacheFirst',
               options: {
                 cacheName: 'bahar-extra-data-v1',

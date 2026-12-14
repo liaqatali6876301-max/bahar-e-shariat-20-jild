@@ -2,6 +2,7 @@ import React from 'react';
 import {
   Bookmark,
   BookOpen,
+  FileText,
   HelpCircle,
   Info,
   Mic,
@@ -10,9 +11,10 @@ import {
 import { PWAInstallButton } from './PWAControls';
 
 interface TopBarProps {
-  activeSection: 'home' | 'taqareer' | 'sawalnama' | 'search' | 'about';
+  activeSection: 'home' | 'txtbook' | 'taqareer' | 'sawalnama' | 'search' | 'about';
   bookmarkCount: number;
   onNavigateHome: () => void;
+  onNavigateTxtBook: () => void;
   onNavigateTaqareer: () => void;
   onNavigateSawalnama: () => void;
   onNavigateSearch: () => void;
@@ -24,27 +26,42 @@ export const TopBar: React.FC<TopBarProps> = ({
   activeSection,
   bookmarkCount,
   onNavigateHome,
+  onNavigateTxtBook,
   onNavigateAbout,
   onOpenBookmarks,
 }) => {
   return (
     <header className="sticky top-0 z-40 border-b border-[#E5C158]/20 bg-[#061124]/95 backdrop-blur-md">
-      <div className="flex h-12 items-center justify-between gap-2 px-4">
+      <div className="flex h-12 items-center justify-between gap-1.5 px-2.5 sm:px-4">
         <button
           type="button"
           onClick={onNavigateHome}
-          className="cursor-pointer whitespace-nowrap shrink-0 text-lg font-bold text-white transition-colors hover:text-[#E5C158] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C158]"
+          className="cursor-pointer whitespace-nowrap shrink-0 text-base sm:text-lg font-bold text-white transition-colors hover:text-[#E5C158] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5C158]"
         >
           بہارِ شریعت ۲۰۲۷
         </button>
 
-        <div className="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          onClick={onNavigateTxtBook}
+          title="مکمل کتاب (20jildall.txt) پڑھیں یا ڈاؤنلوڈ کریں"
+          className={`cursor-pointer inline-flex min-h-[34px] items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border px-2 py-1 text-[11px] font-bold transition-colors ${
+            activeSection === 'txtbook'
+              ? 'border-[#E5C158] bg-[#143266] text-[#E5C158]'
+              : 'border-[#E5C158]/50 bg-[#0B1D3D] text-[#E5C158] hover:bg-[#102852] hover:border-[#E5C158]'
+          }`}
+        >
+          <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+          <span>کتاب TXT</span>
+        </button>
+
+        <div className="flex items-center gap-1.5 shrink-0">
           <PWAInstallButton compact />
 
           <button
             type="button"
             onClick={onNavigateAbout}
-            className={`cursor-pointer inline-flex min-h-[38px] items-center gap-1 whitespace-nowrap px-2 text-xs font-bold transition-colors ${
+            className={`cursor-pointer inline-flex min-h-[36px] items-center gap-1 whitespace-nowrap px-1.5 text-[11px] sm:text-xs font-bold transition-colors ${
               activeSection === 'about'
                 ? 'text-[#E5C158] underline underline-offset-4'
                 : 'text-blue-100/85 hover:text-[#E5C158]'
@@ -57,7 +74,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           <button
             type="button"
             onClick={onOpenBookmarks}
-            className="cursor-pointer inline-flex min-h-[38px] items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border border-[#E5C158]/45 bg-[#0B1D3D] px-3 py-1.5 text-xs font-bold text-white transition-colors hover:bg-[#102852] hover:border-[#E5C158]"
+            className="cursor-pointer inline-flex min-h-[36px] items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#E5C158]/45 bg-[#0B1D3D] px-2.5 py-1 text-[11px] sm:text-xs font-bold text-white transition-colors hover:bg-[#102852] hover:border-[#E5C158]"
           >
             <Bookmark className="h-3.5 w-3.5 text-[#E5C158]" aria-hidden="true" />
             <span>محفوظ</span>
@@ -72,7 +89,7 @@ export const TopBar: React.FC<TopBarProps> = ({
 };
 
 interface MobileBottomNavProps {
-  activeSection: 'home' | 'taqareer' | 'sawalnama' | 'search' | 'about';
+  activeSection: 'home' | 'txtbook' | 'taqareer' | 'sawalnama' | 'search' | 'about';
   onNavigateHome: () => void;
   onNavigateTaqareer: () => void;
   onNavigateSawalnama: () => void;
