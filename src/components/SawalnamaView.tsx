@@ -17,6 +17,7 @@ import {
 } from '../data/topicsManifest';
 import { getCachedTopicChunk, loadTopicChunk } from '../data/topicLoader';
 import { evaluateUrduMatch, normalizeUrdu, parseUrduQuery } from '../data/urduSearch';
+import { annotateDifficultWords } from '../data/glossaryAnnotator';
 import { BookmarkItem } from './TopicDetailView';
 
 interface SawalnamaViewProps {
@@ -185,7 +186,7 @@ export const SawalnamaView: React.FC<SawalnamaViewProps> = ({
   );
 
   const handleCopy = (item: SawalnamaEntry) => {
-    const text = `سوال: ${item.question}\nجواب: ${item.answer}\n(${item.reference})`;
+    const text = `سوال: ${annotateDifficultWords(item.question)}\nجواب: ${annotateDifficultWords(item.answer)}\n(${item.reference})`;
     if (navigator.clipboard) {
       navigator.clipboard.writeText(text).catch(() => {});
     }
@@ -439,7 +440,7 @@ export const SawalnamaView: React.FC<SawalnamaViewProps> = ({
                 {/* Question */}
                 <h2 className="mt-4 text-lg sm:text-xl font-bold text-white leading-[2.35]">
                   <span className="text-[#E5C158] ml-2">سوال:</span>
-                  {item.question}
+                  {annotateDifficultWords(item.question)}
                 </h2>
 
                 {/* Answer */}
@@ -447,7 +448,7 @@ export const SawalnamaView: React.FC<SawalnamaViewProps> = ({
                   <div className="mt-4 rounded-xl border border-[#E5C158]/25 bg-[#102852]/75 px-5 py-4">
                     <p className="text-base sm:text-lg font-bold text-white leading-[2.4]">
                       <span className="text-[#E5C158] ml-2">جواب:</span>
-                      {item.answer}
+                      {annotateDifficultWords(item.answer)}
                     </p>
                     <p className="mt-2 text-xs font-bold text-blue-200/80">
                       حوالہ: {item.reference}

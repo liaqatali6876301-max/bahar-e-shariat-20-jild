@@ -13,6 +13,7 @@ import {
   normalizeUrdu,
   parseUrduQuery,
 } from '../data/urduSearch';
+import { annotateDifficultWords } from '../data/glossaryAnnotator';
 
 interface SearchResult {
   id: string;
@@ -445,10 +446,10 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
                   </span>
                 </div>
                 <h3 className="mt-2.5 text-base sm:text-lg font-bold text-white group-hover:text-[#E5C158] leading-[2.25]">
-                  {item.title}
+                  {annotateDifficultWords(item.title)}
                 </h3>
                 <p className="mt-2 text-sm sm:text-base font-bold text-blue-100/95 leading-[2.4]">
-                  {item.snippet}
+                  {annotateDifficultWords(item.snippet)}
                 </p>
                 <p className="mt-2.5 text-xs font-bold text-blue-200/75">
                   {item.reference}

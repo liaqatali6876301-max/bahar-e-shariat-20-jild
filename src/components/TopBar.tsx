@@ -4,17 +4,15 @@ import {
   BookOpen,
   HelpCircle,
   Info,
-  Lightbulb,
   Mic,
   Search,
 } from 'lucide-react';
 import { PWAInstallButton } from './PWAControls';
 
 interface TopBarProps {
-  activeSection: 'home' | 'tashreeh' | 'taqareer' | 'sawalnama' | 'search' | 'about';
+  activeSection: 'home' | 'taqareer' | 'sawalnama' | 'search' | 'about';
   bookmarkCount: number;
   onNavigateHome: () => void;
-  onNavigateTashreeh: () => void;
   onNavigateTaqareer: () => void;
   onNavigateSawalnama: () => void;
   onNavigateSearch: () => void;
@@ -74,9 +72,8 @@ export const TopBar: React.FC<TopBarProps> = ({
 };
 
 interface MobileBottomNavProps {
-  activeSection: 'home' | 'tashreeh' | 'taqareer' | 'sawalnama' | 'search' | 'about';
+  activeSection: 'home' | 'taqareer' | 'sawalnama' | 'search' | 'about';
   onNavigateHome: () => void;
-  onNavigateTashreeh: () => void;
   onNavigateTaqareer: () => void;
   onNavigateSawalnama: () => void;
   onNavigateSearch: () => void;
@@ -85,7 +82,6 @@ interface MobileBottomNavProps {
 export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
   activeSection,
   onNavigateHome,
-  onNavigateTashreeh,
   onNavigateTaqareer,
   onNavigateSawalnama,
   onNavigateSearch,
@@ -95,7 +91,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
       aria-label="موبائل نیویگیشن"
       className="fixed bottom-0 inset-x-0 z-40 mx-auto max-w-lg border-t border-[#E5C158]/25 bg-[#061124]/95 backdrop-blur-md"
     >
-      <div className="grid h-14 grid-cols-5 items-center">
+      <div className="grid h-14 grid-cols-4 items-center">
         <button
           type="button"
           onClick={onNavigateHome}
@@ -105,17 +101,6 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
         >
           <BookOpen className="h-4 w-4" aria-hidden="true" />
           <span className="whitespace-nowrap">موضوعات</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={onNavigateTashreeh}
-          className={`cursor-pointer flex h-full flex-col items-center justify-center gap-0.5 text-[10px] font-bold transition-colors ${
-            activeSection === 'tashreeh' ? 'text-[#E5C158]' : 'text-blue-100/80 hover:text-white'
-          }`}
-        >
-          <Lightbulb className="h-4 w-4" aria-hidden="true" />
-          <span className="whitespace-nowrap">تشریح</span>
         </button>
 
         <button

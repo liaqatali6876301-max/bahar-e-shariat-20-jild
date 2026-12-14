@@ -18,7 +18,8 @@ import {
 import { getCachedTopicData, loadTopicData } from '../data/topicLoader';
 import { normalizeUrdu } from '../data/urduSearch';
 import { SpeechManuscript } from './TaqareerView';
-import { TashreehBox } from './TashreehView';
+import { TOPIC_SPEECH_COUNTS } from '../data/speechSeriesManifest';
+import { annotateDifficultWords } from '../data/glossaryAnnotator';
 
 export interface BookmarkItem {
   id: string;
@@ -144,7 +145,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
       case 'fulltext':
         return topic.counts.pages;
       case 'speech':
-        return 1;
+        return TOPIC_SPEECH_COUNTS[topic.id] ?? 1;
       case 'overview':
         return (
           topic.counts.ayat +
@@ -447,11 +448,9 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
             }`}
           >
             <span>{TOPIC_TAB_LABELS[tab]}</span>
-            {tab !== 'speech' && (
-              <span className="tabular-nums opacity-85">
-                ({countForTab(tab).toLocaleString('en-US')})
-              </span>
-            )}
+            <span className="tabular-nums opacity-85">
+              ({countForTab(tab).toLocaleString('en-US')})
+            </span>
           </button>
         ))}
       </div>
@@ -540,16 +539,16 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                           a.id,
                           'ayat',
                           a.surahRef,
-                          a.translation,
+                          annotateDifficultWords(a.translation),
                           a.sourcePage,
-                          `${a.surahRef}\n${a.arabic}\n${a.translation}\n(${a.sourcePage})`
+                          `${a.surahRef}\n${a.arabic}\n${annotateDifficultWords(a.translation)}\n(${a.sourcePage})`
                         )}
                       </div>
                       <p className="mt-3 text-lg sm:text-xl font-bold text-[#E5C158] leading-[2.3]">
                         {a.arabic}
                       </p>
                       <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                        {a.translation}
+                        {annotateDifficultWords(a.translation)}
                       </p>
                       <p className="mt-2 text-xs font-bold text-blue-200/75">
                         {a.sourcePage}
@@ -593,9 +592,9 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                           h.id,
                           'ahadith',
                           h.title,
-                          h.text,
+                          annotateDifficultWords(h.text),
                           h.narratorAndSource,
-                          `${h.title}\n${h.arabic ?? ''}\n${h.text}\n(${h.narratorAndSource})`
+                          `${h.title}\n${h.arabic ?? ''}\n${annotateDifficultWords(h.text)}\n(${h.narratorAndSource})`
                         )}
                       </div>
                       {h.arabic && (
@@ -604,7 +603,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                         </p>
                       )}
                       <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                        {h.text}
+                        {annotateDifficultWords(h.text)}
                       </p>
                       <p className="mt-2 text-xs font-bold text-blue-200/75">
                         {h.narratorAndSource}
@@ -648,15 +647,14 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                           c.id,
                           'aqaid',
                           c.title,
-                          c.text,
+                          annotateDifficultWords(c.text),
                           c.reference,
-                          `${c.title}\n${c.text}\n(${c.reference})`
+                          `${c.title}\n${annotateDifficultWords(c.text)}\n(${c.reference})`
                         )}
                       </div>
                       <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                        {c.text}
+                        {annotateDifficultWords(c.text)}
                       </p>
-                      <TashreehBox title={c.title} text={c.text} kind="aqeedah" />
                       <p className="mt-2 text-xs font-bold text-blue-200/75">
                         {c.reference}
                       </p>
@@ -699,15 +697,14 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                           m.id,
                           'masail',
                           m.title,
-                          m.text,
+                          annotateDifficultWords(m.text),
                           m.reference,
-                          `${m.title}\n${m.text}\n(${m.reference})`
+                          `${m.title}\n${annotateDifficultWords(m.text)}\n(${m.reference})`
                         )}
                       </div>
                       <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                        {m.text}
+                        {annotateDifficultWords(m.text)}
                       </p>
-                      <TashreehBox title={m.title} text={m.text} kind="masalah" />
                       <p className="mt-2 text-xs font-bold text-blue-200/75">
                         {m.reference}
                       </p>
@@ -750,16 +747,16 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                           w.id,
                           'waqiat',
                           w.title,
-                          w.narrative,
+                          annotateDifficultWords(w.narrative),
                           w.reference,
-                          `${w.title}\n${w.narrative}\n${w.lesson}\n(${w.reference})`
+                          `${w.title}\n${annotateDifficultWords(w.narrative)}\n${annotateDifficultWords(w.lesson)}\n(${w.reference})`
                         )}
                       </div>
                       <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                        {w.narrative}
+                        {annotateDifficultWords(w.narrative)}
                       </p>
                       <p className="mt-2 text-sm font-bold text-blue-100/90 leading-[2.3]">
-                        حاصلِ سبق: {w.lesson}
+                        حاصلِ سبق: {annotateDifficultWords(w.lesson)}
                       </p>
                       <p className="mt-2 text-xs font-bold text-blue-200/75">
                         {w.reference}
@@ -824,19 +821,19 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                             a.id,
                             'ayat',
                             a.surahRef,
-                            a.translation,
+                            annotateDifficultWords(a.translation),
                             a.sourcePage,
-                            `${a.surahRef}\n${a.arabic}\n${a.translation}\n(${a.sourcePage})`
+                            `${a.surahRef}\n${a.arabic}\n${annotateDifficultWords(a.translation)}\n(${a.sourcePage})`
                           )}
                         </div>
                         <p className="mt-3 text-lg sm:text-xl font-bold text-[#E5C158] leading-[2.3]">
                           {a.arabic}
                         </p>
                         <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                          {a.translation}
+                          {annotateDifficultWords(a.translation)}
                         </p>
                         <p className="mt-2 text-xs sm:text-sm font-bold text-blue-100/80">
-                          {a.context} · {a.sourcePage}
+                          {annotateDifficultWords(a.context)} · {a.sourcePage}
                         </p>
                       </article>
                     ))}
@@ -870,9 +867,9 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                             h.id,
                             'ahadith',
                             h.title,
-                            h.text,
+                            annotateDifficultWords(h.text),
                             h.narratorAndSource,
-                            `${h.title}\n${h.arabic ?? ''}\n${h.text}\n(${h.narratorAndSource})`
+                            `${h.title}\n${h.arabic ?? ''}\n${annotateDifficultWords(h.text)}\n(${h.narratorAndSource})`
                           )}
                         </div>
                         {h.arabic && (
@@ -881,7 +878,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                           </p>
                         )}
                         <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                          {h.text}
+                          {annotateDifficultWords(h.text)}
                         </p>
                         <p className="mt-2 text-xs font-bold text-blue-200/75">
                           {h.narratorAndSource}
@@ -918,15 +915,14 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                             c.id,
                             'aqaid',
                             c.title,
-                            c.text,
+                            annotateDifficultWords(c.text),
                             c.reference,
-                            `${c.title}\n${c.text}\n(${c.reference})`
+                            `${c.title}\n${annotateDifficultWords(c.text)}\n(${c.reference})`
                           )}
                         </div>
                         <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                          {c.text}
+                          {annotateDifficultWords(c.text)}
                         </p>
-                        <TashreehBox title={c.title} text={c.text} kind="aqeedah" />
                         <p className="mt-2 text-xs font-bold text-blue-200/75">
                           {c.reference}
                         </p>
@@ -962,15 +958,14 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                             m.id,
                             'masail',
                             m.title,
-                            m.text,
+                            annotateDifficultWords(m.text),
                             m.reference,
-                            `${m.title}\n${m.text}\n(${m.reference})`
+                            `${m.title}\n${annotateDifficultWords(m.text)}\n(${m.reference})`
                           )}
                         </div>
                         <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                          {m.text}
+                          {annotateDifficultWords(m.text)}
                         </p>
-                        <TashreehBox title={m.title} text={m.text} kind="masalah" />
                         <p className="mt-2 text-xs font-bold text-blue-200/75">
                           {m.reference}
                         </p>
@@ -1006,16 +1001,16 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                             w.id,
                             'waqiat',
                             w.title,
-                            w.narrative,
+                            annotateDifficultWords(w.narrative),
                             w.reference,
-                            `${w.title}\n${w.narrative}\n${w.lesson}\n(${w.reference})`
+                            `${w.title}\n${annotateDifficultWords(w.narrative)}\n${annotateDifficultWords(w.lesson)}\n(${w.reference})`
                           )}
                         </div>
                         <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                          {w.narrative}
+                          {annotateDifficultWords(w.narrative)}
                         </p>
                         <p className="mt-2 text-sm font-bold text-blue-100/90 leading-[2.3]">
-                          حاصلِ سبق: {w.lesson}
+                          حاصلِ سبق: {annotateDifficultWords(w.lesson)}
                         </p>
                         <p className="mt-2 text-xs font-bold text-blue-200/75">
                           {w.reference}
@@ -1051,17 +1046,17 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                           {renderItemActions(
                             sq.id,
                             'sawalnama',
-                            sq.question,
-                            sq.answer,
+                            annotateDifficultWords(sq.question),
+                            annotateDifficultWords(sq.answer),
                             sq.reference,
-                            `سوال: ${sq.question}\nجواب: ${sq.answer}\n(${sq.reference})`
+                            `سوال: ${annotateDifficultWords(sq.question)}\nجواب: ${annotateDifficultWords(sq.answer)}\n(${sq.reference})`
                           )}
                         </div>
                         <h3 className="mt-2 text-base sm:text-lg font-bold text-[#E5C158] leading-[2.3]">
-                          سوال: {sq.question}
+                          سوال: {annotateDifficultWords(sq.question)}
                         </h3>
                         <p className="mt-2 text-base font-bold text-white leading-[2.4]">
-                          جواب: {sq.answer}
+                          جواب: {annotateDifficultWords(sq.answer)}
                         </p>
                         <p className="mt-2 text-xs font-bold text-blue-200/75">
                           {sq.reference}
@@ -1126,7 +1121,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                         key={idx}
                         className="text-base sm:text-lg font-bold text-white leading-[2.6] text-right"
                       >
-                        {para}
+                        {annotateDifficultWords(para)}
                       </p>
                     ))}
                   </div>

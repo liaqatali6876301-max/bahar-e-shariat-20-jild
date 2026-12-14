@@ -7,7 +7,6 @@ import {
 import { MobileBottomNav, TopBar } from './components/TopBar';
 import { TopicMasterList } from './components/TopicMasterList';
 import { BookmarkItem, TopicDetailView } from './components/TopicDetailView';
-import { TashreehView } from './components/TashreehView';
 import { TaqareerView } from './components/TaqareerView';
 import { SawalnamaView } from './components/SawalnamaView';
 import { SearchResultsView } from './components/SearchResultsView';
@@ -19,7 +18,7 @@ const BOOKMARKS_STORAGE_KEY = 'bahar_shariat_topic_bookmarks_v2';
 
 export default function App() {
   const [view, setView] = useState<
-    'home' | 'tashreeh' | 'taqareer' | 'sawalnama' | 'topic' | 'search' | 'about'
+    'home' | 'taqareer' | 'sawalnama' | 'topic' | 'search' | 'about'
   >('home');
   const [selectedTopicId, setSelectedTopicId] = useState<string>(ALL_TOPICS[0].id);
   const [selectedTab, setSelectedTab] = useState<TopicTabKey>('overview');
@@ -92,10 +91,8 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const activeNavSection: 'home' | 'tashreeh' | 'taqareer' | 'sawalnama' | 'search' | 'about' =
-    view === 'tashreeh'
-      ? 'tashreeh'
-      : view === 'taqareer'
+  const activeNavSection: 'home' | 'taqareer' | 'sawalnama' | 'search' | 'about' =
+    view === 'taqareer'
       ? 'taqareer'
       : view === 'sawalnama'
       ? 'sawalnama'
@@ -114,10 +111,6 @@ export default function App() {
           bookmarkCount={bookmarks.length}
           onNavigateHome={() => {
             setView('home');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }}
-          onNavigateTashreeh={() => {
-            setView('tashreeh');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
           onNavigateTaqareer={() => {
@@ -187,10 +180,6 @@ export default function App() {
               <TopicMasterList
                 topics={ALL_TOPICS}
                 onSelectTopic={(topicId, tab) => handleOpenTopic(topicId, tab)}
-                onOpenTashreeh={() => {
-                  setView('tashreeh');
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
-                }}
                 onOpenTaqareer={() => {
                   setView('taqareer');
                   window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -201,19 +190,6 @@ export default function App() {
                 }}
               />
             </>
-          )}
-
-          {view === 'tashreeh' && (
-            <TashreehView
-              topics={ALL_TOPICS}
-              bookmarkedIds={bookmarkedIds}
-              onToggleBookmark={handleToggleBookmark}
-              onOpenTopicTab={(topicId, tab) => handleOpenTopic(topicId, tab)}
-              onBackHome={() => {
-                setView('home');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-            />
           )}
 
           {view === 'taqareer' && (
@@ -289,10 +265,6 @@ export default function App() {
           activeSection={activeNavSection}
           onNavigateHome={() => {
             setView('home');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }}
-          onNavigateTashreeh={() => {
-            setView('tashreeh');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
           onNavigateTaqareer={() => {

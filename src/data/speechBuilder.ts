@@ -1,5 +1,5 @@
 import { TopicFullData, TopicMeta } from './topicsManifest';
-import { TashreehResult, explainAqeedahOrMasalah } from './tashreehEngine';
+import { annotateDifficultWords } from './glossaryAnnotator';
 import {
   HADITH_INTRO_ARABIC_EXACT,
   KHUTBAH_ARABIC_EXACT,
@@ -7,12 +7,22 @@ import {
   TOPIC_SPEECH_OPENINGS,
 } from './speechOpenings';
 
+export type ShariahRulingTag =
+  | 'فرض و واجب'
+  | 'سنت، مستحب و بھلائی'
+  | 'حلال و جائز'
+  | 'مکروہ و ناپسندیدہ'
+  | 'مفسد و باطل'
+  | 'حرام، ناجائز و ممنوع (بُرا عمل)'
+  | 'بنیادی عقیدہ'
+  | 'عبرت و نصیحت';
+
 export interface SpeechBlock {
   kind: 'paragraph' | 'ayah' | 'hadith' | 'aqeedah' | 'masalah' | 'waqiah' | 'quote';
   heading?: string;
+  rulingTag?: ShariahRulingTag;
   arabic?: string;
   body: string;
-  tashreeh?: TashreehResult;
   extra?: string;
   source?: string;
 }
@@ -24,9 +34,21 @@ export interface SpeechSection {
   blocks: SpeechBlock[];
 }
 
+export interface SpeechRulingBreakdown {
+  wajibat: number;
+  sunnatBhalai: number;
+  halalJaiz: number;
+  makrohat: number;
+  mufsidaat: number;
+  haramMamnooaat: number;
+}
+
 export interface PreparedSpeech {
+  speechId: string;
   topicId: string;
-  order: number;
+  topicOrder: number;
+  partNumber: number;
+  totalParts: number;
   title: string;
   khutbahArabic: string;
   openingAyah: {
@@ -45,17 +67,31 @@ export interface PreparedSpeech {
   salutation: string;
   openingText: string;
   sections: SpeechSection[];
+  rulingBreakdown: SpeechRulingBreakdown;
   closingSummary: string;
   closingDua: string;
   estimatedMinutes: number;
   wordCount: number;
+  itemCounts: {
+    ayat: number;
+    ahadith: number;
+    aqaid: number;
+    masail: number;
+    waqiat: number;
+  };
 }
 
 function cleanBookText(input: string): string {
   return input
     .replace(/اس\s*جلد\s*میں/g, 'اس باب میں')
-    .replace(/جلد\s*(اول|دوم|سوم|چہارم|پنجم|ششم|ہفتم|ہشتم|نہم|دہم|یازدہم|دوازدہم|سیزدہم|چہار\s*دہم|پانزدہم|شانزدہم|ہفدہم|ہشتدہم|نوزدہم|بیستم|\d+|[۰-۹]+)\s*[،:\-–—]?\s*/g, '')
-    .replace(/حصہ\s*(اول|دوم|سوم|چہارم|پنجم|ششم|ہفتم|ہشتم|نہم|دہم|\d+|[۰-۹]+)\s*[،:\-–—]?\s*/g, '')
+    .replace(
+      /جلد\s*(اول|دوم|سوم|چہارم|پنجم|ششم|ہفتم|ہشتم|نہم|دہم|یازدہم|دوازدہم|سیزدہم|چہار\s*دہم|پانزدہم|شانزدہم|ہفدہم|ہشتدہم|نوزدہم|بیستم|\d+|[۰-۹]+)\s*[،:\-–—]?\s*/g,
+      ''
+    )
+    .replace(
+      /حصہ\s*(اول|دوم|سوم|چہارم|پنجم|ششم|ہفتم|ہشتم|نہم|دہم|\d+|[۰-۹]+)\s*[،:\-–—]?\s*/g,
+      ''
+    )
     .replace(/\s{2,}/g, ' ')
     .trim();
 }
@@ -66,31 +102,34 @@ function isEditorialNoise(text: string): boolean {
   );
 }
 
-function stripLeadingTopicHeader(para: string): string {
-  return para.replace(/^\s*(?:باب|فصل|مسئلہ|عقیدہ)\s*[:：\-]?\s*/, '').trim();
+function countWords(s?: string): number {
+  if (!s) return 0;
+  return s.trim().split(/\s+/).filter(Boolean).length;
 }
 
-function extractMatchingParagraphs(
-  data: TopicFullData,
-  patterns: RegExp[],
-  limit: number,
-  usedPages: Set<string>
-): { page: number; text: string }[] {
-  const matches: { page: number; text: string }[] = [];
-  for (const pg of data.pages) {
-    for (let idx = 0; idx < pg.paragraphs.length; idx++) {
-      const key = `${pg.page}-${idx}`;
-      if (usedPages.has(key)) continue;
-      const p = pg.paragraphs[idx].trim();
-      if (p.length < 40 || isEditorialNoise(p)) continue;
-      if (patterns.some((re) => re.test(p))) {
-        matches.push({ page: pg.page, text: cleanBookText(p) });
-        usedPages.add(key);
-        if (matches.length >= limit) return matches;
-      }
-    }
+export function classifyRulingTag(
+  text: string,
+  kind: 'aqeedah' | 'masalah' | 'hadith' | 'waqiah'
+): ShariahRulingTag {
+  if (kind === 'aqeedah') return 'بنیادی عقیدہ';
+  if (kind === 'waqiah') return 'عبرت و نصیحت';
+
+  if (/حرام|ناجائز|ممنوع|سخت\s*گناہ|کبیرہ|منع\s*ہے|کفر/.test(text)) {
+    return 'حرام، ناجائز و ممنوع (بُرا عمل)';
   }
-  return matches;
+  if (/فاسد|مفسد|باطل|ٹوٹ\s*جاتا|ٹوٹ\s*جائے|نہیں\s*ہوتی|نہیں\s*ہوتا/.test(text)) {
+    return 'مفسد و باطل';
+  }
+  if (/مکروہ|ناپسند|بُرا|برا\s*ہے/.test(text)) {
+    return 'مکروہ و ناپسندیدہ';
+  }
+  if (/فرض|واجب|لازم|ضروری/.test(text)) {
+    return 'فرض و واجب';
+  }
+  if (/حلال|جائز|مباح|درست|رخصت|روا\s*ہے/.test(text)) {
+    return 'حلال و جائز';
+  }
+  return 'سنت، مستحب و بھلائی';
 }
 
 function resolveOpeningScripture(
@@ -125,297 +164,388 @@ function resolveOpeningScripture(
   };
 }
 
-export function buildTopicSpeech(
-  topic: TopicMeta,
-  data: TopicFullData
-): PreparedSpeech {
-  const usedParagraphKeys = new Set<string>();
-  const sections: SpeechSection[] = [];
-  const opening = resolveOpeningScripture(topic, data);
+/**
+ * Splits a list evenly into `numParts` contiguous slices by item count (for small pools like Ayat/Waqiat).
+ */
+function splitEvenly<T>(items: T[], numParts: number): T[][] {
+  const result: T[][] = Array.from({ length: numParts }, () => []);
+  if (items.length === 0 || numParts <= 0) return result;
+  for (let i = 0; i < items.length; i++) {
+    const partIdx = Math.min(numParts - 1, Math.floor((i * numParts) / items.length));
+    result[partIdx].push(items[i]);
+  }
+  return result;
+}
 
-  const openingParas: string[] = [];
-  for (const pg of data.pages.slice(0, 2)) {
-    for (let idx = 0; idx < pg.paragraphs.length; idx++) {
-      const text = cleanBookText(pg.paragraphs[idx]);
-      if (text.length >= 45 && !isEditorialNoise(text)) {
-        openingParas.push(text);
-        usedParagraphKeys.add(`${pg.page}-${idx}`);
-        if (openingParas.length >= 2) break;
-      }
-    }
-    if (openingParas.length >= 2) break;
+/**
+ * Splits a large list into `numParts` contiguous slices balanced by word weight
+ * so every speech part has roughly equal speaking duration (50-60 minutes).
+ */
+function splitWeighted<T>(
+  items: T[],
+  numParts: number,
+  getWeight: (item: T) => number
+): T[][] {
+  const result: T[][] = Array.from({ length: numParts }, () => []);
+  if (items.length === 0 || numParts <= 0) return result;
+  if (numParts === 1) {
+    result[0] = [...items];
+    return result;
   }
 
-  const openingLead =
-    openingParas.length > 0
-      ? `پیارے بھائیو اور دوستو! خطبۂ مسنونہ، موضوع کے مطابق آیتِ مبارکہ اور حدیثِ پاک ﷺ کے بعد آج ہم کتاب «بہارِ شریعت» سے «${topic.title}» کے ضروری احکام، عقائد اور مسائل آسان اردو تشریح کے ساتھ سیکھیں گے۔ کتاب میں اس مضمون کا آغاز یوں فرمایا گیا ہے: «${openingParas[0]}»`
-      : `پیارے بھائیو اور دوستو! خطبۂ مسنونہ، آیتِ مبارکہ اور حدیثِ پاک ﷺ کے بعد آج کی اس مجلس میں ہم «بہارِ شریعت» سے «${topic.title}» کا بیان آسان اردو اور تشریح کے ساتھ سماعت کریں گے۔`;
+  const totalW = items.reduce((sum, it) => sum + Math.max(1, getWeight(it)), 0);
+  const targetPerPart = totalW / numParts;
+  let currentIdx = 0;
+  let accumulatedW = 0;
 
-  // 1. مزید آیاتِ قرآنی
-  const ayatBlocks: SpeechBlock[] = [];
-  for (const a of data.ayat.slice(0, 6)) {
-    if (isEditorialNoise(a.translation || '')) continue;
+  for (let i = 0; i < items.length; i++) {
+    const w = Math.max(1, getWeight(items[i]));
+    result[currentIdx].push(items[i]);
+    accumulatedW += w;
+
+    const remainingItems = items.length - i - 1;
+    const remainingParts = numParts - currentIdx - 1;
     if (
-      a.arabic?.trim() &&
-      opening.ayahArabic.includes(a.arabic.trim().slice(0, 20))
+      currentIdx < numParts - 1 &&
+      accumulatedW >= targetPerPart * (currentIdx + 1) &&
+      remainingItems >= remainingParts
     ) {
-      continue;
+      currentIdx++;
     }
-    ayatBlocks.push({
+  }
+  return result;
+}
+
+const TARGET_SPEECH_WORDS = 3150; // ~50-60 mins at clear Urdu pulpit pace (~58-62 WPM)
+
+export function buildTopicSpeeches(
+  topic: TopicMeta,
+  data: TopicFullData
+): PreparedSpeech[] {
+  const opening = resolveOpeningScripture(topic, data);
+
+  // Build 100% complete clean pools for every single category (ZERO truncation!)
+  const allAyat: SpeechBlock[] = [];
+  for (const a of data.ayat) {
+    const trans = annotateDifficultWords(cleanBookText(a.translation || ''));
+    if (!trans && !a.arabic?.trim()) continue;
+    allAyat.push({
       kind: 'ayah',
       heading: a.surahRef,
       arabic: a.arabic,
-      body: a.translation,
-      extra: cleanBookText(a.context),
+      body: trans,
+      extra: a.context ? annotateDifficultWords(cleanBookText(a.context)) : undefined,
       source: cleanBookText(a.sourcePage),
     });
   }
-  if (ayatBlocks.length > 0) {
-    sections.push({
-      id: 'ayat',
-      title: 'پہلی بات: مزید قرآنی ارشادات (بہارِ شریعت سے)',
-      oratorIntro: `عزیز دوستو! ابتدائی آیتِ مبارکہ کے بعد آئیے «${topic.title}» کے متعلق بہارِ شریعت میں موجود دیگر قرآنی حوالہ جات بھی سماعت کرتے ہیں:`,
-      blocks: ayatBlocks,
-    });
-  }
 
-  // 2. مزید احادیثِ نبوی
-  const hadithBlocks: SpeechBlock[] = [];
-  for (const h of data.ahadith.slice(0, 8)) {
-    if (isEditorialNoise(h.text || '')) continue;
-    if (
-      h.arabic?.trim() &&
-      opening.hadithArabic.includes(h.arabic.trim().slice(0, 20))
-    ) {
-      continue;
-    }
-    hadithBlocks.push({
+  const allAhadith: SpeechBlock[] = [];
+  for (const h of data.ahadith) {
+    const body = annotateDifficultWords(cleanBookText(h.text || ''));
+    if (!body) continue;
+    allAhadith.push({
       kind: 'hadith',
-      heading: h.title,
+      heading: annotateDifficultWords(cleanBookText(h.title || 'حدیثِ نبوی ﷺ')),
+      rulingTag: classifyRulingTag(`${h.title} ${h.text}`, 'hadith'),
       arabic: h.arabic,
-      body: h.text,
-      source: cleanBookText(`${h.narratorAndSource}${h.sourcePage ? ` · ${h.sourcePage}` : ''}`),
-    });
-  }
-  if (hadithBlocks.length > 0) {
-    sections.push({
-      id: 'ahadith',
-      title: 'دوسری بات: مزید احادیثِ نبوی ﷺ (بہارِ شریعت سے)',
-      oratorIntro: `بھائیو اور بزرگو! ابتدائی حدیثِ پاک کے بعد اب پیارے آقا ﷺ کے مزید فرامین سنیے جو بہارِ شریعت میں اس موضوع پر نقل کیے گئے ہیں:`,
-      blocks: hadithBlocks,
+      body,
+      source: cleanBookText(
+        `${h.narratorAndSource || ''}${h.sourcePage ? ` · ${h.sourcePage}` : ''}`
+      ),
     });
   }
 
-  // 3. عقائد و اصول مع آسان تشریح
-  const aqaidBlocks: SpeechBlock[] = [];
-  for (const c of data.aqaid.slice(0, 10)) {
-    const bodyText = cleanBookText(c.text);
-    aqaidBlocks.push({
+  const allAqaid: SpeechBlock[] = [];
+  for (const c of data.aqaid) {
+    const body = annotateDifficultWords(cleanBookText(c.text || ''));
+    if (!body) continue;
+    allAqaid.push({
       kind: 'aqeedah',
-      heading: c.title,
-      body: bodyText,
-      tashreeh: explainAqeedahOrMasalah(c.title, bodyText, 'aqeedah'),
-      source: cleanBookText(`${c.reference}${c.sourcePage ? ` · ${c.sourcePage}` : ''}`),
-    });
-  }
-  if (aqaidBlocks.length === 0) {
-    const usulParas = extractMatchingParagraphs(
-      data,
-      [/عقیدہ|ایمان|اصول|قاعدہ|شرعاً|فرض|واجب|سنت|لازم/],
-      5,
-      usedParagraphKeys
-    );
-    for (const up of usulParas) {
-      const heading = 'بنیادی عقیدہ و اصول';
-      aqaidBlocks.push({
-        kind: 'aqeedah',
-        heading,
-        body: up.text,
-        tashreeh: explainAqeedahOrMasalah(heading, up.text, 'aqeedah'),
-        source: `${topic.title}، صفحہ ${up.page}`,
-      });
-    }
-  }
-  if (aqaidBlocks.length > 0) {
-    sections.push({
-      id: 'aqaid',
-      title: 'تیسری بات: بنیادی عقائد اور اُن کی آسان تشریح',
-      oratorIntro: `پیارے سامعین! اب اس موضوع کے ضروری عقائد اور اصول سنیں۔ ہر عقیدے کے نیچے عام آدمی کے سمجھنے کے لیے آسان اردو تشریح بھی دی گئی ہے:`,
-      blocks: aqaidBlocks,
+      heading: annotateDifficultWords(cleanBookText(c.title || 'بنیادی عقیدہ')),
+      rulingTag: 'بنیادی عقیدہ',
+      body,
+      source: cleanBookText(
+        `${c.reference || ''}${c.sourcePage ? ` · ${c.sourcePage}` : ''}`
+      ),
     });
   }
 
-  // 4. شرعی مسائل مع آسان تشریح
-  const masailBlocks: SpeechBlock[] = [];
-  for (const m of data.masail.slice(0, 12)) {
-    const bodyText = cleanBookText(m.text);
-    masailBlocks.push({
+  const allMasail: SpeechBlock[] = [];
+  for (const m of data.masail) {
+    const body = annotateDifficultWords(cleanBookText(m.text || ''));
+    if (!body) continue;
+    allMasail.push({
       kind: 'masalah',
-      heading: m.title,
-      body: bodyText,
-      tashreeh: explainAqeedahOrMasalah(m.title, bodyText, 'masalah'),
-      source: cleanBookText(`${m.reference}${m.sourcePage ? ` · ${m.sourcePage}` : ''}`),
-    });
-  }
-  if (masailBlocks.length === 0) {
-    const masailParas = extractMatchingParagraphs(
-      data,
-      [/مسئلہ|جائز|ناجائز|مکروہ|حرام|حلال|حکم/],
-      6,
-      usedParagraphKeys
-    );
-    for (const mp of masailParas) {
-      const cleanBody = stripLeadingTopicHeader(mp.text);
-      const heading = 'شرعی حکم و آسان وضاحت';
-      masailBlocks.push({
-        kind: 'masalah',
-        heading,
-        body: cleanBody,
-        tashreeh: explainAqeedahOrMasalah(heading, cleanBody, 'masalah'),
-        source: `${topic.title}، صفحہ ${mp.page}`,
-      });
-    }
-  }
-  if (masailBlocks.length > 0) {
-    sections.push({
-      id: 'masail',
-      title: 'چوتھی بات: روزمرہ شرعی مسائل اور اُن کی تشریح',
-      oratorIntro: `دوستو! اب عملی زندگی کے اہم شرعی مسائل سادہ تشریح اور مشکل الفاظ کے معنی کے ساتھ سماعت فرمائیں:`,
-      blocks: masailBlocks,
+      heading: annotateDifficultWords(cleanBookText(m.title || 'شرعی مسئلہ')),
+      rulingTag: classifyRulingTag(`${m.title} ${m.text}`, 'masalah'),
+      body,
+      source: cleanBookText(
+        `${m.reference || ''}${m.sourcePage ? ` · ${m.sourcePage}` : ''}`
+      ),
     });
   }
 
-  // 5. مستند واقعات
-  const waqiatBlocks: SpeechBlock[] = [];
-  for (const w of data.waqiat.slice(0, 5)) {
-    waqiatBlocks.push({
+  const allWaqiat: SpeechBlock[] = [];
+  for (const w of data.waqiat) {
+    const body = annotateDifficultWords(cleanBookText(w.narrative || ''));
+    if (!body) continue;
+    allWaqiat.push({
       kind: 'waqiah',
-      heading: w.title,
-      body: cleanBookText(w.narrative),
-      extra: w.lesson ? `اس واقعے کا سبق: ${cleanBookText(w.lesson)}` : undefined,
-      source: cleanBookText(`${w.reference}${w.sourcePage ? ` · ${w.sourcePage}` : ''}`),
-    });
-  }
-  if (waqiatBlocks.length === 0) {
-    const narrativeParas = extractMatchingParagraphs(
-      data,
-      [
-        /حضرت|صحابہ|صدیق|فاروق|عثمان|علی|غوث|آدم|ملائکہ|جبرئیل|روایت|حکایت|واقعہ|فرماتے\s*ہیں/,
-      ],
-      4,
-      usedParagraphKeys
-    );
-    for (const np of narrativeParas) {
-      waqiatBlocks.push({
-        kind: 'waqiah',
-        heading: 'بزرگوں کا تذکرہ و روایت (بہارِ شریعت سے)',
-        body: np.text,
-        source: `${topic.title}، صفحہ ${np.page}`,
-      });
-    }
-  }
-  if (waqiatBlocks.length > 0) {
-    sections.push({
-      id: 'waqiat',
-      title: 'پانچویں بات: سچے واقعات اور بزرگوں کے ارشادات',
-      oratorIntro: `حاضرینِ محترم! آئیے اس مضمون کی مزید وضاحت کے لیے صحابہ کرام اور بزرگوں کے سچے واقعات سنتے ہیں جو بہارِ شریعت میں بیان ہوئے ہیں:`,
-      blocks: waqiatBlocks,
+      heading: annotateDifficultWords(cleanBookText(w.title || 'مستند واقعہ')),
+      rulingTag: 'عبرت و نصیحت',
+      body,
+      extra: w.lesson
+        ? `سبق: ${annotateDifficultWords(cleanBookText(w.lesson))}`
+        : undefined,
+      source: cleanBookText(
+        `${w.reference || ''}${w.sourcePage ? ` · ${w.sourcePage}` : ''}`
+      ),
     });
   }
 
-  // Fallback verbatim points if topic is very short
-  const totalBlocks = sections.reduce((sum, s) => sum + s.blocks.length, 0);
-  if (totalBlocks < 4) {
-    const extraQuotes: SpeechBlock[] = [];
+  const blockWords = (b: SpeechBlock) =>
+    countWords(b.heading) + countWords(b.arabic) + countWords(b.body) + countWords(b.extra);
+
+  let totalContentWords =
+    allAyat.reduce((s, b) => s + blockWords(b), 0) +
+    allAhadith.reduce((s, b) => s + blockWords(b), 0) +
+    allAqaid.reduce((s, b) => s + blockWords(b), 0) +
+    allMasail.reduce((s, b) => s + blockWords(b), 0) +
+    allWaqiat.reduce((s, b) => s + blockWords(b), 0);
+
+  // If a topic's structured blocks are under 3,000 words, enrich with ALL verbatim paragraphs & topic Sawalnama
+  const extraPageBlocks: SpeechBlock[] = [];
+  if (totalContentWords < 3000) {
     for (const pg of data.pages) {
-      for (let idx = 0; idx < pg.paragraphs.length; idx++) {
-        const key = `${pg.page}-${idx}`;
-        if (usedParagraphKeys.has(key)) continue;
-        const text = cleanBookText(pg.paragraphs[idx]);
-        if (text.length < 30) continue;
-        extraQuotes.push({
+      for (const rawP of pg.paragraphs) {
+        const cleaned = cleanBookText(rawP);
+        if (cleaned.length < 30 || isEditorialNoise(cleaned)) continue;
+        const body = annotateDifficultWords(cleaned);
+        extraPageBlocks.push({
           kind: 'masalah',
-          heading: `بہارِ شریعت — صفحہ ${pg.page}`,
-          body: text,
-          tashreeh: explainAqeedahOrMasalah(topic.title, text, 'masalah'),
+          heading: `بہارِ شریعت کا مکمل بیان — صفحہ ${pg.page}`,
+          rulingTag: classifyRulingTag(cleaned, 'masalah'),
+          body,
           source: `${topic.title}، صفحہ ${pg.page}`,
         });
-        usedParagraphKeys.add(key);
-        if (extraQuotes.length >= 6) break;
       }
-      if (extraQuotes.length >= 6) break;
     }
-    if (extraQuotes.length > 0) {
-      sections.push({
-        id: 'verbatim-points',
-        title: 'مزید ضروری باتیں اور آسان تشریح',
-        oratorIntro: `دوستو! اس موضوع کی باقی اہم باتیں بہارِ شریعت سے آسان وضاحت کے ساتھ ملاحظہ فرمائیں:`,
-        blocks: extraQuotes,
+    for (const sq of data.sawalnama) {
+      const q = annotateDifficultWords(cleanBookText(sq.question));
+      const a = annotateDifficultWords(cleanBookText(sq.answer));
+      extraPageBlocks.push({
+        kind: 'masalah',
+        heading: `شرعی سوال و جواب — صفحہ ${sq.page}`,
+        rulingTag: classifyRulingTag(`${sq.question} ${sq.answer}`, 'masalah'),
+        body: `سوال: ${q}\nجواب: ${a}`,
+        source: cleanBookText(sq.reference),
       });
     }
+    totalContentWords += extraPageBlocks.reduce((s, b) => s + blockWords(b), 0);
   }
 
-  const closingSummary = `عزیز بھائیو! آج ہم نے بہارِ شریعت سے «${topic.title}» کے بارے میں قرآن، حدیث، عقائد، مسائل اور واقعات سادہ تشریح کے ساتھ سیکھے۔ کوشش کریں کہ ان باتوں کو خود بھی یاد رکھیں اور اپنے گھر والوں کو بھی آسان لفظوں میں سکھائیں۔`;
+  const totalStructuredItems =
+    allAyat.length +
+    allAhadith.length +
+    allAqaid.length +
+    allMasail.length +
+    allWaqiat.length +
+    extraPageBlocks.length;
 
-  const closingDua =
-    'اللہ تعالیٰ ہمیں حق بات سننے، سمجھنے اور اُس پر عمل کرنے کی توفیق عطا فرمائے۔ آمین بجاہِ النبی الکریم ﷺ۔';
+  const numParts = Math.max(
+    1,
+    Math.min(
+      Math.max(1, Math.round(totalContentWords / TARGET_SPEECH_WORDS)),
+      Math.max(1, totalStructuredItems)
+    )
+  );
 
-  let totalWords = 0;
-  const countW = (s?: string) => (s ? s.trim().split(/\s+/).filter(Boolean).length : 0);
-  totalWords +=
-    countW(KHUTBAH_ARABIC_EXACT) +
-    countW(opening.ayahArabic) +
-    countW(opening.ayahTranslation) +
-    countW(HADITH_INTRO_ARABIC_EXACT) +
-    countW(opening.hadithArabic) +
-    countW(opening.hadithTranslation) +
-    countW(openingLead) +
-    countW(closingSummary) +
-    countW(closingDua);
-  for (const sec of sections) {
-    totalWords += countW(sec.title) + countW(sec.oratorIntro);
-    for (const b of sec.blocks) {
-      totalWords +=
-        countW(b.heading) +
-        countW(b.arabic) +
-        countW(b.body) +
-        countW(b.tashreeh?.plainSummary) +
-        countW(b.extra);
+  const ayatSlices = splitEvenly(allAyat, numParts);
+  const hadithSlices = splitWeighted(allAhadith, numParts, blockWords);
+  const aqaidSlices = splitEvenly(allAqaid, numParts);
+  const masailSlices = splitWeighted(allMasail, numParts, blockWords);
+  const waqiatSlices = splitEvenly(allWaqiat, numParts);
+  const extraSlices = splitWeighted(extraPageBlocks, numParts, blockWords);
+
+  const speeches: PreparedSpeech[] = [];
+
+  for (let p = 0; p < numParts; p++) {
+    const partNumber = p + 1;
+    const partAyat = ayatSlices[p];
+    const partAhadith = hadithSlices[p];
+    const partAqaid = aqaidSlices[p];
+    const partMasail = masailSlices[p];
+    const partWaqiat = waqiatSlices[p];
+    const partExtra = extraSlices[p];
+
+    const sections: SpeechSection[] = [];
+
+    if (partAyat.length > 0) {
+      sections.push({
+        id: 'ayat',
+        title: `پہلی بات: آیاتِ قرآنی (${partAyat.length})`,
+        oratorIntro: `عزیز دوستو! اس بیان میں «${topic.title}» سے متعلق بہارِ شریعت کی یہ تمام آیاتِ قرآنی ملاحظہ فرمائیں (مشکل الفاظ کے معنی قوسین میں ساتھ درج ہیں):`,
+        blocks: partAyat,
+      });
     }
-  }
 
-  return {
-    topicId: topic.id,
-    order: topic.order,
-    title: topic.title,
-    khutbahArabic: KHUTBAH_ARABIC_EXACT,
-    openingAyah: {
+    if (partAhadith.length > 0) {
+      sections.push({
+        id: 'ahadith',
+        title: `دوسری بات: احادیثِ نبوی ﷺ (${partAhadith.length})`,
+        oratorIntro: `بھائیو اور بزرگو! اب سرکارِ دو عالم ﷺ کی وہ تمام احادیثِ مبارکہ سماعت فرمائیں جو اس موضوع پر بہارِ شریعت میں بیان ہوئی ہیں:`,
+        blocks: partAhadith,
+      });
+    }
+
+    if (partAqaid.length > 0) {
+      sections.push({
+        id: 'aqaid',
+        title: `تیسری بات: بنیادی عقائد و اصول (${partAqaid.length})`,
+        oratorIntro: `پیارے سامعین! اب اس باب کے ضروری عقائد و اصول سنیے جن پر ایمان و عمل کی بنیاد قائم ہے:`,
+        blocks: partAqaid,
+      });
+    }
+
+    const combinedMasail = [...partMasail, ...partExtra];
+    if (combinedMasail.length > 0) {
+      sections.push({
+        id: 'masail',
+        title: `چوتھی بات: شرعی مسائل — واجبات، مکروہات، مفسدات، ممنوعات، حلال و حرام اور اچھا و بُرا (${combinedMasail.length})`,
+        oratorIntro: `دوستو! اس حصے میں فرائض و واجبات، سنت و مستحب (اچھا و بھلا)، حلال و جائز، مکروہات، مفسدات اور حرام و ناجائز ممنوعات سب کچھ واضح شرعی حکم اور مشکل الفاظ کے معنی کے ساتھ بیان کیا جا رہا ہے:`,
+        blocks: combinedMasail,
+      });
+    }
+
+    if (partWaqiat.length > 0) {
+      sections.push({
+        id: 'waqiat',
+        title: `پانچویں بات: مستند واقعات اور بزرگوں کے ارشادات (${partWaqiat.length})`,
+        oratorIntro: `حاضرینِ محترم! اب اس مضمون سے متعلق صحابہ کرام اور اولیائے کرام کے سچے اور مستند واقعات سماعت فرمائیں:`,
+        blocks: partWaqiat,
+      });
+    }
+
+    // Tally ruling breakdown across all blocks in this speech
+    const breakdown: SpeechRulingBreakdown = {
+      wajibat: 0,
+      sunnatBhalai: 0,
+      halalJaiz: 0,
+      makrohat: 0,
+      mufsidaat: 0,
+      haramMamnooaat: 0,
+    };
+
+    for (const sec of sections) {
+      for (const b of sec.blocks) {
+        switch (b.rulingTag) {
+          case 'فرض و واجب':
+            breakdown.wajibat++;
+            break;
+          case 'سنت، مستحب و بھلائی':
+            breakdown.sunnatBhalai++;
+            break;
+          case 'حلال و جائز':
+            breakdown.halalJaiz++;
+            break;
+          case 'مکروہ و ناپسندیدہ':
+            breakdown.makrohat++;
+            break;
+          case 'مفسد و باطل':
+            breakdown.mufsidaat++;
+            break;
+          case 'حرام، ناجائز و ممنوع (بُرا عمل)':
+            breakdown.haramMamnooaat++;
+            break;
+        }
+      }
+    }
+
+    const partTag = numParts > 1 ? ` — حصہ ${partNumber} از ${numParts}` : '';
+    const speechTitle = `${topic.title}${partTag}`;
+
+    const openingText =
+      `پیارے بھائیو اور دوستو! خطبۂ مسنونہ، موضوع کے مطابق آیتِ مبارکہ اور حدیثِ پاک ﷺ کے بعد آج ہم کتاب «بہارِ شریعت» سے «${speechTitle}» پر تفصیلی بیان سماعت کریں گے۔ اس تقریر میں فرائض و واجبات، سنن و مستحبات (اچھے اور بھلے اعمال)، حلال و جائز امور، مکروہات، مفسدات (عمل توڑنے والی چیزیں) اور حرام و ناجائز ممنوعات (بُرے کام) مع آیات، احادیث، عقائد، مسائل اور مستند واقعات شامل کیے گئے ہیں، اور مشکل الفاظ کے آسان معنی قوسین میں ساتھ ساتھ درج ہیں۔`;
+
+    const closingSummary =
+      `عزیز بھائیو! آج کی اس تقریر «${speechTitle}» میں ہم نے بہارِ شریعت کی روشنی میں کل ${breakdown.wajibat} فرائض و واجبات، ${breakdown.sunnatBhalai} سنت و بھلائی کے امور، ${breakdown.halalJaiz} حلال و جائز مسائل، ${breakdown.makrohat} مکروہات، ${breakdown.mufsidaat} مفسدات اور ${breakdown.haramMamnooaat} حرام و ناجائز ممنوعات مع آیات، احادیث، عقائد اور مستند واقعات سماعت کیے۔ اللہ ہمیں اچھائی اور واجبات پر عمل کرنے، اور مکروہات، مفسدات، حرام اور تمام بُرائیوں سے بچنے کی توفیق عطا فرمائے۔`;
+
+    const closingDua =
+      'اللہ تعالیٰ ہمیں حق بات سننے، سمجھنے اور اُس پر عمل کرنے کی توفیق عطا فرمائے۔ آمین بجاہِ النبی الکریم ﷺ۔';
+
+    const openingAyahAnnotated = {
       label: 'موضوع کے مطابق آیتِ مبارکہ مع ترجمہ',
       arabic: opening.ayahArabic,
-      translation: opening.ayahTranslation,
+      translation: annotateDifficultWords(opening.ayahTranslation),
       surahRef: opening.ayahRef,
-    },
-    hadithIntroArabic: HADITH_INTRO_ARABIC_EXACT,
-    openingHadith: {
+    };
+
+    const openingHadithAnnotated = {
       label: 'موضوع کے مطابق حدیثِ نبوی مع ترجمہ',
       arabic: opening.hadithArabic,
-      translation: opening.hadithTranslation,
+      translation: annotateDifficultWords(opening.hadithTranslation),
       source: opening.hadithRef,
-    },
-    salutation: 'پیارے بھائیو اور دوستو! السلام علیکم ورحمۃ اللہ وبرکاتہ۔',
-    openingText: openingLead,
-    sections,
-    closingSummary,
-    closingDua,
-    estimatedMinutes: Math.max(3, Math.round(totalWords / 110)),
-    wordCount: totalWords,
-  };
+    };
+
+    let totalWords =
+      countWords(KHUTBAH_ARABIC_EXACT) +
+      countWords(openingAyahAnnotated.arabic) +
+      countWords(openingAyahAnnotated.translation) +
+      countWords(HADITH_INTRO_ARABIC_EXACT) +
+      countWords(openingHadithAnnotated.arabic) +
+      countWords(openingHadithAnnotated.translation) +
+      countWords(openingText) +
+      countWords(closingSummary) +
+      countWords(closingDua);
+
+    for (const sec of sections) {
+      totalWords += countWords(sec.title) + countWords(sec.oratorIntro);
+      for (const b of sec.blocks) {
+        totalWords += blockWords(b);
+      }
+    }
+
+    // Standard Urdu pulpit speech with Arabic recitation + pauses + explanations (~60 WPM)
+    const rawMinutes = Math.round(totalWords / 60);
+    const estimatedMinutes =
+      numParts > 1 ? Math.max(50, Math.min(60, rawMinutes)) : Math.max(15, Math.min(60, rawMinutes));
+
+    speeches.push({
+      speechId: `${topic.id}-sp-${partNumber}`,
+      topicId: topic.id,
+      topicOrder: topic.order,
+      partNumber,
+      totalParts: numParts,
+      title: speechTitle,
+      khutbahArabic: KHUTBAH_ARABIC_EXACT,
+      openingAyah: openingAyahAnnotated,
+      hadithIntroArabic: HADITH_INTRO_ARABIC_EXACT,
+      openingHadith: openingHadithAnnotated,
+      salutation: 'پیارے بھائیو اور دوستو! السلام علیکم ورحمۃ اللہ وبرکاتہ۔',
+      openingText,
+      sections,
+      rulingBreakdown: breakdown,
+      closingSummary,
+      closingDua,
+      estimatedMinutes,
+      wordCount: totalWords,
+      itemCounts: {
+        ayat: partAyat.length,
+        ahadith: partAhadith.length,
+        aqaid: partAqaid.length,
+        masail: combinedMasail.length,
+        waqiat: partWaqiat.length,
+      },
+    });
+  }
+
+  return speeches;
 }
 
 export function speechToPlainText(speech: PreparedSpeech): string {
   const lines: string[] = [];
-  lines.push(`تقریر (${speech.order}): ${speech.title}`);
-  lines.push(`ماخذ: بہارِ شریعت (مع آسان تشریح)`);
+  lines.push(`تقریر (${speech.topicOrder}.${speech.partNumber}): ${speech.title}`);
+  lines.push(`ماخذ: بہارِ شریعت · دورانیہ: تقریباً ${speech.estimatedMinutes} منٹ`);
   lines.push('');
   lines.push(speech.khutbahArabic);
   lines.push('');
@@ -438,20 +568,10 @@ export function speechToPlainText(speech: PreparedSpeech): string {
     lines.push(sec.oratorIntro);
     lines.push('');
     for (const block of sec.blocks) {
-      if (block.heading) lines.push(`• ${block.heading}`);
+      const tag = block.rulingTag ? `[${block.rulingTag}] ` : '';
+      if (block.heading) lines.push(`• ${tag}${block.heading}`);
       if (block.arabic) lines.push(block.arabic);
       lines.push(block.body);
-      if (block.tashreeh) {
-        lines.push(`آسان تشریح: ${block.tashreeh.plainSummary}`);
-        lines.push(block.tashreeh.rulingGuidance);
-        if (block.tashreeh.difficultWords.length > 0) {
-          lines.push(
-            `مشکل الفاظ کے معنی: ${block.tashreeh.difficultWords
-              .map((w) => `${w.term} (${w.meaning})`)
-              .join(' | ')}`
-          );
-        }
-      }
       if (block.extra) lines.push(block.extra);
       if (block.source) lines.push(`(حوالہ: ${block.source})`);
       lines.push('');
