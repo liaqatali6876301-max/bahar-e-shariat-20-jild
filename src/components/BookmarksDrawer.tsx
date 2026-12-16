@@ -74,7 +74,7 @@ export const BookmarksDrawer: React.FC<BookmarksDrawerProps> = ({
                     </button>
                   </div>
                   <h3 className="mt-2 text-base font-bold text-white">{item.title}</h3>
-                  <p className="mt-1 text-sm font-bold text-blue-100/85 line-clamp-2 leading-[2.2]">
+                  <p className="mt-1 break-words text-sm font-bold text-blue-100/85 leading-[2.2]">
                     {item.excerpt}
                   </p>
                   <button

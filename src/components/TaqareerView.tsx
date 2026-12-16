@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import {
   ALL_TOPICS,
+  TOTAL_TOPIC_STATS,
   TopicFullData,
   TopicMeta,
 } from '../data/topicsManifest';
@@ -33,22 +34,12 @@ import { BookmarkItem } from './TopicDetailView';
 
 function rulingTagStyle(tag: ShariahRulingTag): string {
   switch (tag) {
-    case 'فرض و واجب':
-      return 'border-amber-300/60 bg-amber-950/50 text-amber-200';
-    case 'سنت، مستحب و بھلائی':
-      return 'border-emerald-300/50 bg-emerald-950/50 text-emerald-200';
-    case 'حلال و جائز':
-      return 'border-sky-300/50 bg-sky-950/50 text-sky-200';
-    case 'مکروہ و ناپسندیدہ':
-      return 'border-orange-300/55 bg-orange-950/50 text-orange-200';
-    case 'مفسد و باطل':
-      return 'border-rose-300/55 bg-rose-950/50 text-rose-200';
     case 'حرام، ناجائز و ممنوع (بُرا عمل)':
-      return 'border-red-400/70 bg-red-950/60 text-red-200';
-    case 'بنیادی عقیدہ':
-      return 'border-[#E5C158]/60 bg-[#143266] text-[#E5C158]';
-    case 'عبرت و نصیحت':
-      return 'border-blue-300/40 bg-[#102852] text-blue-100';
+    case 'مفسد و باطل':
+    case 'مکروہ و ناپسندیدہ':
+      return 'text-blue-200/85';
+    default:
+      return 'text-[#E5C158]/90';
   }
 }
 
@@ -150,30 +141,30 @@ export const SpeechManuscript: React.FC<SpeechManuscriptProps> = ({
           {speech.topicOrder}. {speech.title}
         </h2>
 
-        {/* Ruling Coverage Summary Bar */}
-        <dl className="mt-3 grid grid-cols-3 gap-1.5 rounded-xl border border-blue-200/15 bg-[#061124]/85 p-2.5 text-center text-[10px] font-bold tabular-nums">
+        {/* Calm Ruling Coverage Summary */}
+        <dl className="mt-3 grid grid-cols-3 gap-1.5 rounded-xl border border-blue-200/15 bg-[#061124]/80 p-2.5 text-center text-[10px] font-bold tabular-nums">
           <div>
-            <dt className="text-amber-200">فرائض و واجبات</dt>
+            <dt className="text-[#E5C158]/90">فرائض و واجبات</dt>
             <dd className="text-white text-xs">{speech.rulingBreakdown.wajibat}</dd>
           </div>
           <div>
-            <dt className="text-emerald-200">سنت و بھلائی</dt>
+            <dt className="text-[#E5C158]/90">سنت و بھلائی</dt>
             <dd className="text-white text-xs">{speech.rulingBreakdown.sunnatBhalai}</dd>
           </div>
           <div>
-            <dt className="text-sky-200">حلال و جائز</dt>
+            <dt className="text-[#E5C158]/90">حلال و جائز</dt>
             <dd className="text-white text-xs">{speech.rulingBreakdown.halalJaiz}</dd>
           </div>
           <div>
-            <dt className="text-orange-200">مکروہات</dt>
+            <dt className="text-blue-200/80">مکروہات</dt>
             <dd className="text-white text-xs">{speech.rulingBreakdown.makrohat}</dd>
           </div>
           <div>
-            <dt className="text-rose-200">مفسدات</dt>
+            <dt className="text-blue-200/80">مفسدات</dt>
             <dd className="text-white text-xs">{speech.rulingBreakdown.mufsidaat}</dd>
           </div>
           <div>
-            <dt className="text-red-200">حرام و ممنوعات (بُرا)</dt>
+            <dt className="text-blue-200/80">حرام و ممنوعات</dt>
             <dd className="text-white text-xs">{speech.rulingBreakdown.haramMamnooaat}</dd>
           </div>
         </dl>
@@ -312,11 +303,11 @@ export const SpeechManuscript: React.FC<SpeechManuscriptProps> = ({
                   )}
                   {block.rulingTag && (
                     <span
-                      className={`rounded-md border px-2 py-0.5 text-[10px] font-bold ${rulingTagStyle(
+                      className={`text-[11px] font-bold ${rulingTagStyle(
                         block.rulingTag
                       )}`}
                     >
-                      {block.rulingTag}
+                      · {block.rulingTag}
                     </span>
                   )}
                 </div>
@@ -533,7 +524,7 @@ export const TaqareerView: React.FC<TaqareerViewProps> = ({
             >
               <span className="inline-flex items-center gap-1.5 min-w-0">
                 <ChevronRight className="h-4 w-4 shrink-0 text-[#E5C158]" aria-hidden="true" />
-                <span className="truncate">
+                <span className="break-words leading-[1.95]">
                   پچھلی تقریر ({prevSpeech.globalOrder}): {prevSpeech.title}
                 </span>
               </span>
@@ -548,7 +539,7 @@ export const TaqareerView: React.FC<TaqareerViewProps> = ({
               }}
               className="cursor-pointer flex w-full items-center justify-between gap-2 rounded-xl border border-blue-200/20 bg-[#0B1D3D] px-4 py-3 text-right text-xs sm:text-sm font-bold text-white hover:border-[#E5C158] hover:text-[#E5C158]"
             >
-              <span className="truncate">
+              <span className="break-words leading-[1.95]">
                 اگلی تقریر ({nextSpeech.globalOrder}): {nextSpeech.title}
               </span>
               <ChevronLeft className="h-4 w-4 shrink-0 text-[#E5C158]" aria-hidden="true" />
@@ -585,7 +576,7 @@ export const TaqareerView: React.FC<TaqareerViewProps> = ({
           بنی بنائی تقاریر — {TOTAL_SPEECHES_COUNT.toLocaleString('en-US')} مکمل بیانات
         </h1>
         <p className="text-xs font-bold text-blue-100/90 leading-[2.2]">
-          بہارِ شریعت کی تمام ۲۶۰ آیات، ۲,۳۴۶ احادیث، ۵۷۵ عقائد، ۱۰,۳۹۱ مسائل (واجبات، مکروہات، مفسدات، ممنوعات، حلال و حرام، جائز و ناجائز، اچھا و بُرا) اور ۷۵۱ مستند واقعات کو ۵۰ تا ۶۰ منٹ کی {TOTAL_SPEECHES_COUNT.toLocaleString('en-US')} تقاریر میں جمع کیا گیا ہے، اور ہر مشکل لفظ کا (معنی) ساتھ درج ہے۔
+          بہارِ شریعت کی {TOTAL_TOPIC_STATS.ayat.toLocaleString('en-US')} آیات، {TOTAL_TOPIC_STATS.ahadith.toLocaleString('en-US')} احادیث، {TOTAL_TOPIC_STATS.aqaid.toLocaleString('en-US')} عقائد، {TOTAL_TOPIC_STATS.masail.toLocaleString('en-US')} مسائل اور {TOTAL_TOPIC_STATS.waqiat.toLocaleString('en-US')} مستند واقعات کو {TOTAL_SPEECHES_COUNT.toLocaleString('en-US')} جامع تقاریر میں ترتیب دیا گیا ہے۔
         </p>
 
         <div className="space-y-2.5">
@@ -599,7 +590,7 @@ export const TaqareerView: React.FC<TaqareerViewProps> = ({
               value={filterQuery}
               onChange={(e) => setFilterQuery(e.target.value)}
               placeholder="تقریر کا نمبر یا عنوان تلاش کریں..."
-              className="w-full rounded-xl border border-blue-200/20 bg-[#061124] py-2.5 pr-10 pl-3 text-xs sm:text-sm font-bold text-white placeholder:text-blue-200/60 focus:border-[#E5C158] focus:outline-none"
+              className="w-full rounded-xl border border-blue-200/20 bg-[#061124] py-2.5 pr-10 pl-3 text-xs sm:text-sm font-bold leading-[1.9] text-white placeholder:text-blue-200/60 focus:border-[#E5C158] focus:outline-none"
             />
           </div>
 
@@ -607,7 +598,7 @@ export const TaqareerView: React.FC<TaqareerViewProps> = ({
             aria-label="موضوع کے لحاظ سے تقاریر دیکھیں"
             value={selectedTopicIdFilter}
             onChange={(e) => setSelectedTopicIdFilter(e.target.value)}
-            className="w-full cursor-pointer rounded-xl border border-blue-200/20 bg-[#061124] px-3.5 py-2.5 text-xs sm:text-sm font-bold text-white focus:border-[#E5C158] focus:outline-none"
+            className="w-full min-h-[46px] cursor-pointer rounded-xl border border-blue-200/20 bg-[#061124] px-3.5 py-2 text-xs sm:text-sm font-bold leading-[1.9] text-white focus:border-[#E5C158] focus:outline-none"
           >
             <option value="all">
               تمام ۱۲۵ موضوعات ({TOTAL_SPEECHES_COUNT.toLocaleString('en-US')} تقاریر)
@@ -650,7 +641,7 @@ export const TaqareerView: React.FC<TaqareerViewProps> = ({
       )}
 
       {/* List of Speeches */}
-      <div className="mt-4 divide-y divide-blue-200/15 overflow-hidden rounded-2xl border border-blue-200/20 bg-[#081733]">
+      <div className="mt-4 divide-y divide-blue-200/15 rounded-2xl border border-blue-200/20 bg-[#081733]">
         {visibleSpeeches.length === 0 ? (
           <div className="p-8 text-center text-sm font-bold text-white">
             اس عنوان کی کوئی تقریر نہیں ملی۔
@@ -664,9 +655,9 @@ export const TaqareerView: React.FC<TaqareerViewProps> = ({
                 setSelectedSpeechMeta(sp);
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="group flex w-full min-h-[64px] cursor-pointer items-center justify-between gap-3 px-4 py-3 text-right transition-colors hover:bg-[#102852]"
+              className="group flex w-full min-h-[64px] cursor-pointer items-center justify-between gap-3 px-4 py-3 text-right transition-colors hover:bg-[#102852] first:rounded-t-2xl last:rounded-b-2xl"
             >
-              <div className="min-w-0 flex-1">
+              <div className="min-w-0 flex-1 break-words">
                 <div className="flex items-baseline gap-2">
                   <span className="shrink-0 text-xs font-bold text-[#E5C158] tabular-nums">
                     {sp.globalOrder}.

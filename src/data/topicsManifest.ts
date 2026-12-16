@@ -79,9 +79,9 @@ export const TOTAL_TOPIC_STATS: TopicCounts = {
   "ayat": 260,
   "ahadith": 2346,
   "aqaid": 575,
-  "masail": 10391,
+  "masail": 12593,
   "waqiat": 751,
-  "sawalnama": 10173,
+  "sawalnama": 13593,
   "pages": 1281,
   "words": 1091340
 };
@@ -100,9 +100,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 3,
       "aqaid": 34,
-      "masail": 4,
+      "masail": 94,
       "waqiat": 0,
-      "sawalnama": 30,
+      "sawalnama": 94,
       "pages": 5,
       "words": 2780
     }
@@ -120,9 +120,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 4,
       "ahadith": 10,
       "aqaid": 59,
-      "masail": 4,
+      "masail": 89,
       "waqiat": 4,
-      "sawalnama": 57,
+      "sawalnama": 108,
       "pages": 9,
       "words": 4758
     }
@@ -140,9 +140,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 8,
-      "masail": 1,
+      "masail": 12,
       "waqiat": 0,
-      "sawalnama": 0,
+      "sawalnama": 12,
       "pages": 1,
       "words": 514
     }
@@ -160,9 +160,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 10,
-      "masail": 0,
+      "masail": 3,
       "waqiat": 0,
-      "sawalnama": 10,
+      "sawalnama": 12,
       "pages": 2,
       "words": 133
     }
@@ -180,9 +180,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 3,
       "aqaid": 16,
-      "masail": 1,
+      "masail": 55,
       "waqiat": 1,
-      "sawalnama": 14,
+      "sawalnama": 60,
       "pages": 5,
       "words": 2235
     }
@@ -200,9 +200,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 6,
       "aqaid": 18,
-      "masail": 0,
+      "masail": 94,
       "waqiat": 1,
-      "sawalnama": 16,
+      "sawalnama": 106,
       "pages": 8,
       "words": 4731
     }
@@ -220,9 +220,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 7,
-      "masail": 0,
+      "masail": 52,
       "waqiat": 1,
-      "sawalnama": 6,
+      "sawalnama": 53,
       "pages": 5,
       "words": 3850
     }
@@ -240,9 +240,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 10,
       "ahadith": 12,
       "aqaid": 20,
-      "masail": 11,
+      "masail": 89,
       "waqiat": 2,
-      "sawalnama": 17,
+      "sawalnama": 102,
       "pages": 14,
       "words": 7595
     }
@@ -260,9 +260,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 19,
-      "masail": 7,
+      "masail": 48,
       "waqiat": 0,
-      "sawalnama": 26,
+      "sawalnama": 54,
       "pages": 5,
       "words": 2191
     }
@@ -280,9 +280,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 5,
-      "masail": 12,
+      "masail": 29,
       "waqiat": 0,
-      "sawalnama": 18,
+      "sawalnama": 31,
       "pages": 3,
       "words": 940
     }
@@ -300,9 +300,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 5,
       "aqaid": 5,
-      "masail": 4,
+      "masail": 49,
       "waqiat": 1,
-      "sawalnama": 1,
+      "sawalnama": 51,
       "pages": 5,
       "words": 2901
     }
@@ -320,9 +320,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 5,
       "aqaid": 3,
-      "masail": 21,
+      "masail": 48,
       "waqiat": 1,
-      "sawalnama": 13,
+      "sawalnama": 49,
       "pages": 12,
       "words": 5578
     }
@@ -340,9 +340,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 65,
+      "masail": 77,
       "waqiat": 1,
-      "sawalnama": 55,
+      "sawalnama": 78,
       "pages": 6,
       "words": 2585
     }
@@ -360,9 +360,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 10,
       "aqaid": 3,
-      "masail": 30,
+      "masail": 49,
       "waqiat": 4,
-      "sawalnama": 12,
+      "sawalnama": 51,
       "pages": 17,
       "words": 8478
     }
@@ -380,9 +380,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 10,
+      "masail": 46,
       "waqiat": 1,
-      "sawalnama": 0,
+      "sawalnama": 46,
       "pages": 5,
       "words": 2446
     }
@@ -400,9 +400,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 0,
-      "masail": 17,
+      "masail": 45,
       "waqiat": 3,
-      "sawalnama": 5,
+      "sawalnama": 45,
       "pages": 12,
       "words": 6090
     }
@@ -420,9 +420,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 1,
-      "masail": 23,
+      "masail": 47,
       "waqiat": 0,
-      "sawalnama": 19,
+      "sawalnama": 47,
       "pages": 4,
       "words": 1951
     }
@@ -440,9 +440,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 0,
-      "masail": 39,
+      "masail": 64,
       "waqiat": 1,
-      "sawalnama": 31,
+      "sawalnama": 64,
       "pages": 13,
       "words": 7114
     }
@@ -460,9 +460,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 70,
+      "masail": 94,
       "waqiat": 2,
-      "sawalnama": 63,
+      "sawalnama": 95,
       "pages": 13,
       "words": 5896
     }
@@ -480,9 +480,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 7,
       "aqaid": 1,
-      "masail": 9,
+      "masail": 46,
       "waqiat": 0,
-      "sawalnama": 5,
+      "sawalnama": 47,
       "pages": 8,
       "words": 3664
     }
@@ -500,9 +500,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 7,
       "ahadith": 48,
       "aqaid": 9,
-      "masail": 10,
+      "masail": 22,
       "waqiat": 1,
-      "sawalnama": 4,
+      "sawalnama": 30,
       "pages": 5,
       "words": 3813
     }
@@ -520,9 +520,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 14,
       "aqaid": 3,
-      "masail": 41,
+      "masail": 40,
       "waqiat": 0,
-      "sawalnama": 38,
+      "sawalnama": 43,
       "pages": 6,
       "words": 4377
     }
@@ -542,7 +542,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 4,
       "masail": 75,
       "waqiat": 2,
-      "sawalnama": 60,
+      "sawalnama": 78,
       "pages": 7,
       "words": 5316
     }
@@ -562,7 +562,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 7,
       "masail": 280,
       "waqiat": 5,
-      "sawalnama": 276,
+      "sawalnama": 287,
       "pages": 26,
       "words": 21510
     }
@@ -582,7 +582,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 2,
       "masail": 82,
       "waqiat": 0,
-      "sawalnama": 71,
+      "sawalnama": 84,
       "pages": 6,
       "words": 4353
     }
@@ -602,7 +602,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 1,
       "masail": 87,
       "waqiat": 2,
-      "sawalnama": 69,
+      "sawalnama": 88,
       "pages": 7,
       "words": 5509
     }
@@ -622,7 +622,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 6,
       "masail": 73,
       "waqiat": 6,
-      "sawalnama": 65,
+      "sawalnama": 79,
       "pages": 9,
       "words": 6892
     }
@@ -642,7 +642,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 47,
       "waqiat": 4,
-      "sawalnama": 42,
+      "sawalnama": 50,
       "pages": 4,
       "words": 2648
     }
@@ -662,7 +662,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 166,
       "waqiat": 4,
-      "sawalnama": 161,
+      "sawalnama": 166,
       "pages": 14,
       "words": 10638
     }
@@ -680,9 +680,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 27,
       "aqaid": 5,
-      "masail": 10,
+      "masail": 22,
       "waqiat": 1,
-      "sawalnama": 10,
+      "sawalnama": 26,
       "pages": 3,
       "words": 2429
     }
@@ -700,9 +700,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 4,
       "ahadith": 3,
       "aqaid": 2,
-      "masail": 32,
+      "masail": 68,
       "waqiat": 0,
-      "sawalnama": 37,
+      "sawalnama": 71,
       "pages": 4,
       "words": 2349
     }
@@ -720,9 +720,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 14,
       "ahadith": 17,
       "aqaid": 2,
-      "masail": 5,
+      "masail": 52,
       "waqiat": 1,
-      "sawalnama": 21,
+      "sawalnama": 64,
       "pages": 4,
       "words": 2780
     }
@@ -740,9 +740,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 39,
       "aqaid": 7,
-      "masail": 1,
+      "masail": 44,
       "waqiat": 3,
-      "sawalnama": 9,
+      "sawalnama": 57,
       "pages": 3,
       "words": 2301
     }
@@ -760,9 +760,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 7,
       "aqaid": 15,
-      "masail": 21,
+      "masail": 91,
       "waqiat": 1,
-      "sawalnama": 48,
+      "sawalnama": 110,
       "pages": 4,
       "words": 3034
     }
@@ -780,9 +780,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 11,
       "aqaid": 3,
-      "masail": 15,
+      "masail": 94,
       "waqiat": 21,
-      "sawalnama": 30,
+      "sawalnama": 110,
       "pages": 5,
       "words": 3737
     }
@@ -800,9 +800,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 18,
       "ahadith": 168,
       "aqaid": 37,
-      "masail": 280,
+      "masail": 279,
       "waqiat": 21,
-      "sawalnama": 244,
+      "sawalnama": 334,
       "pages": 55,
       "words": 39202
     }
@@ -822,7 +822,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 94,
       "waqiat": 1,
-      "sawalnama": 50,
+      "sawalnama": 97,
       "pages": 6,
       "words": 4266
     }
@@ -842,7 +842,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 34,
       "waqiat": 1,
-      "sawalnama": 18,
+      "sawalnama": 34,
       "pages": 2,
       "words": 1324
     }
@@ -860,9 +860,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 80,
+      "masail": 79,
       "waqiat": 0,
-      "sawalnama": 42,
+      "sawalnama": 81,
       "pages": 5,
       "words": 3473
     }
@@ -882,7 +882,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 48,
       "waqiat": 2,
-      "sawalnama": 30,
+      "sawalnama": 49,
       "pages": 4,
       "words": 2924
     }
@@ -900,9 +900,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 3,
       "aqaid": 0,
-      "masail": 81,
+      "masail": 80,
       "waqiat": 5,
-      "sawalnama": 73,
+      "sawalnama": 84,
       "pages": 9,
       "words": 5545
     }
@@ -920,9 +920,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 25,
       "aqaid": 4,
-      "masail": 50,
+      "masail": 54,
       "waqiat": 3,
-      "sawalnama": 45,
+      "sawalnama": 58,
       "pages": 9,
       "words": 6751
     }
@@ -940,9 +940,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 4,
       "ahadith": 3,
       "aqaid": 3,
-      "masail": 3,
+      "masail": 23,
       "waqiat": 0,
-      "sawalnama": 0,
+      "sawalnama": 25,
       "pages": 7,
       "words": 5597
     }
@@ -960,9 +960,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 6,
       "ahadith": 47,
       "aqaid": 12,
-      "masail": 71,
+      "masail": 76,
       "waqiat": 7,
-      "sawalnama": 59,
+      "sawalnama": 86,
       "pages": 21,
       "words": 17748
     }
@@ -980,9 +980,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 21,
       "aqaid": 8,
-      "masail": 63,
+      "masail": 68,
       "waqiat": 4,
-      "sawalnama": 50,
+      "sawalnama": 74,
       "pages": 15,
       "words": 12543
     }
@@ -1000,9 +1000,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 0,
-      "masail": 25,
+      "masail": 29,
       "waqiat": 2,
-      "sawalnama": 14,
+      "sawalnama": 29,
       "pages": 4,
       "words": 2816
     }
@@ -1020,9 +1020,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 2,
       "aqaid": 1,
-      "masail": 219,
+      "masail": 222,
       "waqiat": 2,
-      "sawalnama": 210,
+      "sawalnama": 224,
       "pages": 14,
       "words": 11663
     }
@@ -1040,9 +1040,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 7,
       "aqaid": 1,
-      "masail": 58,
+      "masail": 61,
       "waqiat": 2,
-      "sawalnama": 55,
+      "sawalnama": 63,
       "pages": 6,
       "words": 4142
     }
@@ -1060,9 +1060,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 36,
       "aqaid": 13,
-      "masail": 29,
+      "masail": 32,
       "waqiat": 3,
-      "sawalnama": 26,
+      "sawalnama": 42,
       "pages": 10,
       "words": 7500
     }
@@ -1080,9 +1080,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 17,
       "aqaid": 1,
-      "masail": 68,
+      "masail": 81,
       "waqiat": 9,
-      "sawalnama": 64,
+      "sawalnama": 87,
       "pages": 7,
       "words": 6069
     }
@@ -1100,9 +1100,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 4,
       "aqaid": 1,
-      "masail": 86,
+      "masail": 98,
       "waqiat": 0,
-      "sawalnama": 79,
+      "sawalnama": 103,
       "pages": 7,
       "words": 4735
     }
@@ -1120,9 +1120,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 42,
+      "masail": 53,
       "waqiat": 0,
-      "sawalnama": 33,
+      "sawalnama": 53,
       "pages": 3,
       "words": 2102
     }
@@ -1140,9 +1140,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 61,
+      "masail": 73,
       "waqiat": 2,
-      "sawalnama": 63,
+      "sawalnama": 77,
       "pages": 6,
       "words": 4214
     }
@@ -1160,9 +1160,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 2,
       "aqaid": 0,
-      "masail": 54,
+      "masail": 66,
       "waqiat": 1,
-      "sawalnama": 55,
+      "sawalnama": 67,
       "pages": 5,
       "words": 3508
     }
@@ -1180,9 +1180,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 5,
       "aqaid": 0,
-      "masail": 73,
+      "masail": 82,
       "waqiat": 2,
-      "sawalnama": 82,
+      "sawalnama": 95,
       "pages": 9,
       "words": 7549
     }
@@ -1200,9 +1200,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 3,
       "aqaid": 1,
-      "masail": 64,
+      "masail": 75,
       "waqiat": 0,
-      "sawalnama": 63,
+      "sawalnama": 79,
       "pages": 6,
       "words": 4733
     }
@@ -1220,9 +1220,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 25,
       "aqaid": 5,
-      "masail": 28,
+      "masail": 37,
       "waqiat": 1,
-      "sawalnama": 25,
+      "sawalnama": 42,
       "pages": 8,
       "words": 6246
     }
@@ -1242,7 +1242,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 1,
       "masail": 74,
       "waqiat": 3,
-      "sawalnama": 75,
+      "sawalnama": 83,
       "pages": 8,
       "words": 6192
     }
@@ -1262,7 +1262,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 37,
       "waqiat": 0,
-      "sawalnama": 37,
+      "sawalnama": 42,
       "pages": 4,
       "words": 2383
     }
@@ -1280,9 +1280,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 4,
       "aqaid": 1,
-      "masail": 134,
+      "masail": 133,
       "waqiat": 3,
-      "sawalnama": 155,
+      "sawalnama": 162,
       "pages": 14,
       "words": 11477
     }
@@ -1302,7 +1302,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 155,
       "waqiat": 1,
-      "sawalnama": 181,
+      "sawalnama": 195,
       "pages": 15,
       "words": 12307
     }
@@ -1322,7 +1322,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 73,
       "waqiat": 0,
-      "sawalnama": 81,
+      "sawalnama": 85,
       "pages": 7,
       "words": 4555
     }
@@ -1362,7 +1362,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 64,
       "waqiat": 2,
-      "sawalnama": 55,
+      "sawalnama": 70,
       "pages": 7,
       "words": 5918
     }
@@ -1380,9 +1380,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 8,
       "aqaid": 2,
-      "masail": 81,
+      "masail": 75,
       "waqiat": 1,
-      "sawalnama": 73,
+      "sawalnama": 82,
       "pages": 8,
       "words": 5885
     }
@@ -1402,7 +1402,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 43,
       "waqiat": 0,
-      "sawalnama": 43,
+      "sawalnama": 44,
       "pages": 6,
       "words": 4149
     }
@@ -1422,7 +1422,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 1,
       "masail": 157,
       "waqiat": 3,
-      "sawalnama": 175,
+      "sawalnama": 184,
       "pages": 18,
       "words": 15214
     }
@@ -1440,9 +1440,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 6,
       "ahadith": 29,
       "aqaid": 5,
-      "masail": 168,
+      "masail": 166,
       "waqiat": 7,
-      "sawalnama": 162,
+      "sawalnama": 183,
       "pages": 16,
       "words": 14368
     }
@@ -1460,9 +1460,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 157,
+      "masail": 156,
       "waqiat": 1,
-      "sawalnama": 184,
+      "sawalnama": 191,
       "pages": 14,
       "words": 10763
     }
@@ -1482,7 +1482,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 12,
       "masail": 161,
       "waqiat": 13,
-      "sawalnama": 183,
+      "sawalnama": 188,
       "pages": 22,
       "words": 17494
     }
@@ -1522,7 +1522,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 3,
       "masail": 81,
       "waqiat": 5,
-      "sawalnama": 82,
+      "sawalnama": 88,
       "pages": 10,
       "words": 8009
     }
@@ -1540,9 +1540,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 4,
       "ahadith": 9,
       "aqaid": 4,
-      "masail": 71,
+      "masail": 70,
       "waqiat": 2,
-      "sawalnama": 69,
+      "sawalnama": 73,
       "pages": 9,
       "words": 7347
     }
@@ -1560,9 +1560,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 19,
       "aqaid": 0,
-      "masail": 84,
+      "masail": 83,
       "waqiat": 7,
-      "sawalnama": 78,
+      "sawalnama": 84,
       "pages": 10,
       "words": 9180
     }
@@ -1582,7 +1582,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 0,
       "masail": 124,
       "waqiat": 17,
-      "sawalnama": 124,
+      "sawalnama": 132,
       "pages": 13,
       "words": 12475
     }
@@ -1600,9 +1600,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 12,
       "aqaid": 2,
-      "masail": 138,
+      "masail": 136,
       "waqiat": 12,
-      "sawalnama": 135,
+      "sawalnama": 147,
       "pages": 14,
       "words": 12721
     }
@@ -1620,9 +1620,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 261,
+      "masail": 256,
       "waqiat": 25,
-      "sawalnama": 256,
+      "sawalnama": 267,
       "pages": 21,
       "words": 18317
     }
@@ -1640,9 +1640,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 23,
       "aqaid": 4,
-      "masail": 115,
+      "masail": 113,
       "waqiat": 16,
-      "sawalnama": 107,
+      "sawalnama": 127,
       "pages": 25,
       "words": 22922
     }
@@ -1660,9 +1660,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 13,
       "aqaid": 1,
-      "masail": 205,
+      "masail": 204,
       "waqiat": 7,
-      "sawalnama": 220,
+      "sawalnama": 230,
       "pages": 17,
       "words": 15618
     }
@@ -1680,9 +1680,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 39,
       "aqaid": 0,
-      "masail": 151,
+      "masail": 150,
       "waqiat": 11,
-      "sawalnama": 147,
+      "sawalnama": 164,
       "pages": 15,
       "words": 14518
     }
@@ -1700,9 +1700,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 3,
       "aqaid": 1,
-      "masail": 87,
+      "masail": 85,
       "waqiat": 3,
-      "sawalnama": 82,
+      "sawalnama": 87,
       "pages": 7,
       "words": 6818
     }
@@ -1720,9 +1720,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 5,
       "ahadith": 39,
       "aqaid": 4,
-      "masail": 128,
+      "masail": 127,
       "waqiat": 19,
-      "sawalnama": 126,
+      "sawalnama": 141,
       "pages": 16,
       "words": 15380
     }
@@ -1740,9 +1740,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 10,
       "aqaid": 1,
-      "masail": 115,
+      "masail": 113,
       "waqiat": 10,
-      "sawalnama": 105,
+      "sawalnama": 116,
       "pages": 14,
       "words": 13425
     }
@@ -1760,9 +1760,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 52,
+      "masail": 51,
       "waqiat": 5,
-      "sawalnama": 48,
+      "sawalnama": 53,
       "pages": 6,
       "words": 4891
     }
@@ -1780,9 +1780,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 29,
       "aqaid": 4,
-      "masail": 83,
+      "masail": 81,
       "waqiat": 16,
-      "sawalnama": 84,
+      "sawalnama": 89,
       "pages": 12,
       "words": 10657
     }
@@ -1800,9 +1800,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 97,
+      "masail": 96,
       "waqiat": 10,
-      "sawalnama": 95,
+      "sawalnama": 102,
       "pages": 9,
       "words": 7993
     }
@@ -1820,9 +1820,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 9,
       "aqaid": 1,
-      "masail": 223,
+      "masail": 220,
       "waqiat": 25,
-      "sawalnama": 229,
+      "sawalnama": 242,
       "pages": 23,
       "words": 21964
     }
@@ -1840,9 +1840,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 4,
       "aqaid": 0,
-      "masail": 237,
+      "masail": 234,
       "waqiat": 25,
-      "sawalnama": 241,
+      "sawalnama": 256,
       "pages": 23,
       "words": 22617
     }
@@ -1860,9 +1860,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 0,
-      "masail": 176,
+      "masail": 174,
       "waqiat": 20,
-      "sawalnama": 177,
+      "sawalnama": 189,
       "pages": 18,
       "words": 16788
     }
@@ -1880,9 +1880,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 97,
+      "masail": 95,
       "waqiat": 2,
-      "sawalnama": 96,
+      "sawalnama": 103,
       "pages": 12,
       "words": 10836
     }
@@ -1900,9 +1900,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 153,
+      "masail": 151,
       "waqiat": 15,
-      "sawalnama": 151,
+      "sawalnama": 160,
       "pages": 14,
       "words": 12649
     }
@@ -1920,9 +1920,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 24,
       "aqaid": 2,
-      "masail": 168,
+      "masail": 166,
       "waqiat": 17,
-      "sawalnama": 162,
+      "sawalnama": 175,
       "pages": 18,
       "words": 17530
     }
@@ -1940,9 +1940,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 106,
+      "masail": 105,
       "waqiat": 6,
-      "sawalnama": 107,
+      "sawalnama": 115,
       "pages": 11,
       "words": 10690
     }
@@ -1960,9 +1960,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 1,
-      "masail": 235,
+      "masail": 230,
       "waqiat": 9,
-      "sawalnama": 226,
+      "sawalnama": 239,
       "pages": 17,
       "words": 16443
     }
@@ -1980,9 +1980,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 14,
       "aqaid": 6,
-      "masail": 172,
+      "masail": 171,
       "waqiat": 13,
-      "sawalnama": 170,
+      "sawalnama": 180,
       "pages": 15,
       "words": 14681
     }
@@ -2000,9 +2000,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 8,
       "aqaid": 0,
-      "masail": 107,
+      "masail": 104,
       "waqiat": 6,
-      "sawalnama": 113,
+      "sawalnama": 120,
       "pages": 11,
       "words": 10544
     }
@@ -2020,9 +2020,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 4,
       "ahadith": 10,
       "aqaid": 0,
-      "masail": 154,
+      "masail": 150,
       "waqiat": 12,
-      "sawalnama": 161,
+      "sawalnama": 171,
       "pages": 15,
       "words": 14469
     }
@@ -2040,9 +2040,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 31,
       "aqaid": 1,
-      "masail": 59,
+      "masail": 145,
       "waqiat": 3,
-      "sawalnama": 53,
+      "sawalnama": 146,
       "pages": 7,
       "words": 6309
     }
@@ -2060,9 +2060,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 26,
       "aqaid": 1,
-      "masail": 118,
+      "masail": 204,
       "waqiat": 9,
-      "sawalnama": 108,
+      "sawalnama": 207,
       "pages": 11,
       "words": 10048
     }
@@ -2080,9 +2080,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 11,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 61,
       "waqiat": 1,
-      "sawalnama": 16,
+      "sawalnama": 61,
       "pages": 3,
       "words": 2249
     }
@@ -2102,7 +2102,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 6,
       "masail": 91,
       "waqiat": 22,
-      "sawalnama": 88,
+      "sawalnama": 98,
       "pages": 17,
       "words": 14858
     }
@@ -2122,7 +2122,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 13,
       "masail": 88,
       "waqiat": 14,
-      "sawalnama": 78,
+      "sawalnama": 99,
       "pages": 17,
       "words": 14175
     }
@@ -2140,9 +2140,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 4,
       "ahadith": 91,
       "aqaid": 10,
-      "masail": 119,
+      "masail": 118,
       "waqiat": 23,
-      "sawalnama": 105,
+      "sawalnama": 130,
       "pages": 18,
       "words": 15080
     }
@@ -2160,9 +2160,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 60,
       "aqaid": 13,
-      "masail": 58,
+      "masail": 54,
       "waqiat": 6,
-      "sawalnama": 46,
+      "sawalnama": 61,
       "pages": 11,
       "words": 8281
     }
@@ -2182,7 +2182,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 14,
       "masail": 52,
       "waqiat": 12,
-      "sawalnama": 49,
+      "sawalnama": 55,
       "pages": 15,
       "words": 13069
     }
@@ -2200,9 +2200,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 5,
       "ahadith": 41,
       "aqaid": 10,
-      "masail": 24,
+      "masail": 23,
       "waqiat": 2,
-      "sawalnama": 19,
+      "sawalnama": 33,
       "pages": 10,
       "words": 9821
     }
@@ -2222,7 +2222,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 26,
       "masail": 45,
       "waqiat": 23,
-      "sawalnama": 28,
+      "sawalnama": 60,
       "pages": 17,
       "words": 14489
     }
@@ -2242,7 +2242,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 2,
       "masail": 62,
       "waqiat": 10,
-      "sawalnama": 54,
+      "sawalnama": 64,
       "pages": 10,
       "words": 7611
     }
@@ -2262,7 +2262,7 @@ export const ALL_TOPICS: TopicMeta[] = [
       "aqaid": 16,
       "masail": 45,
       "waqiat": 5,
-      "sawalnama": 39,
+      "sawalnama": 50,
       "pages": 9,
       "words": 7066
     }
@@ -2280,9 +2280,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 3,
       "ahadith": 72,
       "aqaid": 5,
-      "masail": 124,
+      "masail": 123,
       "waqiat": 16,
-      "sawalnama": 117,
+      "sawalnama": 130,
       "pages": 21,
       "words": 18086
     }
@@ -2300,9 +2300,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 12,
       "aqaid": 0,
-      "masail": 76,
+      "masail": 74,
       "waqiat": 4,
-      "sawalnama": 68,
+      "sawalnama": 74,
       "pages": 6,
       "words": 5920
     }
@@ -2320,9 +2320,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 8,
       "aqaid": 0,
-      "masail": 202,
+      "masail": 200,
       "waqiat": 11,
-      "sawalnama": 205,
+      "sawalnama": 215,
       "pages": 20,
       "words": 18944
     }
@@ -2340,9 +2340,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 4,
       "ahadith": 51,
       "aqaid": 6,
-      "masail": 220,
+      "masail": 211,
       "waqiat": 11,
-      "sawalnama": 214,
+      "sawalnama": 226,
       "pages": 21,
       "words": 19596
     }
@@ -2360,9 +2360,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 328,
+      "masail": 326,
       "waqiat": 15,
-      "sawalnama": 363,
+      "sawalnama": 362,
       "pages": 24,
       "words": 22023
     }
@@ -2380,9 +2380,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 6,
       "ahadith": 19,
       "aqaid": 6,
-      "masail": 58,
+      "masail": 97,
       "waqiat": 8,
-      "sawalnama": 48,
+      "sawalnama": 103,
       "pages": 12,
       "words": 10206
     }
@@ -2400,9 +2400,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 130,
+      "masail": 160,
       "waqiat": 22,
-      "sawalnama": 124,
+      "sawalnama": 165,
       "pages": 13,
       "words": 11498
     }
@@ -2420,9 +2420,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 2,
-      "masail": 276,
+      "masail": 308,
       "waqiat": 25,
-      "sawalnama": 270,
+      "sawalnama": 312,
       "pages": 22,
       "words": 19314
     }
@@ -2440,9 +2440,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 6,
       "ahadith": 20,
       "aqaid": 11,
-      "masail": 6,
+      "masail": 226,
       "waqiat": 5,
-      "sawalnama": 2,
+      "sawalnama": 232,
       "pages": 17,
       "words": 15451
     }
@@ -2460,9 +2460,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 3,
       "aqaid": 2,
-      "masail": 4,
+      "masail": 71,
       "waqiat": 2,
-      "sawalnama": 0,
+      "sawalnama": 72,
       "pages": 5,
       "words": 4643
     }
@@ -2480,9 +2480,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 3,
       "aqaid": 7,
-      "masail": 13,
+      "masail": 178,
       "waqiat": 5,
-      "sawalnama": 15,
+      "sawalnama": 189,
       "pages": 14,
       "words": 12001
     }
@@ -2500,9 +2500,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 24,
       "aqaid": 2,
-      "masail": 113,
+      "masail": 188,
       "waqiat": 2,
-      "sawalnama": 98,
+      "sawalnama": 189,
       "pages": 6,
       "words": 4901
     }
@@ -2520,9 +2520,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 56,
+      "masail": 74,
       "waqiat": 0,
-      "sawalnama": 54,
+      "sawalnama": 74,
       "pages": 2,
       "words": 1502
     }
@@ -2540,9 +2540,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 52,
+      "masail": 148,
       "waqiat": 0,
-      "sawalnama": 49,
+      "sawalnama": 148,
       "pages": 6,
       "words": 5685
     }
@@ -2560,9 +2560,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 98,
       "waqiat": 0,
-      "sawalnama": 22,
+      "sawalnama": 98,
       "pages": 5,
       "words": 4195
     }
@@ -2580,9 +2580,9 @@ export const ALL_TOPICS: TopicMeta[] = [
       "ayat": 2,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 30,
+      "masail": 51,
       "waqiat": 2,
-      "sawalnama": 30,
+      "sawalnama": 53,
       "pages": 4,
       "words": 3225
     }

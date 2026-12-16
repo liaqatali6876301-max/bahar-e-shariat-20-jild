@@ -171,27 +171,8 @@ export const INLINE_GLOSSARY_RULES: InlineGlossaryRule[] = [
   { key: 'hajb', termPattern: /حجب/g, meaning: 'قریبی وارث کی وجہ سے دوسرے کا حصہ کم یا بند ہونا' },
   { key: 'awl', termPattern: /عول/g, meaning: 'وارثوں کے حصے بڑھ جانے پر برابر کٹوتی' },
   { key: 'munasikha', termPattern: /مناسخہ/g, meaning: 'ترکہ تقسیم ہونے سے پہلے کسی وارث کے فوت ہونے کا حساب' },
-  { key: 'khuntha', termPattern: /خنثیٰ/g, meaning: 'ایسا شخص جس میں مرد و عورت دونوں کی علامات ہوں' },
-  { key: 'takharuj', termPattern: /تخارج/g, meaning: 'کچھ مال لے کر وراثت یا شرکت سے صلحاً دستبردار ہونا' },
-
-  // مشکل ادبی / عربی و فارسی الفاظ جو عام متن میں آتے ہیں
-  { key: 'qasdan', termPattern: /قصداً/g, meaning: 'جان بوجھ کر' },
-  { key: 'sahwan', termPattern: /سہواً/g, meaning: 'بھولے سے' },
-  { key: 'sharan', termPattern: /شرعاً/g, meaning: 'شریعت کی رو سے' },
-  { key: 'aqlan', termPattern: /عقلاً/g, meaning: 'عقل کے لحاظ سے' },
-  { key: 'basharteka', termPattern: /بشرطیکہ/g, meaning: 'اس شرط کے ساتھ کہ' },
-  { key: 'biljumla', termPattern: /بالجملہ/g, meaning: 'مجموعی طور پر' },
-  { key: 'bila-uzr', termPattern: /بلا\s*عذر/g, meaning: 'بغیر کسی مجبوری کے' },
-  { key: 'mutlaqan', termPattern: /مطلقاً/g, meaning: 'بغیر کسی قید کے' },
-  { key: 'ijma', termPattern: /اجماع/g, meaning: 'تمام علماء کا اتفاق' },
-  { key: 'mutawatir', termPattern: /متواتر/g, meaning: 'لگاتار تواتر سے ثابت' },
-  { key: 'mauquf', termPattern: /موقوف/g, meaning: 'منحصر یا رکا ہوا' },
-  { key: 'munqati', termPattern: /منقطع/g, meaning: 'ٹوٹا یا بند ہوا' },
-  { key: 'mutafarriq', termPattern: /متفرق/g, meaning: 'الگ الگ بکھرا ہوا' },
-  { key: 'qalil', termPattern: /قلیل/g, meaning: 'تھوڑا' },
-  { key: 'kathir', termPattern: /کثیر/g, meaning: 'زیادہ' },
-  { key: 'adna', termPattern: /ادنیٰ/g, meaning: 'ذرا سا بھی' },
-  { key: 'istitaat', termPattern: /استطاعت/g, meaning: 'طاقت و مالی وسعت' },
+  { key: 'khuntha', termPattern: /خنثیٰ/g, meaning: 'جس میں مرد و عورت دونوں کی علامات ہوں' },
+  { key: 'takharuj', termPattern: /تخارج/g, meaning: 'کچھ مال لے کر وراثت سے صلحاً دستبردار ہونا' },
 ];
 
 const URDU_CHAR_RE = /[\u0600-\u06FF]/;

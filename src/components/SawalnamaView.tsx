@@ -283,7 +283,7 @@ export const SawalnamaView: React.FC<SawalnamaViewProps> = ({
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="سوالنامہ میں کوئی لفظ یا سوال تلاش کریں..."
-              className="w-full rounded-xl border border-blue-200/20 bg-[#061124] py-2.5 pr-10 pl-4 text-xs sm:text-sm font-bold text-white placeholder:text-blue-200/60 focus:border-[#E5C158] focus:outline-none"
+              className="w-full rounded-xl border border-blue-200/20 bg-[#061124] py-2.5 pr-10 pl-4 text-xs sm:text-sm font-bold leading-[1.9] text-white placeholder:text-blue-200/60 focus:border-[#E5C158] focus:outline-none"
             />
           </div>
 
@@ -292,7 +292,7 @@ export const SawalnamaView: React.FC<SawalnamaViewProps> = ({
               aria-label="موضوع منتخب کریں"
               value={selectedTopicId}
               onChange={(e) => setSelectedTopicId(e.target.value)}
-              className="w-full cursor-pointer rounded-xl border border-blue-200/20 bg-[#061124] px-3.5 py-2.5 text-xs sm:text-sm font-bold text-white focus:border-[#E5C158] focus:outline-none"
+              className="w-full min-h-[46px] cursor-pointer rounded-xl border border-blue-200/20 bg-[#061124] px-3.5 py-2 text-xs sm:text-sm font-bold leading-[1.9] text-white focus:border-[#E5C158] focus:outline-none"
             >
               <option value="all">
                 تمام موضوعات ({TOTAL_SAWALNAMA_COUNT.toLocaleString('en-US')} سوالات)
@@ -438,19 +438,19 @@ export const SawalnamaView: React.FC<SawalnamaViewProps> = ({
                 </div>
 
                 {/* Question */}
-                <h2 className="mt-4 text-lg sm:text-xl font-bold text-white leading-[2.35]">
+                <h2 className="mt-4 text-base sm:text-lg font-bold text-white leading-[2.25]">
                   <span className="text-[#E5C158] ml-2">سوال:</span>
-                  {annotateDifficultWords(item.question)}
+                  {item.question}
                 </h2>
 
                 {/* Answer */}
                 {isRevealed ? (
-                  <div className="mt-4 rounded-xl border border-[#E5C158]/25 bg-[#102852]/75 px-5 py-4">
-                    <p className="text-base sm:text-lg font-bold text-white leading-[2.4]">
+                  <div className="mt-3.5 rounded-xl border border-[#E5C158]/20 bg-[#102852]/65 px-4 py-3.5">
+                    <p className="text-sm sm:text-base font-bold text-white leading-[2.35]">
                       <span className="text-[#E5C158] ml-2">جواب:</span>
-                      {annotateDifficultWords(item.answer)}
+                      {item.answer}
                     </p>
-                    <p className="mt-2 text-xs font-bold text-blue-200/80">
+                    <p className="mt-2 text-xs font-bold text-blue-200/75">
                       حوالہ: {item.reference}
                     </p>
                   </div>

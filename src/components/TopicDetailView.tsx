@@ -1177,7 +1177,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
           >
             <span className="inline-flex items-center gap-1.5 min-w-0">
               <ChevronRight className="h-4 w-4 shrink-0 text-[#E5C158]" aria-hidden="true" />
-              <span className="truncate">پچھلا: {prevTopic.title}</span>
+              <span className="break-words leading-[1.95]">پچھلا: {prevTopic.title}</span>
             </span>
           </button>
         )}
@@ -1188,7 +1188,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
             onClick={() => onSelectTopic(nextTopic.id, 'overview')}
             className="cursor-pointer flex w-full items-center justify-between gap-2 rounded-xl border border-blue-200/20 bg-[#0B1D3D] px-4 py-3 text-right text-xs sm:text-sm font-bold text-white hover:border-[#E5C158] hover:text-[#E5C158]"
           >
-            <span className="truncate">اگلا: {nextTopic.title}</span>
+            <span className="break-words leading-[1.95]">اگلا: {nextTopic.title}</span>
             <ChevronLeft className="h-4 w-4 shrink-0 text-[#E5C158]" aria-hidden="true" />
           </button>
         )}

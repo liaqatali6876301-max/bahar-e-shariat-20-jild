@@ -17,27 +17,27 @@ export interface SpeechSeriesMeta {
   };
 }
 
-export const TOTAL_SPEECHES_COUNT = 635;
+export const TOTAL_SPEECHES_COUNT = 666;
 
 export const TOPIC_SPEECH_COUNTS: Record<string, number> = {
-  "t-001": 2,
-  "t-002": 3,
+  "t-001": 3,
+  "t-002": 4,
   "t-003": 1,
   "t-004": 1,
-  "t-005": 1,
-  "t-006": 2,
-  "t-007": 2,
-  "t-008": 5,
-  "t-009": 1,
-  "t-010": 1,
-  "t-011": 2,
+  "t-005": 2,
+  "t-006": 4,
+  "t-007": 3,
+  "t-008": 6,
+  "t-009": 2,
+  "t-010": 2,
+  "t-011": 3,
   "t-012": 3,
   "t-013": 1,
   "t-014": 4,
   "t-015": 1,
   "t-016": 3,
-  "t-017": 1,
-  "t-018": 2,
+  "t-017": 2,
+  "t-018": 3,
   "t-019": 3,
   "t-020": 2,
   "t-021": 2,
@@ -50,11 +50,11 @@ export const TOPIC_SPEECH_COUNTS: Record<string, number> = {
   "t-028": 2,
   "t-029": 6,
   "t-030": 2,
-  "t-031": 1,
-  "t-032": 2,
-  "t-033": 2,
-  "t-034": 2,
-  "t-035": 3,
+  "t-031": 2,
+  "t-032": 3,
+  "t-033": 3,
+  "t-034": 3,
+  "t-035": 4,
   "t-036": 19,
   "t-037": 3,
   "t-038": 1,
@@ -70,7 +70,7 @@ export const TOPIC_SPEECH_COUNTS: Record<string, number> = {
   "t-048": 2,
   "t-049": 4,
   "t-050": 3,
-  "t-051": 2,
+  "t-051": 3,
   "t-052": 1,
   "t-053": 2,
   "t-054": 2,
@@ -93,7 +93,7 @@ export const TOPIC_SPEECH_COUNTS: Record<string, number> = {
   "t-071": 2,
   "t-072": 4,
   "t-073": 4,
-  "t-074": 7,
+  "t-074": 6,
   "t-075": 8,
   "t-076": 9,
   "t-077": 13,
@@ -104,7 +104,7 @@ export const TOPIC_SPEECH_COUNTS: Record<string, number> = {
   "t-082": 13,
   "t-083": 9,
   "t-084": 3,
-  "t-085": 10,
+  "t-085": 9,
   "t-086": 6,
   "t-087": 13,
   "t-088": 16,
@@ -113,12 +113,12 @@ export const TOPIC_SPEECH_COUNTS: Record<string, number> = {
   "t-091": 9,
   "t-092": 11,
   "t-093": 6,
-  "t-094": 11,
+  "t-094": 10,
   "t-095": 11,
   "t-096": 7,
-  "t-097": 10,
-  "t-098": 3,
-  "t-099": 8,
+  "t-097": 9,
+  "t-098": 5,
+  "t-099": 9,
   "t-100": 2,
   "t-101": 8,
   "t-102": 7,
@@ -134,17 +134,17 @@ export const TOPIC_SPEECH_COUNTS: Record<string, number> = {
   "t-112": 12,
   "t-113": 13,
   "t-114": 12,
-  "t-115": 6,
+  "t-115": 7,
   "t-116": 7,
-  "t-117": 11,
-  "t-118": 9,
-  "t-119": 3,
-  "t-120": 7,
-  "t-121": 3,
+  "t-117": 12,
+  "t-118": 13,
+  "t-119": 4,
+  "t-120": 9,
+  "t-121": 5,
   "t-122": 1,
-  "t-123": 3,
-  "t-124": 2,
-  "t-125": 2
+  "t-123": 4,
+  "t-124": 3,
+  "t-125": 3
 };
 
 export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
@@ -154,15 +154,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "topicId": "t-001",
     "topicOrder": 1,
     "partNumber": 1,
-    "totalParts": 2,
-    "title": "توحید — ذات و صفاتِ الٰہی — حصہ 1 از 2",
-    "estimatedMinutes": 50,
-    "wordCount": 2403,
+    "totalParts": 3,
+    "title": "توحید — ذات و صفاتِ الٰہی — حصہ 1 از 3",
+    "estimatedMinutes": 59,
+    "wordCount": 3531,
     "counts": {
       "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 17,
-      "masail": 3,
+      "ahadith": 3,
+      "aqaid": 12,
+      "masail": 40,
       "waqiat": 0
     }
   },
@@ -172,362 +172,542 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "topicId": "t-001",
     "topicOrder": 1,
     "partNumber": 2,
-    "totalParts": 2,
-    "title": "توحید — ذات و صفاتِ الٰہی — حصہ 2 از 2",
-    "estimatedMinutes": 58,
-    "wordCount": 3462,
+    "totalParts": 3,
+    "title": "توحید — ذات و صفاتِ الٰہی — حصہ 2 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 3009,
     "counts": {
       "ayat": 1,
-      "ahadith": 1,
-      "aqaid": 17,
-      "masail": 1,
+      "ahadith": 0,
+      "aqaid": 11,
+      "masail": 40,
       "waqiat": 0
     }
   },
   {
     "globalOrder": 3,
-    "speechId": "t-002-sp-1",
-    "topicId": "t-002",
-    "topicOrder": 2,
-    "partNumber": 1,
+    "speechId": "t-001-sp-3",
+    "topicId": "t-001",
+    "topicOrder": 1,
+    "partNumber": 3,
     "totalParts": 3,
-    "title": "رسالت و نبوت اور کتبِ سماویہ — حصہ 1 از 3",
+    "title": "توحید — ذات و صفاتِ الٰہی — حصہ 3 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4096,
+    "wordCount": 4088,
     "counts": {
-      "ayat": 2,
-      "ahadith": 4,
-      "aqaid": 20,
-      "masail": 4,
-      "waqiat": 2
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 11,
+      "masail": 14,
+      "waqiat": 0
     }
   },
   {
     "globalOrder": 4,
-    "speechId": "t-002-sp-2",
+    "speechId": "t-002-sp-1",
     "topicId": "t-002",
     "topicOrder": 2,
-    "partNumber": 2,
-    "totalParts": 3,
-    "title": "رسالت و نبوت اور کتبِ سماویہ — حصہ 2 از 3",
-    "estimatedMinutes": 52,
-    "wordCount": 3128,
+    "partNumber": 1,
+    "totalParts": 4,
+    "title": "رسالت و نبوت اور کتبِ سماویہ — حصہ 1 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3756,
     "counts": {
       "ayat": 1,
-      "ahadith": 4,
-      "aqaid": 20,
-      "masail": 0,
+      "ahadith": 3,
+      "aqaid": 15,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
     "globalOrder": 5,
-    "speechId": "t-002-sp-3",
+    "speechId": "t-002-sp-2",
     "topicId": "t-002",
     "topicOrder": 2,
-    "partNumber": 3,
-    "totalParts": 3,
-    "title": "رسالت و نبوت اور کتبِ سماویہ — حصہ 3 از 3",
-    "estimatedMinutes": 58,
-    "wordCount": 3480,
+    "partNumber": 2,
+    "totalParts": 4,
+    "title": "رسالت و نبوت اور کتبِ سماویہ — حصہ 2 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3703,
     "counts": {
       "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 19,
-      "masail": 0,
+      "ahadith": 4,
+      "aqaid": 15,
+      "masail": 28,
       "waqiat": 1
     }
   },
   {
     "globalOrder": 6,
+    "speechId": "t-002-sp-3",
+    "topicId": "t-002",
+    "topicOrder": 2,
+    "partNumber": 3,
+    "totalParts": 4,
+    "title": "رسالت و نبوت اور کتبِ سماویہ — حصہ 3 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3666,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 2,
+      "aqaid": 15,
+      "masail": 19,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 7,
+    "speechId": "t-002-sp-4",
+    "topicId": "t-002",
+    "topicOrder": 2,
+    "partNumber": 4,
+    "totalParts": 4,
+    "title": "رسالت و نبوت اور کتبِ سماویہ — حصہ 4 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3934,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 14,
+      "masail": 20,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 8,
     "speechId": "t-003-sp-1",
     "topicId": "t-003",
     "topicOrder": 3,
     "partNumber": 1,
     "totalParts": 1,
     "title": "ملائکہ (فرشتے)",
-    "estimatedMinutes": 33,
-    "wordCount": 1989,
+    "estimatedMinutes": 59,
+    "wordCount": 3527,
     "counts": {
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 8,
-      "masail": 9,
+      "masail": 32,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 7,
+    "globalOrder": 9,
     "speechId": "t-004-sp-1",
     "topicId": "t-004",
     "topicOrder": 4,
     "partNumber": 1,
     "totalParts": 1,
     "title": "جن و شیاطین",
-    "estimatedMinutes": 35,
-    "wordCount": 2112,
+    "estimatedMinutes": 39,
+    "wordCount": 2329,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 10,
-      "masail": 14,
+      "masail": 19,
       "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 8,
-    "speechId": "t-005-sp-1",
-    "topicId": "t-005",
-    "topicOrder": 5,
-    "partNumber": 1,
-    "totalParts": 1,
-    "title": "عالمِ برزخ و عذابِ قبر",
-    "estimatedMinutes": 60,
-    "wordCount": 4732,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 3,
-      "aqaid": 16,
-      "masail": 1,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 9,
-    "speechId": "t-006-sp-1",
-    "topicId": "t-006",
-    "topicOrder": 6,
-    "partNumber": 1,
-    "totalParts": 2,
-    "title": "حشر و نشر اور علاماتِ قیامت — حصہ 1 از 2",
-    "estimatedMinutes": 53,
-    "wordCount": 3182,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 9,
-      "masail": 0,
-      "waqiat": 1
     }
   },
   {
     "globalOrder": 10,
-    "speechId": "t-006-sp-2",
-    "topicId": "t-006",
-    "topicOrder": 6,
-    "partNumber": 2,
+    "speechId": "t-005-sp-1",
+    "topicId": "t-005",
+    "topicOrder": 5,
+    "partNumber": 1,
     "totalParts": 2,
-    "title": "حشر و نشر اور علاماتِ قیامت — حصہ 2 از 2",
+    "title": "عالمِ برزخ و عذابِ قبر — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 4237,
+    "wordCount": 3606,
     "counts": {
-      "ayat": 1,
-      "ahadith": 4,
-      "aqaid": 9,
-      "masail": 0,
-      "waqiat": 0
+      "ayat": 0,
+      "ahadith": 2,
+      "aqaid": 8,
+      "masail": 24,
+      "waqiat": 1
     }
   },
   {
     "globalOrder": 11,
-    "speechId": "t-007-sp-1",
-    "topicId": "t-007",
-    "topicOrder": 7,
-    "partNumber": 1,
-    "totalParts": 2,
-    "title": "جنت و دوزخ — حصہ 1 از 2",
-    "estimatedMinutes": 60,
-    "wordCount": 4374,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 4,
-      "masail": 0,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 12,
-    "speechId": "t-007-sp-2",
-    "topicId": "t-007",
-    "topicOrder": 7,
+    "speechId": "t-005-sp-2",
+    "topicId": "t-005",
+    "topicOrder": 5,
     "partNumber": 2,
     "totalParts": 2,
-    "title": "جنت و دوزخ — حصہ 2 از 2",
-    "estimatedMinutes": 50,
-    "wordCount": 1661,
+    "title": "عالمِ برزخ و عذابِ قبر — حصہ 2 از 2",
+    "estimatedMinutes": 60,
+    "wordCount": 4128,
     "counts": {
       "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 3,
-      "masail": 0,
+      "ahadith": 1,
+      "aqaid": 8,
+      "masail": 31,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 13,
-    "speechId": "t-008-sp-1",
-    "topicId": "t-008",
-    "topicOrder": 8,
+    "globalOrder": 12,
+    "speechId": "t-006-sp-1",
+    "topicId": "t-006",
+    "topicOrder": 6,
     "partNumber": 1,
-    "totalParts": 5,
-    "title": "ایمان و کفر اور باطل فرقے — حصہ 1 از 5",
-    "estimatedMinutes": 50,
-    "wordCount": 2761,
+    "totalParts": 4,
+    "title": "حشر و نشر اور علاماتِ قیامت — حصہ 1 از 4",
+    "estimatedMinutes": 54,
+    "wordCount": 3264,
     "counts": {
-      "ayat": 2,
-      "ahadith": 5,
-      "aqaid": 4,
-      "masail": 5,
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 5,
+      "masail": 23,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 14,
-    "speechId": "t-008-sp-2",
-    "topicId": "t-008",
-    "topicOrder": 8,
+    "globalOrder": 13,
+    "speechId": "t-006-sp-2",
+    "topicId": "t-006",
+    "topicOrder": 6,
     "partNumber": 2,
-    "totalParts": 5,
-    "title": "ایمان و کفر اور باطل فرقے — حصہ 2 از 5",
+    "totalParts": 4,
+    "title": "حشر و نشر اور علاماتِ قیامت — حصہ 2 از 4",
     "estimatedMinutes": 50,
-    "wordCount": 3016,
+    "wordCount": 2752,
     "counts": {
-      "ayat": 2,
-      "ahadith": 2,
+      "ayat": 0,
+      "ahadith": 1,
       "aqaid": 4,
-      "masail": 3,
+      "masail": 17,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 14,
+    "speechId": "t-006-sp-3",
+    "topicId": "t-006",
+    "topicOrder": 6,
+    "partNumber": 3,
+    "totalParts": 4,
+    "title": "حشر و نشر اور علاماتِ قیامت — حصہ 3 از 4",
+    "estimatedMinutes": 59,
+    "wordCount": 3519,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 3,
+      "aqaid": 5,
+      "masail": 28,
       "waqiat": 0
     }
   },
   {
     "globalOrder": 15,
-    "speechId": "t-008-sp-3",
-    "topicId": "t-008",
-    "topicOrder": 8,
-    "partNumber": 3,
-    "totalParts": 5,
-    "title": "ایمان و کفر اور باطل فرقے — حصہ 3 از 5",
-    "estimatedMinutes": 60,
-    "wordCount": 4626,
-    "counts": {
-      "ayat": 2,
-      "ahadith": 3,
-      "aqaid": 4,
-      "masail": 1,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 16,
-    "speechId": "t-008-sp-4",
-    "topicId": "t-008",
-    "topicOrder": 8,
+    "speechId": "t-006-sp-4",
+    "topicId": "t-006",
+    "topicOrder": 6,
     "partNumber": 4,
-    "totalParts": 5,
-    "title": "ایمان و کفر اور باطل فرقے — حصہ 4 از 5",
-    "estimatedMinutes": 54,
-    "wordCount": 3262,
+    "totalParts": 4,
+    "title": "حشر و نشر اور علاماتِ قیامت — حصہ 4 از 4",
+    "estimatedMinutes": 59,
+    "wordCount": 3521,
     "counts": {
-      "ayat": 2,
+      "ayat": 0,
       "ahadith": 1,
       "aqaid": 4,
-      "masail": 2,
+      "masail": 26,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 17,
-    "speechId": "t-008-sp-5",
-    "topicId": "t-008",
-    "topicOrder": 8,
-    "partNumber": 5,
-    "totalParts": 5,
-    "title": "ایمان و کفر اور باطل فرقے — حصہ 5 از 5",
-    "estimatedMinutes": 52,
-    "wordCount": 3114,
+    "globalOrder": 16,
+    "speechId": "t-007-sp-1",
+    "topicId": "t-007",
+    "topicOrder": 7,
+    "partNumber": 1,
+    "totalParts": 3,
+    "title": "جنت و دوزخ — حصہ 1 از 3",
+    "estimatedMinutes": 60,
+    "wordCount": 5666,
     "counts": {
-      "ayat": 2,
-      "ahadith": 1,
-      "aqaid": 4,
-      "masail": 0,
+      "ayat": 1,
+      "ahadith": 2,
+      "aqaid": 3,
+      "masail": 12,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 17,
+    "speechId": "t-007-sp-2",
+    "topicId": "t-007",
+    "topicOrder": 7,
+    "partNumber": 2,
+    "totalParts": 3,
+    "title": "جنت و دوزخ — حصہ 2 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 1901,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 2,
+      "masail": 23,
       "waqiat": 0
     }
   },
   {
     "globalOrder": 18,
-    "speechId": "t-009-sp-1",
-    "topicId": "t-009",
-    "topicOrder": 9,
-    "partNumber": 1,
-    "totalParts": 1,
-    "title": "امامت، خلافت اور فضائلِ صحابہ و اہلِ بیت",
-    "estimatedMinutes": 60,
-    "wordCount": 4121,
+    "speechId": "t-007-sp-3",
+    "topicId": "t-007",
+    "topicOrder": 7,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "جنت و دوزخ — حصہ 3 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 2922,
     "counts": {
-      "ayat": 1,
-      "ahadith": 6,
-      "aqaid": 19,
-      "masail": 7,
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 2,
+      "masail": 17,
       "waqiat": 0
     }
   },
   {
     "globalOrder": 19,
-    "speechId": "t-010-sp-1",
-    "topicId": "t-010",
-    "topicOrder": 10,
+    "speechId": "t-008-sp-1",
+    "topicId": "t-008",
+    "topicOrder": 8,
     "partNumber": 1,
-    "totalParts": 1,
-    "title": "ولایت اور کراماتِ اولیاء",
-    "estimatedMinutes": 60,
-    "wordCount": 4803,
+    "totalParts": 6,
+    "title": "ایمان و کفر اور باطل فرقے — حصہ 1 از 6",
+    "estimatedMinutes": 53,
+    "wordCount": 3165,
     "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 5,
-      "masail": 49,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 20,
-    "speechId": "t-011-sp-1",
-    "topicId": "t-011",
-    "topicOrder": 11,
-    "partNumber": 1,
-    "totalParts": 2,
-    "title": "احکامِ شرعیہ اور مقدمہ طہارت — حصہ 1 از 2",
-    "estimatedMinutes": 60,
-    "wordCount": 3878,
-    "counts": {
-      "ayat": 1,
+      "ayat": 2,
       "ahadith": 5,
-      "aqaid": 3,
-      "masail": 3,
+      "aqaid": 4,
+      "masail": 8,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 21,
-    "speechId": "t-011-sp-2",
-    "topicId": "t-011",
-    "topicOrder": 11,
+    "globalOrder": 20,
+    "speechId": "t-008-sp-2",
+    "topicId": "t-008",
+    "topicOrder": 8,
     "partNumber": 2,
-    "totalParts": 2,
-    "title": "احکامِ شرعیہ اور مقدمہ طہارت — حصہ 2 از 2",
+    "totalParts": 6,
+    "title": "ایمان و کفر اور باطل فرقے — حصہ 2 از 6",
+    "estimatedMinutes": 60,
+    "wordCount": 3650,
+    "counts": {
+      "ayat": 2,
+      "ahadith": 2,
+      "aqaid": 3,
+      "masail": 3,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 21,
+    "speechId": "t-008-sp-3",
+    "topicId": "t-008",
+    "topicOrder": 8,
+    "partNumber": 3,
+    "totalParts": 6,
+    "title": "ایمان و کفر اور باطل فرقے — حصہ 3 از 6",
     "estimatedMinutes": 50,
-    "wordCount": 2509,
+    "wordCount": 2838,
     "counts": {
       "ayat": 1,
-      "ahadith": 0,
-      "aqaid": 2,
-      "masail": 1,
+      "ahadith": 2,
+      "aqaid": 3,
+      "masail": 11,
       "waqiat": 0
     }
   },
   {
     "globalOrder": 22,
+    "speechId": "t-008-sp-4",
+    "topicId": "t-008",
+    "topicOrder": 8,
+    "partNumber": 4,
+    "totalParts": 6,
+    "title": "ایمان و کفر اور باطل فرقے — حصہ 4 از 6",
+    "estimatedMinutes": 60,
+    "wordCount": 3693,
+    "counts": {
+      "ayat": 2,
+      "ahadith": 1,
+      "aqaid": 4,
+      "masail": 19,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 23,
+    "speechId": "t-008-sp-5",
+    "topicId": "t-008",
+    "topicOrder": 8,
+    "partNumber": 5,
+    "totalParts": 6,
+    "title": "ایمان و کفر اور باطل فرقے — حصہ 5 از 6",
+    "estimatedMinutes": 55,
+    "wordCount": 3311,
+    "counts": {
+      "ayat": 2,
+      "ahadith": 1,
+      "aqaid": 3,
+      "masail": 25,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 24,
+    "speechId": "t-008-sp-6",
+    "topicId": "t-008",
+    "topicOrder": 8,
+    "partNumber": 6,
+    "totalParts": 6,
+    "title": "ایمان و کفر اور باطل فرقے — حصہ 6 از 6",
+    "estimatedMinutes": 60,
+    "wordCount": 3789,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 3,
+      "masail": 23,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 25,
+    "speechId": "t-009-sp-1",
+    "topicId": "t-009",
+    "topicOrder": 9,
+    "partNumber": 1,
+    "totalParts": 2,
+    "title": "امامت، خلافت اور فضائلِ صحابہ و اہلِ بیت — حصہ 1 از 2",
+    "estimatedMinutes": 60,
+    "wordCount": 3603,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 4,
+      "aqaid": 10,
+      "masail": 23,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 26,
+    "speechId": "t-009-sp-2",
+    "topicId": "t-009",
+    "topicOrder": 9,
+    "partNumber": 2,
+    "totalParts": 2,
+    "title": "امامت، خلافت اور فضائلِ صحابہ و اہلِ بیت — حصہ 2 از 2",
+    "estimatedMinutes": 51,
+    "wordCount": 3035,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 2,
+      "aqaid": 9,
+      "masail": 25,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 27,
+    "speechId": "t-010-sp-1",
+    "topicId": "t-010",
+    "topicOrder": 10,
+    "partNumber": 1,
+    "totalParts": 2,
+    "title": "ولایت اور کراماتِ اولیاء — حصہ 1 از 2",
+    "estimatedMinutes": 60,
+    "wordCount": 3612,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 3,
+      "masail": 37,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 28,
+    "speechId": "t-010-sp-2",
+    "topicId": "t-010",
+    "topicOrder": 10,
+    "partNumber": 2,
+    "totalParts": 2,
+    "title": "ولایت اور کراماتِ اولیاء — حصہ 2 از 2",
+    "estimatedMinutes": 50,
+    "wordCount": 3019,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 1,
+      "aqaid": 2,
+      "masail": 42,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 29,
+    "speechId": "t-011-sp-1",
+    "topicId": "t-011",
+    "topicOrder": 11,
+    "partNumber": 1,
+    "totalParts": 3,
+    "title": "احکامِ شرعیہ اور مقدمہ طہارت — حصہ 1 از 3",
+    "estimatedMinutes": 60,
+    "wordCount": 4064,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 5,
+      "aqaid": 2,
+      "masail": 4,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 30,
+    "speechId": "t-011-sp-2",
+    "topicId": "t-011",
+    "topicOrder": 11,
+    "partNumber": 2,
+    "totalParts": 3,
+    "title": "احکامِ شرعیہ اور مقدمہ طہارت — حصہ 2 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 2704,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 0,
+      "aqaid": 2,
+      "masail": 17,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 31,
+    "speechId": "t-011-sp-3",
+    "topicId": "t-011",
+    "topicOrder": 11,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "احکامِ شرعیہ اور مقدمہ طہارت — حصہ 3 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 2428,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 28,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 32,
     "speechId": "t-012-sp-1",
     "topicId": "t-012",
     "topicOrder": 12,
@@ -535,35 +715,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "وضو کا بیان — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 3747,
+    "wordCount": 4292,
     "counts": {
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 1,
-      "masail": 13,
+      "masail": 14,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 23,
+    "globalOrder": 33,
     "speechId": "t-012-sp-2",
     "topicId": "t-012",
     "topicOrder": 12,
     "partNumber": 2,
     "totalParts": 3,
     "title": "وضو کا بیان — حصہ 2 از 3",
-    "estimatedMinutes": 53,
-    "wordCount": 3180,
+    "estimatedMinutes": 60,
+    "wordCount": 3848,
     "counts": {
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 1,
-      "masail": 4,
+      "masail": 5,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 24,
+    "globalOrder": 34,
     "speechId": "t-012-sp-3",
     "topicId": "t-012",
     "topicOrder": 12,
@@ -571,17 +751,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "وضو کا بیان — حصہ 3 از 3",
     "estimatedMinutes": 50,
-    "wordCount": 2583,
+    "wordCount": 2698,
     "counts": {
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 1,
-      "masail": 4,
+      "masail": 29,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 25,
+    "globalOrder": 35,
     "speechId": "t-013-sp-1",
     "topicId": "t-013",
     "topicOrder": 13,
@@ -589,17 +769,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 1,
     "title": "وضو توڑنے والی چیزیں (نواقضِ وضو)",
     "estimatedMinutes": 60,
-    "wordCount": 4474,
+    "wordCount": 5042,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 65,
+      "masail": 77,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 26,
+    "globalOrder": 36,
     "speechId": "t-014-sp-1",
     "topicId": "t-014",
     "topicOrder": 14,
@@ -607,7 +787,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "غسل کا بیان — حصہ 1 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 4413,
+    "wordCount": 4122,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
@@ -617,7 +797,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 27,
+    "globalOrder": 37,
     "speechId": "t-014-sp-2",
     "topicId": "t-014",
     "topicOrder": 14,
@@ -625,7 +805,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "غسل کا بیان — حصہ 2 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 4217,
+    "wordCount": 4137,
     "counts": {
       "ayat": 0,
       "ahadith": 2,
@@ -635,7 +815,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 28,
+    "globalOrder": 38,
     "speechId": "t-014-sp-3",
     "topicId": "t-014",
     "topicOrder": 14,
@@ -643,17 +823,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "غسل کا بیان — حصہ 3 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 4433,
+    "wordCount": 4308,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 1,
-      "masail": 7,
+      "masail": 6,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 29,
+    "globalOrder": 39,
     "speechId": "t-014-sp-4",
     "topicId": "t-014",
     "topicOrder": 14,
@@ -661,17 +841,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "غسل کا بیان — حصہ 4 از 4",
     "estimatedMinutes": 50,
-    "wordCount": 2698,
+    "wordCount": 2402,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
       "aqaid": 0,
-      "masail": 3,
+      "masail": 23,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 30,
+    "globalOrder": 40,
     "speechId": "t-015-sp-1",
     "topicId": "t-015",
     "topicOrder": 15,
@@ -679,125 +859,161 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 1,
     "title": "پانی، کنویں اور جھوٹے کے احکام",
     "estimatedMinutes": 60,
-    "wordCount": 5005,
+    "wordCount": 3682,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 22,
+      "masail": 46,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 31,
+    "globalOrder": 41,
     "speechId": "t-016-sp-1",
     "topicId": "t-016",
     "topicOrder": 16,
     "partNumber": 1,
     "totalParts": 3,
     "title": "تیمم کا بیان — حصہ 1 از 3",
-    "estimatedMinutes": 55,
-    "wordCount": 3312,
+    "estimatedMinutes": 58,
+    "wordCount": 3492,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
       "aqaid": 0,
-      "masail": 8,
+      "masail": 9,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 32,
+    "globalOrder": 42,
     "speechId": "t-016-sp-2",
     "topicId": "t-016",
     "topicOrder": 16,
     "partNumber": 2,
     "totalParts": 3,
     "title": "تیمم کا بیان — حصہ 2 از 3",
-    "estimatedMinutes": 53,
-    "wordCount": 3193,
+    "estimatedMinutes": 60,
+    "wordCount": 4099,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
-      "aqaid": 0,
-      "masail": 4,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 33,
-    "speechId": "t-016-sp-3",
-    "topicId": "t-016",
-    "topicOrder": 16,
-    "partNumber": 3,
-    "totalParts": 3,
-    "title": "تیمم کا بیان — حصہ 3 از 3",
-    "estimatedMinutes": 50,
-    "wordCount": 2628,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
       "aqaid": 0,
       "masail": 5,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 34,
-    "speechId": "t-017-sp-1",
-    "topicId": "t-017",
-    "topicOrder": 17,
-    "partNumber": 1,
-    "totalParts": 1,
-    "title": "موزوں اور پٹی (جبیرہ) پر مسح",
-    "estimatedMinutes": 60,
-    "wordCount": 4664,
+    "globalOrder": 43,
+    "speechId": "t-016-sp-3",
+    "topicId": "t-016",
+    "topicOrder": 16,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "تیمم کا بیان — حصہ 3 از 3",
+    "estimatedMinutes": 55,
+    "wordCount": 3304,
     "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 1,
-      "masail": 23,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 35,
-    "speechId": "t-018-sp-1",
-    "topicId": "t-018",
-    "topicOrder": 18,
-    "partNumber": 1,
-    "totalParts": 2,
-    "title": "حیض، نفاس، استحاضہ اور معذور — حصہ 1 از 2",
-    "estimatedMinutes": 60,
-    "wordCount": 4552,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 3,
+      "ayat": 0,
+      "ahadith": 0,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 31,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 36,
-    "speechId": "t-018-sp-2",
-    "topicId": "t-018",
-    "topicOrder": 18,
-    "partNumber": 2,
+    "globalOrder": 44,
+    "speechId": "t-017-sp-1",
+    "topicId": "t-017",
+    "topicOrder": 17,
+    "partNumber": 1,
     "totalParts": 2,
-    "title": "حیض، نفاس، استحاضہ اور معذور — حصہ 2 از 2",
-    "estimatedMinutes": 55,
-    "wordCount": 3277,
+    "title": "موزوں اور پٹی (جبیرہ) پر مسح — حصہ 1 از 2",
+    "estimatedMinutes": 60,
+    "wordCount": 3952,
     "counts": {
-      "ayat": 0,
-      "ahadith": 3,
-      "aqaid": 0,
+      "ayat": 1,
+      "ahadith": 2,
+      "aqaid": 1,
       "masail": 21,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 37,
+    "globalOrder": 45,
+    "speechId": "t-017-sp-2",
+    "topicId": "t-017",
+    "topicOrder": 17,
+    "partNumber": 2,
+    "totalParts": 2,
+    "title": "موزوں اور پٹی (جبیرہ) پر مسح — حصہ 2 از 2",
+    "estimatedMinutes": 50,
+    "wordCount": 2213,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 26,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 46,
+    "speechId": "t-018-sp-1",
+    "topicId": "t-018",
+    "topicOrder": 18,
+    "partNumber": 1,
+    "totalParts": 3,
+    "title": "حیض، نفاس، استحاضہ اور معذور — حصہ 1 از 3",
+    "estimatedMinutes": 60,
+    "wordCount": 3968,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 3,
+      "aqaid": 0,
+      "masail": 16,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 47,
+    "speechId": "t-018-sp-2",
+    "topicId": "t-018",
+    "topicOrder": 18,
+    "partNumber": 2,
+    "totalParts": 3,
+    "title": "حیض، نفاس، استحاضہ اور معذور — حصہ 2 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 2571,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 1,
+      "aqaid": 0,
+      "masail": 15,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 48,
+    "speechId": "t-018-sp-3",
+    "topicId": "t-018",
+    "topicOrder": 18,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "حیض، نفاس، استحاضہ اور معذور — حصہ 3 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 2829,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 2,
+      "aqaid": 0,
+      "masail": 33,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 49,
     "speechId": "t-019-sp-1",
     "topicId": "t-019",
     "topicOrder": 19,
@@ -805,35 +1021,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "نجاستوں اور اُن کو پاک کرنے کا بیان — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4205,
+    "wordCount": 4425,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 27,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 38,
+    "globalOrder": 50,
     "speechId": "t-019-sp-2",
     "topicId": "t-019",
     "topicOrder": 19,
     "partNumber": 2,
     "totalParts": 3,
     "title": "نجاستوں اور اُن کو پاک کرنے کا بیان — حصہ 2 از 3",
-    "estimatedMinutes": 57,
-    "wordCount": 3448,
+    "estimatedMinutes": 60,
+    "wordCount": 3841,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 38,
+      "masail": 36,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 39,
+    "globalOrder": 51,
     "speechId": "t-019-sp-3",
     "topicId": "t-019",
     "topicOrder": 19,
@@ -841,17 +1057,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "نجاستوں اور اُن کو پاک کرنے کا بیان — حصہ 3 از 3",
     "estimatedMinutes": 50,
-    "wordCount": 2545,
+    "wordCount": 2615,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 8,
+      "masail": 31,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 40,
+    "globalOrder": 52,
     "speechId": "t-020-sp-1",
     "topicId": "t-020",
     "topicOrder": 20,
@@ -859,35 +1075,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "استنجا اور قضائے حاجت کے آداب — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3921,
+    "wordCount": 4936,
     "counts": {
       "ayat": 1,
       "ahadith": 5,
       "aqaid": 1,
-      "masail": 6,
+      "masail": 8,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 41,
+    "globalOrder": 53,
     "speechId": "t-020-sp-2",
     "topicId": "t-020",
     "topicOrder": 20,
     "partNumber": 2,
     "totalParts": 2,
     "title": "استنجا اور قضائے حاجت کے آداب — حصہ 2 از 2",
-    "estimatedMinutes": 50,
-    "wordCount": 2920,
+    "estimatedMinutes": 59,
+    "wordCount": 3510,
     "counts": {
       "ayat": 0,
       "ahadith": 2,
       "aqaid": 0,
-      "masail": 3,
+      "masail": 38,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 42,
+    "globalOrder": 54,
     "speechId": "t-021-sp-1",
     "topicId": "t-021",
     "topicOrder": 21,
@@ -895,17 +1111,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "نماز کی فرضیت و فضیلت — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 4533,
+    "wordCount": 4664,
     "counts": {
       "ayat": 4,
       "ahadith": 27,
       "aqaid": 5,
-      "masail": 5,
+      "masail": 7,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 43,
+    "globalOrder": 55,
     "speechId": "t-021-sp-2",
     "topicId": "t-021",
     "topicOrder": 21,
@@ -913,43 +1129,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "نماز کی فرضیت و فضیلت — حصہ 2 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3799,
+    "wordCount": 4051,
     "counts": {
       "ayat": 3,
       "ahadith": 21,
       "aqaid": 4,
-      "masail": 5,
+      "masail": 15,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 44,
+    "globalOrder": 56,
     "speechId": "t-022-sp-1",
     "topicId": "t-022",
     "topicOrder": 22,
     "partNumber": 1,
     "totalParts": 2,
     "title": "نماز کے اوقات اور مکروہ اوقات — حصہ 1 از 2",
-    "estimatedMinutes": 54,
-    "wordCount": 3269,
+    "estimatedMinutes": 53,
+    "wordCount": 3202,
     "counts": {
       "ayat": 1,
       "ahadith": 7,
       "aqaid": 2,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 45,
+    "globalOrder": 57,
     "speechId": "t-022-sp-2",
     "topicId": "t-022",
     "topicOrder": 22,
     "partNumber": 2,
     "totalParts": 2,
     "title": "نماز کے اوقات اور مکروہ اوقات — حصہ 2 از 2",
-    "estimatedMinutes": 56,
-    "wordCount": 3370,
+    "estimatedMinutes": 55,
+    "wordCount": 3304,
     "counts": {
       "ayat": 1,
       "ahadith": 7,
@@ -959,7 +1175,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 46,
+    "globalOrder": 58,
     "speechId": "t-023-sp-1",
     "topicId": "t-023",
     "topicOrder": 23,
@@ -977,7 +1193,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 47,
+    "globalOrder": 59,
     "speechId": "t-023-sp-2",
     "topicId": "t-023",
     "topicOrder": 23,
@@ -995,7 +1211,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 48,
+    "globalOrder": 60,
     "speechId": "t-023-sp-3",
     "topicId": "t-023",
     "topicOrder": 23,
@@ -1013,7 +1229,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 49,
+    "globalOrder": 61,
     "speechId": "t-024-sp-1",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1031,7 +1247,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 50,
+    "globalOrder": 62,
     "speechId": "t-024-sp-2",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1049,7 +1265,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 51,
+    "globalOrder": 63,
     "speechId": "t-024-sp-3",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1067,7 +1283,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 52,
+    "globalOrder": 64,
     "speechId": "t-024-sp-4",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1085,7 +1301,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 53,
+    "globalOrder": 65,
     "speechId": "t-024-sp-5",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1103,7 +1319,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 54,
+    "globalOrder": 66,
     "speechId": "t-024-sp-6",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1121,7 +1337,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 55,
+    "globalOrder": 67,
     "speechId": "t-024-sp-7",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1139,7 +1355,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 56,
+    "globalOrder": 68,
     "speechId": "t-024-sp-8",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1157,7 +1373,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 57,
+    "globalOrder": 69,
     "speechId": "t-024-sp-9",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1175,7 +1391,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 58,
+    "globalOrder": 70,
     "speechId": "t-024-sp-10",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1193,7 +1409,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 59,
+    "globalOrder": 71,
     "speechId": "t-024-sp-11",
     "topicId": "t-024",
     "topicOrder": 24,
@@ -1211,7 +1427,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 60,
+    "globalOrder": 72,
     "speechId": "t-025-sp-1",
     "topicId": "t-025",
     "topicOrder": 25,
@@ -1229,7 +1445,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 61,
+    "globalOrder": 73,
     "speechId": "t-025-sp-2",
     "topicId": "t-025",
     "topicOrder": 25,
@@ -1247,7 +1463,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 62,
+    "globalOrder": 74,
     "speechId": "t-025-sp-3",
     "topicId": "t-025",
     "topicOrder": 25,
@@ -1265,7 +1481,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 63,
+    "globalOrder": 75,
     "speechId": "t-026-sp-1",
     "topicId": "t-026",
     "topicOrder": 26,
@@ -1283,7 +1499,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 64,
+    "globalOrder": 76,
     "speechId": "t-026-sp-2",
     "topicId": "t-026",
     "topicOrder": 26,
@@ -1301,7 +1517,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 65,
+    "globalOrder": 77,
     "speechId": "t-026-sp-3",
     "topicId": "t-026",
     "topicOrder": 26,
@@ -1319,7 +1535,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 66,
+    "globalOrder": 78,
     "speechId": "t-027-sp-1",
     "topicId": "t-027",
     "topicOrder": 27,
@@ -1337,7 +1553,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 67,
+    "globalOrder": 79,
     "speechId": "t-027-sp-2",
     "topicId": "t-027",
     "topicOrder": 27,
@@ -1355,7 +1571,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 68,
+    "globalOrder": 80,
     "speechId": "t-027-sp-3",
     "topicId": "t-027",
     "topicOrder": 27,
@@ -1373,7 +1589,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 69,
+    "globalOrder": 81,
     "speechId": "t-027-sp-4",
     "topicId": "t-027",
     "topicOrder": 27,
@@ -1391,7 +1607,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 70,
+    "globalOrder": 82,
     "speechId": "t-028-sp-1",
     "topicId": "t-028",
     "topicOrder": 28,
@@ -1409,7 +1625,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 71,
+    "globalOrder": 83,
     "speechId": "t-028-sp-2",
     "topicId": "t-028",
     "topicOrder": 28,
@@ -1427,7 +1643,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 72,
+    "globalOrder": 84,
     "speechId": "t-029-sp-1",
     "topicId": "t-029",
     "topicOrder": 29,
@@ -1445,7 +1661,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 73,
+    "globalOrder": 85,
     "speechId": "t-029-sp-2",
     "topicId": "t-029",
     "topicOrder": 29,
@@ -1463,7 +1679,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 74,
+    "globalOrder": 86,
     "speechId": "t-029-sp-3",
     "topicId": "t-029",
     "topicOrder": 29,
@@ -1481,7 +1697,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 75,
+    "globalOrder": 87,
     "speechId": "t-029-sp-4",
     "topicId": "t-029",
     "topicOrder": 29,
@@ -1499,7 +1715,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 76,
+    "globalOrder": 88,
     "speechId": "t-029-sp-5",
     "topicId": "t-029",
     "topicOrder": 29,
@@ -1517,7 +1733,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 77,
+    "globalOrder": 89,
     "speechId": "t-029-sp-6",
     "topicId": "t-029",
     "topicOrder": 29,
@@ -1535,25 +1751,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 78,
+    "globalOrder": 90,
     "speechId": "t-030-sp-1",
     "topicId": "t-030",
     "topicOrder": 30,
     "partNumber": 1,
     "totalParts": 2,
     "title": "احکامِ مسجد — حصہ 1 از 2",
-    "estimatedMinutes": 52,
-    "wordCount": 3118,
+    "estimatedMinutes": 56,
+    "wordCount": 3354,
     "counts": {
       "ayat": 1,
       "ahadith": 13,
       "aqaid": 3,
-      "masail": 3,
+      "masail": 6,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 79,
+    "globalOrder": 91,
     "speechId": "t-030-sp-2",
     "topicId": "t-030",
     "topicOrder": 30,
@@ -1561,197 +1777,287 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "احکامِ مسجد — حصہ 2 از 2",
     "estimatedMinutes": 50,
-    "wordCount": 2663,
+    "wordCount": 2945,
     "counts": {
       "ayat": 1,
       "ahadith": 14,
       "aqaid": 2,
-      "masail": 7,
+      "masail": 16,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 80,
+    "globalOrder": 92,
     "speechId": "t-031-sp-1",
     "topicId": "t-031",
     "topicOrder": 31,
     "partNumber": 1,
-    "totalParts": 1,
-    "title": "وتر، سنن، نوافل اور تراویح",
-    "estimatedMinutes": 60,
-    "wordCount": 3940,
+    "totalParts": 2,
+    "title": "وتر، سنن، نوافل اور تراویح — حصہ 1 از 2",
+    "estimatedMinutes": 51,
+    "wordCount": 3041,
     "counts": {
-      "ayat": 4,
-      "ahadith": 3,
-      "aqaid": 2,
-      "masail": 32,
+      "ayat": 2,
+      "ahadith": 2,
+      "aqaid": 1,
+      "masail": 25,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 81,
+    "globalOrder": 93,
+    "speechId": "t-031-sp-2",
+    "topicId": "t-031",
+    "topicOrder": 31,
+    "partNumber": 2,
+    "totalParts": 2,
+    "title": "وتر، سنن، نوافل اور تراویح — حصہ 2 از 2",
+    "estimatedMinutes": 50,
+    "wordCount": 2842,
+    "counts": {
+      "ayat": 2,
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 43,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 94,
     "speechId": "t-032-sp-1",
     "topicId": "t-032",
     "topicOrder": 32,
     "partNumber": 1,
-    "totalParts": 2,
-    "title": "سجدۂ سہو، سجدۂ تلاوت اور قضا نمازیں — حصہ 1 از 2",
-    "estimatedMinutes": 57,
-    "wordCount": 3418,
+    "totalParts": 3,
+    "title": "سجدۂ سہو، سجدۂ تلاوت اور قضا نمازیں — حصہ 1 از 3",
+    "estimatedMinutes": 60,
+    "wordCount": 3844,
     "counts": {
-      "ayat": 7,
-      "ahadith": 9,
+      "ayat": 5,
+      "ahadith": 6,
       "aqaid": 1,
-      "masail": 3,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 82,
+    "globalOrder": 95,
     "speechId": "t-032-sp-2",
     "topicId": "t-032",
     "topicOrder": 32,
     "partNumber": 2,
-    "totalParts": 2,
-    "title": "سجدۂ سہو، سجدۂ تلاوت اور قضا نمازیں — حصہ 2 از 2",
-    "estimatedMinutes": 51,
-    "wordCount": 3070,
+    "totalParts": 3,
+    "title": "سجدۂ سہو، سجدۂ تلاوت اور قضا نمازیں — حصہ 2 از 3",
+    "estimatedMinutes": 58,
+    "wordCount": 3504,
     "counts": {
-      "ayat": 7,
-      "ahadith": 8,
+      "ayat": 5,
+      "ahadith": 7,
       "aqaid": 1,
-      "masail": 2,
+      "masail": 22,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 83,
+    "globalOrder": 96,
+    "speechId": "t-032-sp-3",
+    "topicId": "t-032",
+    "topicOrder": 32,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "سجدۂ سہو، سجدۂ تلاوت اور قضا نمازیں — حصہ 3 از 3",
+    "estimatedMinutes": 51,
+    "wordCount": 3066,
+    "counts": {
+      "ayat": 4,
+      "ahadith": 4,
+      "aqaid": 0,
+      "masail": 15,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 97,
     "speechId": "t-033-sp-1",
     "topicId": "t-033",
     "topicOrder": 33,
     "partNumber": 1,
-    "totalParts": 2,
-    "title": "مسافر اور مریض کی نماز — حصہ 1 از 2",
+    "totalParts": 3,
+    "title": "مسافر اور مریض کی نماز — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 3865,
+    "wordCount": 3873,
     "counts": {
       "ayat": 1,
-      "ahadith": 20,
-      "aqaid": 4,
-      "masail": 1,
-      "waqiat": 2
+      "ahadith": 15,
+      "aqaid": 3,
+      "masail": 12,
+      "waqiat": 1
     }
   },
   {
-    "globalOrder": 84,
+    "globalOrder": 98,
     "speechId": "t-033-sp-2",
     "topicId": "t-033",
     "topicOrder": 33,
     "partNumber": 2,
-    "totalParts": 2,
-    "title": "مسافر اور مریض کی نماز — حصہ 2 از 2",
-    "estimatedMinutes": 60,
-    "wordCount": 3679,
+    "totalParts": 3,
+    "title": "مسافر اور مریض کی نماز — حصہ 2 از 3",
+    "estimatedMinutes": 57,
+    "wordCount": 3405,
     "counts": {
       "ayat": 1,
-      "ahadith": 19,
-      "aqaid": 3,
-      "masail": 0,
+      "ahadith": 12,
+      "aqaid": 2,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 85,
+    "globalOrder": 99,
+    "speechId": "t-033-sp-3",
+    "topicId": "t-033",
+    "topicOrder": 33,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "مسافر اور مریض کی نماز — حصہ 3 از 3",
+    "estimatedMinutes": 59,
+    "wordCount": 3564,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 12,
+      "aqaid": 2,
+      "masail": 17,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 100,
     "speechId": "t-034-sp-1",
     "topicId": "t-034",
     "topicOrder": 34,
     "partNumber": 1,
-    "totalParts": 2,
-    "title": "جمعہ، عیدین، نمازِ خوف و استسقاء — حصہ 1 از 2",
+    "totalParts": 3,
+    "title": "جمعہ، عیدین، نمازِ خوف و استسقاء — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4136,
+    "wordCount": 3971,
     "counts": {
       "ayat": 0,
-      "ahadith": 4,
-      "aqaid": 8,
-      "masail": 8,
+      "ahadith": 2,
+      "aqaid": 5,
+      "masail": 13,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 86,
+    "globalOrder": 101,
     "speechId": "t-034-sp-2",
     "topicId": "t-034",
     "topicOrder": 34,
     "partNumber": 2,
-    "totalParts": 2,
-    "title": "جمعہ، عیدین، نمازِ خوف و استسقاء — حصہ 2 از 2",
-    "estimatedMinutes": 52,
-    "wordCount": 3133,
+    "totalParts": 3,
+    "title": "جمعہ، عیدین، نمازِ خوف و استسقاء — حصہ 2 از 3",
+    "estimatedMinutes": 60,
+    "wordCount": 3926,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
-      "aqaid": 7,
-      "masail": 13,
+      "aqaid": 5,
+      "masail": 34,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 87,
+    "globalOrder": 102,
+    "speechId": "t-034-sp-3",
+    "topicId": "t-034",
+    "topicOrder": 34,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "جمعہ، عیدین، نمازِ خوف و استسقاء — حصہ 3 از 3",
+    "estimatedMinutes": 57,
+    "wordCount": 3396,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 2,
+      "aqaid": 5,
+      "masail": 44,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 103,
     "speechId": "t-035-sp-1",
     "topicId": "t-035",
     "topicOrder": 35,
     "partNumber": 1,
-    "totalParts": 3,
-    "title": "بیماری، عیادت، جنازہ، کفن اور تدفین — حصہ 1 از 3",
-    "estimatedMinutes": 55,
-    "wordCount": 3307,
+    "totalParts": 4,
+    "title": "بیماری، عیادت، جنازہ، کفن اور تدفین — حصہ 1 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3625,
     "counts": {
       "ayat": 0,
-      "ahadith": 4,
+      "ahadith": 3,
       "aqaid": 1,
-      "masail": 5,
-      "waqiat": 7
+      "masail": 9,
+      "waqiat": 6
     }
   },
   {
-    "globalOrder": 88,
+    "globalOrder": 104,
     "speechId": "t-035-sp-2",
     "topicId": "t-035",
     "topicOrder": 35,
     "partNumber": 2,
-    "totalParts": 3,
-    "title": "بیماری، عیادت، جنازہ، کفن اور تدفین — حصہ 2 از 3",
-    "estimatedMinutes": 57,
-    "wordCount": 3445,
+    "totalParts": 4,
+    "title": "بیماری، عیادت، جنازہ، کفن اور تدفین — حصہ 2 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3659,
     "counts": {
       "ayat": 0,
-      "ahadith": 5,
+      "ahadith": 4,
       "aqaid": 1,
-      "masail": 4,
-      "waqiat": 7
+      "masail": 24,
+      "waqiat": 5
     }
   },
   {
-    "globalOrder": 89,
+    "globalOrder": 105,
     "speechId": "t-035-sp-3",
     "topicId": "t-035",
     "topicOrder": 35,
     "partNumber": 3,
-    "totalParts": 3,
-    "title": "بیماری، عیادت، جنازہ، کفن اور تدفین — حصہ 3 از 3",
-    "estimatedMinutes": 55,
-    "wordCount": 3323,
+    "totalParts": 4,
+    "title": "بیماری، عیادت، جنازہ، کفن اور تدفین — حصہ 3 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3673,
     "counts": {
       "ayat": 0,
-      "ahadith": 2,
+      "ahadith": 3,
       "aqaid": 1,
-      "masail": 6,
-      "waqiat": 7
+      "masail": 29,
+      "waqiat": 5
     }
   },
   {
-    "globalOrder": 90,
+    "globalOrder": 106,
+    "speechId": "t-035-sp-4",
+    "topicId": "t-035",
+    "topicOrder": 35,
+    "partNumber": 4,
+    "totalParts": 4,
+    "title": "بیماری، عیادت، جنازہ، کفن اور تدفین — حصہ 4 از 4",
+    "estimatedMinutes": 57,
+    "wordCount": 3390,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 1,
+      "aqaid": 0,
+      "masail": 32,
+      "waqiat": 5
+    }
+  },
+  {
+    "globalOrder": 107,
     "speechId": "t-036-sp-1",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1769,7 +2075,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 91,
+    "globalOrder": 108,
     "speechId": "t-036-sp-2",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1787,7 +2093,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 92,
+    "globalOrder": 109,
     "speechId": "t-036-sp-3",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1805,7 +2111,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 93,
+    "globalOrder": 110,
     "speechId": "t-036-sp-4",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1823,7 +2129,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 94,
+    "globalOrder": 111,
     "speechId": "t-036-sp-5",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1841,7 +2147,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 95,
+    "globalOrder": 112,
     "speechId": "t-036-sp-6",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1859,7 +2165,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 96,
+    "globalOrder": 113,
     "speechId": "t-036-sp-7",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1877,7 +2183,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 97,
+    "globalOrder": 114,
     "speechId": "t-036-sp-8",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1895,7 +2201,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 98,
+    "globalOrder": 115,
     "speechId": "t-036-sp-9",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1913,7 +2219,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 99,
+    "globalOrder": 116,
     "speechId": "t-036-sp-10",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1931,7 +2237,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 100,
+    "globalOrder": 117,
     "speechId": "t-036-sp-11",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1949,33 +2255,33 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 101,
+    "globalOrder": 118,
     "speechId": "t-036-sp-12",
     "topicId": "t-036",
     "topicOrder": 36,
     "partNumber": 12,
     "totalParts": 19,
     "title": "زکوٰۃ کی فرضیت اور نصابِ زکوٰۃ — حصہ 12 از 19",
-    "estimatedMinutes": 57,
-    "wordCount": 3393,
+    "estimatedMinutes": 55,
+    "wordCount": 3315,
     "counts": {
       "ayat": 1,
       "ahadith": 10,
       "aqaid": 2,
-      "masail": 14,
+      "masail": 13,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 102,
+    "globalOrder": 119,
     "speechId": "t-036-sp-13",
     "topicId": "t-036",
     "topicOrder": 36,
     "partNumber": 13,
     "totalParts": 19,
     "title": "زکوٰۃ کی فرضیت اور نصابِ زکوٰۃ — حصہ 13 از 19",
-    "estimatedMinutes": 59,
-    "wordCount": 3524,
+    "estimatedMinutes": 58,
+    "wordCount": 3493,
     "counts": {
       "ayat": 1,
       "ahadith": 10,
@@ -1985,7 +2291,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 103,
+    "globalOrder": 120,
     "speechId": "t-036-sp-14",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -1993,17 +2299,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 19,
     "title": "زکوٰۃ کی فرضیت اور نصابِ زکوٰۃ — حصہ 14 از 19",
     "estimatedMinutes": 60,
-    "wordCount": 4081,
+    "wordCount": 4190,
     "counts": {
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 2,
-      "masail": 15,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 104,
+    "globalOrder": 121,
     "speechId": "t-036-sp-15",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -2021,7 +2327,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 105,
+    "globalOrder": 122,
     "speechId": "t-036-sp-16",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -2039,25 +2345,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 106,
+    "globalOrder": 123,
     "speechId": "t-036-sp-17",
     "topicId": "t-036",
     "topicOrder": 36,
     "partNumber": 17,
     "totalParts": 19,
     "title": "زکوٰۃ کی فرضیت اور نصابِ زکوٰۃ — حصہ 17 از 19",
-    "estimatedMinutes": 55,
-    "wordCount": 3329,
+    "estimatedMinutes": 54,
+    "wordCount": 3257,
     "counts": {
       "ayat": 1,
       "ahadith": 5,
       "aqaid": 2,
-      "masail": 18,
+      "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 107,
+    "globalOrder": 124,
     "speechId": "t-036-sp-18",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -2075,7 +2381,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 108,
+    "globalOrder": 125,
     "speechId": "t-036-sp-19",
     "topicId": "t-036",
     "topicOrder": 36,
@@ -2093,7 +2399,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 109,
+    "globalOrder": 126,
     "speechId": "t-037-sp-1",
     "topicId": "t-037",
     "topicOrder": 37,
@@ -2111,7 +2417,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 110,
+    "globalOrder": 127,
     "speechId": "t-037-sp-2",
     "topicId": "t-037",
     "topicOrder": 37,
@@ -2129,7 +2435,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 111,
+    "globalOrder": 128,
     "speechId": "t-037-sp-3",
     "topicId": "t-037",
     "topicOrder": 37,
@@ -2147,7 +2453,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 112,
+    "globalOrder": 129,
     "speechId": "t-038-sp-1",
     "topicId": "t-038",
     "topicOrder": 38,
@@ -2165,7 +2471,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 113,
+    "globalOrder": 130,
     "speechId": "t-039-sp-1",
     "topicId": "t-039",
     "topicOrder": 39,
@@ -2173,7 +2479,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "روزہ کی فرضیت، اقسام اور نیت — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 4251,
+    "wordCount": 4182,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
@@ -2183,7 +2489,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 114,
+    "globalOrder": 131,
     "speechId": "t-039-sp-2",
     "topicId": "t-039",
     "topicOrder": 39,
@@ -2191,17 +2497,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "روزہ کی فرضیت، اقسام اور نیت — حصہ 2 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3981,
+    "wordCount": 3856,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 42,
+      "masail": 41,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 115,
+    "globalOrder": 132,
     "speechId": "t-040-sp-1",
     "topicId": "t-040",
     "topicOrder": 40,
@@ -2219,7 +2525,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 116,
+    "globalOrder": 133,
     "speechId": "t-040-sp-2",
     "topicId": "t-040",
     "topicOrder": 40,
@@ -2237,15 +2543,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 117,
+    "globalOrder": 134,
     "speechId": "t-041-sp-1",
     "topicId": "t-041",
     "topicOrder": 41,
     "partNumber": 1,
     "totalParts": 3,
     "title": "مفسداتِ روزہ، کفارہ اور اعتکاف — حصہ 1 از 3",
-    "estimatedMinutes": 60,
-    "wordCount": 3577,
+    "estimatedMinutes": 58,
+    "wordCount": 3499,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
@@ -2255,7 +2561,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 118,
+    "globalOrder": 135,
     "speechId": "t-041-sp-2",
     "topicId": "t-041",
     "topicOrder": 41,
@@ -2263,17 +2569,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "مفسداتِ روزہ، کفارہ اور اعتکاف — حصہ 2 از 3",
     "estimatedMinutes": 50,
-    "wordCount": 3004,
+    "wordCount": 2945,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 20,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 119,
+    "globalOrder": 136,
     "speechId": "t-041-sp-3",
     "topicId": "t-041",
     "topicOrder": 41,
@@ -2291,7 +2597,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 120,
+    "globalOrder": 137,
     "speechId": "t-042-sp-1",
     "topicId": "t-042",
     "topicOrder": 42,
@@ -2299,17 +2605,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "حج کی فرضیت اور شرائط — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4048,
+    "wordCount": 3912,
     "counts": {
       "ayat": 1,
       "ahadith": 11,
       "aqaid": 2,
-      "masail": 20,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 121,
+    "globalOrder": 138,
     "speechId": "t-042-sp-2",
     "topicId": "t-042",
     "topicOrder": 42,
@@ -2317,35 +2623,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "حج کی فرضیت اور شرائط — حصہ 2 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4704,
+    "wordCount": 4840,
     "counts": {
       "ayat": 1,
       "ahadith": 5,
       "aqaid": 1,
-      "masail": 21,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 122,
+    "globalOrder": 139,
     "speechId": "t-042-sp-3",
     "topicId": "t-042",
     "topicOrder": 42,
     "partNumber": 3,
     "totalParts": 3,
     "title": "حج کی فرضیت اور شرائط — حصہ 3 از 3",
-    "estimatedMinutes": 56,
-    "wordCount": 3387,
+    "estimatedMinutes": 51,
+    "wordCount": 3088,
     "counts": {
       "ayat": 0,
       "ahadith": 9,
       "aqaid": 1,
-      "masail": 9,
+      "masail": 13,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 123,
+    "globalOrder": 140,
     "speechId": "t-043-sp-1",
     "topicId": "t-043",
     "topicOrder": 43,
@@ -2363,7 +2669,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 124,
+    "globalOrder": 141,
     "speechId": "t-043-sp-2",
     "topicId": "t-043",
     "topicOrder": 43,
@@ -2371,17 +2677,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "آدابِ سفر اور مقدماتِ حج — حصہ 2 از 2",
     "estimatedMinutes": 50,
-    "wordCount": 1720,
+    "wordCount": 2279,
     "counts": {
       "ayat": 2,
       "ahadith": 1,
       "aqaid": 1,
-      "masail": 1,
+      "masail": 21,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 125,
+    "globalOrder": 142,
     "speechId": "t-044-sp-1",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2399,7 +2705,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 126,
+    "globalOrder": 143,
     "speechId": "t-044-sp-2",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2417,7 +2723,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 127,
+    "globalOrder": 144,
     "speechId": "t-044-sp-3",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2435,7 +2741,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 128,
+    "globalOrder": 145,
     "speechId": "t-044-sp-4",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2453,7 +2759,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 129,
+    "globalOrder": 146,
     "speechId": "t-044-sp-5",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2471,7 +2777,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 130,
+    "globalOrder": 147,
     "speechId": "t-044-sp-6",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2489,7 +2795,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 131,
+    "globalOrder": 148,
     "speechId": "t-044-sp-7",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2507,7 +2813,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 132,
+    "globalOrder": 149,
     "speechId": "t-044-sp-8",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2525,7 +2831,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 133,
+    "globalOrder": 150,
     "speechId": "t-044-sp-9",
     "topicId": "t-044",
     "topicOrder": 44,
@@ -2533,17 +2839,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "میقات اور احرام کا بیان — حصہ 9 از 9",
     "estimatedMinutes": 50,
-    "wordCount": 1975,
+    "wordCount": 2113,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
       "aqaid": 1,
-      "masail": 4,
+      "masail": 9,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 134,
+    "globalOrder": 151,
     "speechId": "t-045-sp-1",
     "topicId": "t-045",
     "topicOrder": 45,
@@ -2561,7 +2867,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 135,
+    "globalOrder": 152,
     "speechId": "t-045-sp-2",
     "topicId": "t-045",
     "topicOrder": 45,
@@ -2569,35 +2875,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "طواف، سعی، عرفات، مزدلفہ اور منیٰ — حصہ 2 از 6",
     "estimatedMinutes": 60,
-    "wordCount": 3602,
+    "wordCount": 3664,
     "counts": {
       "ayat": 0,
       "ahadith": 7,
       "aqaid": 1,
-      "masail": 14,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 136,
+    "globalOrder": 153,
     "speechId": "t-045-sp-3",
     "topicId": "t-045",
     "topicOrder": 45,
     "partNumber": 3,
     "totalParts": 6,
     "title": "طواف، سعی، عرفات، مزدلفہ اور منیٰ — حصہ 3 از 6",
-    "estimatedMinutes": 60,
-    "wordCount": 3598,
+    "estimatedMinutes": 59,
+    "wordCount": 3536,
     "counts": {
       "ayat": 0,
       "ahadith": 2,
       "aqaid": 1,
-      "masail": 16,
+      "masail": 14,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 137,
+    "globalOrder": 154,
     "speechId": "t-045-sp-4",
     "topicId": "t-045",
     "topicOrder": 45,
@@ -2615,7 +2921,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 138,
+    "globalOrder": 155,
     "speechId": "t-045-sp-5",
     "topicId": "t-045",
     "topicOrder": 45,
@@ -2623,17 +2929,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "طواف، سعی، عرفات، مزدلفہ اور منیٰ — حصہ 5 از 6",
     "estimatedMinutes": 50,
-    "wordCount": 2474,
+    "wordCount": 2571,
     "counts": {
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 1,
-      "masail": 9,
+      "masail": 10,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 139,
+    "globalOrder": 156,
     "speechId": "t-045-sp-6",
     "topicId": "t-045",
     "topicOrder": 45,
@@ -2641,35 +2947,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "طواف، سعی، عرفات، مزدلفہ اور منیٰ — حصہ 6 از 6",
     "estimatedMinutes": 50,
-    "wordCount": 2758,
+    "wordCount": 2868,
     "counts": {
       "ayat": 0,
       "ahadith": 6,
       "aqaid": 1,
-      "masail": 8,
+      "masail": 12,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 140,
+    "globalOrder": 157,
     "speechId": "t-046-sp-1",
     "topicId": "t-046",
     "topicOrder": 46,
     "partNumber": 1,
     "totalParts": 2,
     "title": "قِران اور تمتع کا بیان — حصہ 1 از 2",
-    "estimatedMinutes": 56,
-    "wordCount": 3345,
+    "estimatedMinutes": 60,
+    "wordCount": 3877,
     "counts": {
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 0,
-      "masail": 13,
+      "masail": 14,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 141,
+    "globalOrder": 158,
     "speechId": "t-046-sp-2",
     "topicId": "t-046",
     "topicOrder": 46,
@@ -2677,17 +2983,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "قِران اور تمتع کا بیان — حصہ 2 از 2",
     "estimatedMinutes": 50,
-    "wordCount": 2647,
+    "wordCount": 2445,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 12,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 142,
+    "globalOrder": 159,
     "speechId": "t-047-sp-1",
     "topicId": "t-047",
     "topicOrder": 47,
@@ -2705,7 +3011,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 143,
+    "globalOrder": 160,
     "speechId": "t-047-sp-2",
     "topicId": "t-047",
     "topicOrder": 47,
@@ -2723,7 +3029,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 144,
+    "globalOrder": 161,
     "speechId": "t-047-sp-3",
     "topicId": "t-047",
     "topicOrder": 47,
@@ -2741,7 +3047,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 145,
+    "globalOrder": 162,
     "speechId": "t-047-sp-4",
     "topicId": "t-047",
     "topicOrder": 47,
@@ -2759,61 +3065,61 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 146,
+    "globalOrder": 163,
     "speechId": "t-047-sp-5",
     "topicId": "t-047",
     "topicOrder": 47,
     "partNumber": 5,
     "totalParts": 7,
     "title": "جنایاتِ احرام اور اُن کے کفارے — حصہ 5 از 7",
-    "estimatedMinutes": 51,
-    "wordCount": 3082,
+    "estimatedMinutes": 53,
+    "wordCount": 3176,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 31,
+      "masail": 32,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 147,
+    "globalOrder": 164,
     "speechId": "t-047-sp-6",
     "topicId": "t-047",
     "topicOrder": 47,
     "partNumber": 6,
     "totalParts": 7,
     "title": "جنایاتِ احرام اور اُن کے کفارے — حصہ 6 از 7",
-    "estimatedMinutes": 53,
-    "wordCount": 3197,
+    "estimatedMinutes": 55,
+    "wordCount": 3286,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 34,
+      "masail": 35,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 148,
+    "globalOrder": 165,
     "speechId": "t-047-sp-7",
     "topicId": "t-047",
     "topicOrder": 47,
     "partNumber": 7,
     "totalParts": 7,
     "title": "جنایاتِ احرام اور اُن کے کفارے — حصہ 7 از 7",
-    "estimatedMinutes": 52,
-    "wordCount": 3113,
+    "estimatedMinutes": 51,
+    "wordCount": 3084,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 22,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 149,
+    "globalOrder": 166,
     "speechId": "t-048-sp-1",
     "topicId": "t-048",
     "topicOrder": 48,
@@ -2821,17 +3127,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "حج فوت ہونا اور حجِ بدل — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 4083,
+    "wordCount": 4145,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
       "aqaid": 1,
-      "masail": 27,
+      "masail": 28,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 150,
+    "globalOrder": 167,
     "speechId": "t-048-sp-2",
     "topicId": "t-048",
     "topicOrder": 48,
@@ -2839,17 +3145,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "حج فوت ہونا اور حجِ بدل — حصہ 2 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3907,
+    "wordCount": 3990,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
       "aqaid": 0,
-      "masail": 31,
+      "masail": 33,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 151,
+    "globalOrder": 168,
     "speechId": "t-049-sp-1",
     "topicId": "t-049",
     "topicOrder": 49,
@@ -2857,17 +3163,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "ہدی، منتِ حج اور حاضریِ مدینہ منورہ — حصہ 1 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 3839,
+    "wordCount": 3915,
     "counts": {
       "ayat": 1,
       "ahadith": 13,
       "aqaid": 4,
-      "masail": 8,
+      "masail": 9,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 152,
+    "globalOrder": 169,
     "speechId": "t-049-sp-2",
     "topicId": "t-049",
     "topicOrder": 49,
@@ -2875,7 +3181,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "ہدی، منتِ حج اور حاضریِ مدینہ منورہ — حصہ 2 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 3650,
+    "wordCount": 3676,
     "counts": {
       "ayat": 0,
       "ahadith": 13,
@@ -2885,15 +3191,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 153,
+    "globalOrder": 170,
     "speechId": "t-049-sp-3",
     "topicId": "t-049",
     "topicOrder": 49,
     "partNumber": 3,
     "totalParts": 4,
     "title": "ہدی، منتِ حج اور حاضریِ مدینہ منورہ — حصہ 3 از 4",
-    "estimatedMinutes": 57,
-    "wordCount": 3431,
+    "estimatedMinutes": 60,
+    "wordCount": 4206,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
@@ -2903,25 +3209,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 154,
+    "globalOrder": 171,
     "speechId": "t-049-sp-4",
     "topicId": "t-049",
     "topicOrder": 49,
     "partNumber": 4,
     "totalParts": 4,
     "title": "ہدی، منتِ حج اور حاضریِ مدینہ منورہ — حصہ 4 از 4",
-    "estimatedMinutes": 60,
-    "wordCount": 3832,
+    "estimatedMinutes": 53,
+    "wordCount": 3157,
     "counts": {
       "ayat": 0,
       "ahadith": 6,
       "aqaid": 3,
-      "masail": 2,
+      "masail": 4,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 155,
+    "globalOrder": 172,
     "speechId": "t-050-sp-1",
     "topicId": "t-050",
     "topicOrder": 50,
@@ -2929,17 +3235,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "نکاح کی فضیلت اور ایجاب و قبول — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 3787,
+    "wordCount": 3960,
     "counts": {
       "ayat": 1,
       "ahadith": 8,
       "aqaid": 1,
-      "masail": 22,
+      "masail": 25,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 156,
+    "globalOrder": 173,
     "speechId": "t-050-sp-2",
     "topicId": "t-050",
     "topicOrder": 50,
@@ -2947,7 +3253,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "نکاح کی فضیلت اور ایجاب و قبول — حصہ 2 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 3630,
+    "wordCount": 3819,
     "counts": {
       "ayat": 1,
       "ahadith": 5,
@@ -2957,69 +3263,69 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 157,
+    "globalOrder": 174,
     "speechId": "t-050-sp-3",
     "topicId": "t-050",
     "topicOrder": 50,
     "partNumber": 3,
     "totalParts": 3,
     "title": "نکاح کی فضیلت اور ایجاب و قبول — حصہ 3 از 3",
-    "estimatedMinutes": 54,
-    "wordCount": 3233,
+    "estimatedMinutes": 57,
+    "wordCount": 3439,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 29,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 158,
+    "globalOrder": 175,
     "speechId": "t-051-sp-1",
     "topicId": "t-051",
     "topicOrder": 51,
     "partNumber": 1,
-    "totalParts": 2,
-    "title": "محرمات کا بیان — حصہ 1 از 2",
-    "estimatedMinutes": 60,
-    "wordCount": 4725,
+    "totalParts": 3,
+    "title": "محرمات کا بیان — حصہ 1 از 3",
+    "estimatedMinutes": 58,
+    "wordCount": 3494,
     "counts": {
       "ayat": 1,
-      "ahadith": 3,
+      "ahadith": 2,
       "aqaid": 1,
-      "masail": 40,
+      "masail": 29,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 159,
+    "globalOrder": 176,
     "speechId": "t-051-sp-2",
     "topicId": "t-051",
     "topicOrder": 51,
     "partNumber": 2,
-    "totalParts": 2,
-    "title": "محرمات کا بیان — حصہ 2 از 2",
-    "estimatedMinutes": 60,
-    "wordCount": 3948,
+    "totalParts": 3,
+    "title": "محرمات کا بیان — حصہ 2 از 3",
+    "estimatedMinutes": 56,
+    "wordCount": 3366,
     "counts": {
       "ayat": 1,
-      "ahadith": 1,
+      "ahadith": 2,
       "aqaid": 0,
-      "masail": 46,
+      "masail": 27,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 160,
-    "speechId": "t-052-sp-1",
-    "topicId": "t-052",
-    "topicOrder": 52,
-    "partNumber": 1,
-    "totalParts": 1,
-    "title": "رضاعت (دودھ کا رشتہ)",
-    "estimatedMinutes": 60,
-    "wordCount": 3665,
+    "globalOrder": 177,
+    "speechId": "t-051-sp-3",
+    "topicId": "t-051",
+    "topicOrder": 51,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "محرمات کا بیان — حصہ 3 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 2892,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -3029,7 +3335,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 161,
+    "globalOrder": 178,
+    "speechId": "t-052-sp-1",
+    "topicId": "t-052",
+    "topicOrder": 52,
+    "partNumber": 1,
+    "totalParts": 1,
+    "title": "رضاعت (دودھ کا رشتہ)",
+    "estimatedMinutes": 60,
+    "wordCount": 4027,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 53,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 179,
     "speechId": "t-053-sp-1",
     "topicId": "t-053",
     "topicOrder": 53,
@@ -3037,17 +3361,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "ولی کا بیان — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3843,
+    "wordCount": 4059,
     "counts": {
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 35,
+      "masail": 38,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 162,
+    "globalOrder": 180,
     "speechId": "t-053-sp-2",
     "topicId": "t-053",
     "topicOrder": 53,
@@ -3055,17 +3379,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "ولی کا بیان — حصہ 2 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3611,
+    "wordCount": 3933,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 26,
+      "masail": 35,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 163,
+    "globalOrder": 181,
     "speechId": "t-054-sp-1",
     "topicId": "t-054",
     "topicOrder": 54,
@@ -3073,35 +3397,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "کفو اور نکاح کی وکالت — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3583,
+    "wordCount": 3858,
     "counts": {
       "ayat": 0,
       "ahadith": 2,
       "aqaid": 0,
-      "masail": 33,
+      "masail": 36,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 164,
+    "globalOrder": 182,
     "speechId": "t-054-sp-2",
     "topicId": "t-054",
     "topicOrder": 54,
     "partNumber": 2,
     "totalParts": 2,
     "title": "کفو اور نکاح کی وکالت — حصہ 2 از 2",
-    "estimatedMinutes": 50,
-    "wordCount": 2975,
+    "estimatedMinutes": 55,
+    "wordCount": 3297,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 30,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 165,
+    "globalOrder": 183,
     "speechId": "t-055-sp-1",
     "topicId": "t-055",
     "topicOrder": 55,
@@ -3109,17 +3433,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "مہر کا بیان — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4182,
+    "wordCount": 4369,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
       "aqaid": 0,
-      "masail": 25,
+      "masail": 26,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 166,
+    "globalOrder": 184,
     "speechId": "t-055-sp-2",
     "topicId": "t-055",
     "topicOrder": 55,
@@ -3127,35 +3451,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "مہر کا بیان — حصہ 2 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 3824,
+    "wordCount": 4257,
     "counts": {
       "ayat": 0,
       "ahadith": 2,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 25,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 167,
+    "globalOrder": 185,
     "speechId": "t-055-sp-3",
     "topicId": "t-055",
     "topicOrder": 55,
     "partNumber": 3,
     "totalParts": 3,
     "title": "مہر کا بیان — حصہ 3 از 3",
-    "estimatedMinutes": 56,
-    "wordCount": 3385,
+    "estimatedMinutes": 55,
+    "wordCount": 3272,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 31,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 168,
+    "globalOrder": 186,
     "speechId": "t-056-sp-1",
     "topicId": "t-056",
     "topicOrder": 56,
@@ -3163,17 +3487,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "لونڈی غلام اور کافر کا نکاح — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3962,
+    "wordCount": 4185,
     "counts": {
       "ayat": 2,
       "ahadith": 2,
       "aqaid": 1,
-      "masail": 35,
+      "masail": 36,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 169,
+    "globalOrder": 187,
     "speechId": "t-056-sp-2",
     "topicId": "t-056",
     "topicOrder": 56,
@@ -3181,17 +3505,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "لونڈی غلام اور کافر کا نکاح — حصہ 2 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3691,
+    "wordCount": 3954,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 29,
+      "masail": 39,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 170,
+    "globalOrder": 188,
     "speechId": "t-057-sp-1",
     "topicId": "t-057",
     "topicOrder": 57,
@@ -3199,17 +3523,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "باری مقرر کرنا اور حقوقِ زوجین — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4108,
+    "wordCount": 4162,
     "counts": {
       "ayat": 1,
       "ahadith": 16,
       "aqaid": 2,
-      "masail": 18,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 171,
+    "globalOrder": 189,
     "speechId": "t-057-sp-2",
     "topicId": "t-057",
     "topicOrder": 57,
@@ -3217,7 +3541,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "باری مقرر کرنا اور حقوقِ زوجین — حصہ 2 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 3954,
+    "wordCount": 4378,
     "counts": {
       "ayat": 1,
       "ahadith": 6,
@@ -3227,25 +3551,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 172,
+    "globalOrder": 190,
     "speechId": "t-057-sp-3",
     "topicId": "t-057",
     "topicOrder": 57,
     "partNumber": 3,
     "totalParts": 3,
     "title": "باری مقرر کرنا اور حقوقِ زوجین — حصہ 3 از 3",
-    "estimatedMinutes": 57,
-    "wordCount": 3436,
+    "estimatedMinutes": 56,
+    "wordCount": 3365,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
       "aqaid": 1,
-      "masail": 2,
+      "masail": 10,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 173,
+    "globalOrder": 191,
     "speechId": "t-058-sp-1",
     "topicId": "t-058",
     "topicOrder": 58,
@@ -3263,7 +3587,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 174,
+    "globalOrder": 192,
     "speechId": "t-058-sp-2",
     "topicId": "t-058",
     "topicOrder": 58,
@@ -3281,7 +3605,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 175,
+    "globalOrder": 193,
     "speechId": "t-058-sp-3",
     "topicId": "t-058",
     "topicOrder": 58,
@@ -3299,7 +3623,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 176,
+    "globalOrder": 194,
     "speechId": "t-059-sp-1",
     "topicId": "t-059",
     "topicOrder": 59,
@@ -3317,7 +3641,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 177,
+    "globalOrder": 195,
     "speechId": "t-060-sp-1",
     "topicId": "t-060",
     "topicOrder": 60,
@@ -3335,43 +3659,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 178,
+    "globalOrder": 196,
     "speechId": "t-060-sp-2",
     "topicId": "t-060",
     "topicOrder": 60,
     "partNumber": 2,
     "totalParts": 5,
     "title": "تفویضِ طلاق، تعلیق اور استثناء — حصہ 2 از 5",
-    "estimatedMinutes": 56,
-    "wordCount": 3376,
+    "estimatedMinutes": 55,
+    "wordCount": 3311,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 27,
+      "masail": 26,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 179,
+    "globalOrder": 197,
     "speechId": "t-060-sp-3",
     "topicId": "t-060",
     "topicOrder": 60,
     "partNumber": 3,
     "totalParts": 5,
     "title": "تفویضِ طلاق، تعلیق اور استثناء — حصہ 3 از 5",
-    "estimatedMinutes": 55,
-    "wordCount": 3297,
+    "estimatedMinutes": 56,
+    "wordCount": 3362,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 25,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 180,
+    "globalOrder": 198,
     "speechId": "t-060-sp-4",
     "topicId": "t-060",
     "topicOrder": 60,
@@ -3379,17 +3703,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "تفویضِ طلاق، تعلیق اور استثناء — حصہ 4 از 5",
     "estimatedMinutes": 60,
-    "wordCount": 3684,
+    "wordCount": 3601,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 25,
+      "masail": 24,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 181,
+    "globalOrder": 199,
     "speechId": "t-060-sp-5",
     "topicId": "t-060",
     "topicOrder": 60,
@@ -3407,7 +3731,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 182,
+    "globalOrder": 200,
     "speechId": "t-061-sp-1",
     "topicId": "t-061",
     "topicOrder": 61,
@@ -3425,7 +3749,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 183,
+    "globalOrder": 201,
     "speechId": "t-061-sp-2",
     "topicId": "t-061",
     "topicOrder": 61,
@@ -3443,7 +3767,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 184,
+    "globalOrder": 202,
     "speechId": "t-061-sp-3",
     "topicId": "t-061",
     "topicOrder": 61,
@@ -3461,7 +3785,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 185,
+    "globalOrder": 203,
     "speechId": "t-061-sp-4",
     "topicId": "t-061",
     "topicOrder": 61,
@@ -3479,7 +3803,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 186,
+    "globalOrder": 204,
     "speechId": "t-061-sp-5",
     "topicId": "t-061",
     "topicOrder": 61,
@@ -3497,7 +3821,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 187,
+    "globalOrder": 205,
     "speechId": "t-061-sp-6",
     "topicId": "t-061",
     "topicOrder": 61,
@@ -3515,7 +3839,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 188,
+    "globalOrder": 206,
     "speechId": "t-062-sp-1",
     "topicId": "t-062",
     "topicOrder": 62,
@@ -3533,7 +3857,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 189,
+    "globalOrder": 207,
     "speechId": "t-062-sp-2",
     "topicId": "t-062",
     "topicOrder": 62,
@@ -3551,7 +3875,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 190,
+    "globalOrder": 208,
     "speechId": "t-062-sp-3",
     "topicId": "t-062",
     "topicOrder": 62,
@@ -3569,7 +3893,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 191,
+    "globalOrder": 209,
     "speechId": "t-063-sp-1",
     "topicId": "t-063",
     "topicOrder": 63,
@@ -3587,7 +3911,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 192,
+    "globalOrder": 210,
     "speechId": "t-063-sp-2",
     "topicId": "t-063",
     "topicOrder": 63,
@@ -3605,7 +3929,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 193,
+    "globalOrder": 211,
     "speechId": "t-064-sp-1",
     "topicId": "t-064",
     "topicOrder": 64,
@@ -3623,7 +3947,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 194,
+    "globalOrder": 212,
     "speechId": "t-064-sp-2",
     "topicId": "t-064",
     "topicOrder": 64,
@@ -3641,7 +3965,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 195,
+    "globalOrder": 213,
     "speechId": "t-064-sp-3",
     "topicId": "t-064",
     "topicOrder": 64,
@@ -3659,7 +3983,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 196,
+    "globalOrder": 214,
     "speechId": "t-065-sp-1",
     "topicId": "t-065",
     "topicOrder": 65,
@@ -3667,17 +3991,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "عدت اور سوگ کا بیان — حصہ 1 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4257,
+    "wordCount": 4153,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
       "aqaid": 1,
-      "masail": 30,
+      "masail": 29,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 197,
+    "globalOrder": 215,
     "speechId": "t-065-sp-2",
     "topicId": "t-065",
     "topicOrder": 65,
@@ -3685,7 +4009,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "عدت اور سوگ کا بیان — حصہ 2 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4112,
+    "wordCount": 4126,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
@@ -3695,7 +4019,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 198,
+    "globalOrder": 216,
     "speechId": "t-065-sp-3",
     "topicId": "t-065",
     "topicOrder": 65,
@@ -3703,17 +4027,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "عدت اور سوگ کا بیان — حصہ 3 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 3939,
+    "wordCount": 3630,
     "counts": {
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 0,
-      "masail": 28,
+      "masail": 23,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 199,
+    "globalOrder": 217,
     "speechId": "t-066-sp-1",
     "topicId": "t-066",
     "topicOrder": 66,
@@ -3731,7 +4055,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 200,
+    "globalOrder": 218,
     "speechId": "t-066-sp-2",
     "topicId": "t-066",
     "topicOrder": 66,
@@ -3749,7 +4073,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 201,
+    "globalOrder": 219,
     "speechId": "t-067-sp-1",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3767,7 +4091,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 202,
+    "globalOrder": 220,
     "speechId": "t-067-sp-2",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3785,7 +4109,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 203,
+    "globalOrder": 221,
     "speechId": "t-067-sp-3",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3803,7 +4127,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 204,
+    "globalOrder": 222,
     "speechId": "t-067-sp-4",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3821,7 +4145,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 205,
+    "globalOrder": 223,
     "speechId": "t-067-sp-5",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3839,7 +4163,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 206,
+    "globalOrder": 224,
     "speechId": "t-067-sp-6",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3857,7 +4181,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 207,
+    "globalOrder": 225,
     "speechId": "t-067-sp-7",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3875,7 +4199,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 208,
+    "globalOrder": 226,
     "speechId": "t-067-sp-8",
     "topicId": "t-067",
     "topicOrder": 67,
@@ -3893,7 +4217,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 209,
+    "globalOrder": 227,
     "speechId": "t-068-sp-1",
     "topicId": "t-068",
     "topicOrder": 68,
@@ -3901,7 +4225,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 1 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4528,
+    "wordCount": 4253,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 6,
+      "aqaid": 1,
+      "masail": 16,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 228,
+    "speechId": "t-068-sp-2",
+    "topicId": "t-068",
+    "topicOrder": 68,
+    "partNumber": 2,
+    "totalParts": 9,
+    "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 2 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3833,
     "counts": {
       "ayat": 1,
       "ahadith": 6,
@@ -3911,43 +4253,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 210,
-    "speechId": "t-068-sp-2",
-    "topicId": "t-068",
-    "topicOrder": 68,
-    "partNumber": 2,
-    "totalParts": 9,
-    "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 2 از 9",
-    "estimatedMinutes": 60,
-    "wordCount": 3890,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 6,
-      "aqaid": 1,
-      "masail": 18,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 211,
+    "globalOrder": 229,
     "speechId": "t-068-sp-3",
     "topicId": "t-068",
     "topicOrder": 68,
     "partNumber": 3,
     "totalParts": 9,
     "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 3 از 9",
-    "estimatedMinutes": 56,
-    "wordCount": 3340,
+    "estimatedMinutes": 55,
+    "wordCount": 3325,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 212,
+    "globalOrder": 230,
     "speechId": "t-068-sp-4",
     "topicId": "t-068",
     "topicOrder": 68,
@@ -3955,7 +4279,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 4 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3955,
+    "wordCount": 3893,
     "counts": {
       "ayat": 1,
       "ahadith": 4,
@@ -3965,25 +4289,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 213,
+    "globalOrder": 231,
     "speechId": "t-068-sp-5",
     "topicId": "t-068",
     "topicOrder": 68,
     "partNumber": 5,
     "totalParts": 9,
     "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 5 از 9",
-    "estimatedMinutes": 55,
-    "wordCount": 3313,
+    "estimatedMinutes": 52,
+    "wordCount": 3101,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 17,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 214,
+    "globalOrder": 232,
     "speechId": "t-068-sp-6",
     "topicId": "t-068",
     "topicOrder": 68,
@@ -3991,7 +4315,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 6 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4062,
+    "wordCount": 4003,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
@@ -4001,15 +4325,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 215,
+    "globalOrder": 233,
     "speechId": "t-068-sp-7",
     "topicId": "t-068",
     "topicOrder": 68,
     "partNumber": 7,
     "totalParts": 9,
     "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 7 از 9",
-    "estimatedMinutes": 58,
-    "wordCount": 3478,
+    "estimatedMinutes": 57,
+    "wordCount": 3423,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
@@ -4019,7 +4343,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 216,
+    "globalOrder": 234,
     "speechId": "t-068-sp-8",
     "topicId": "t-068",
     "topicOrder": 68,
@@ -4027,17 +4351,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "قسم، نذر (منت) اور کفارۂ قسم — حصہ 8 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 5027,
+    "wordCount": 4732,
     "counts": {
       "ayat": 1,
       "ahadith": 2,
       "aqaid": 1,
-      "masail": 6,
+      "masail": 11,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 217,
+    "globalOrder": 235,
     "speechId": "t-068-sp-9",
     "topicId": "t-068",
     "topicOrder": 68,
@@ -4055,7 +4379,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 218,
+    "globalOrder": 236,
     "speechId": "t-069-sp-1",
     "topicId": "t-069",
     "topicOrder": 69,
@@ -4073,25 +4397,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 219,
+    "globalOrder": 237,
     "speechId": "t-069-sp-2",
     "topicId": "t-069",
     "topicOrder": 69,
     "partNumber": 2,
     "totalParts": 5,
     "title": "کھانے پینے، لباس اور کلام کی قسمیں — حصہ 2 از 5",
-    "estimatedMinutes": 58,
-    "wordCount": 3451,
+    "estimatedMinutes": 56,
+    "wordCount": 3361,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 30,
+      "masail": 29,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 220,
+    "globalOrder": 238,
     "speechId": "t-069-sp-3",
     "topicId": "t-069",
     "topicOrder": 69,
@@ -4099,7 +4423,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "کھانے پینے، لباس اور کلام کی قسمیں — حصہ 3 از 5",
     "estimatedMinutes": 56,
-    "wordCount": 3366,
+    "wordCount": 3387,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -4109,15 +4433,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 221,
+    "globalOrder": 239,
     "speechId": "t-069-sp-4",
     "topicId": "t-069",
     "topicOrder": 69,
     "partNumber": 4,
     "totalParts": 5,
     "title": "کھانے پینے، لباس اور کلام کی قسمیں — حصہ 4 از 5",
-    "estimatedMinutes": 56,
-    "wordCount": 3368,
+    "estimatedMinutes": 57,
+    "wordCount": 3391,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -4127,7 +4451,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 222,
+    "globalOrder": 240,
     "speechId": "t-069-sp-5",
     "topicId": "t-069",
     "topicOrder": 69,
@@ -4145,7 +4469,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 223,
+    "globalOrder": 241,
     "speechId": "t-070-sp-1",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4163,7 +4487,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 224,
+    "globalOrder": 242,
     "speechId": "t-070-sp-2",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4181,7 +4505,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 225,
+    "globalOrder": 243,
     "speechId": "t-070-sp-3",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4199,7 +4523,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 226,
+    "globalOrder": 244,
     "speechId": "t-070-sp-4",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4217,7 +4541,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 227,
+    "globalOrder": 245,
     "speechId": "t-070-sp-5",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4235,7 +4559,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 228,
+    "globalOrder": 246,
     "speechId": "t-070-sp-6",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4253,7 +4577,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 229,
+    "globalOrder": 247,
     "speechId": "t-070-sp-7",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4271,7 +4595,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 230,
+    "globalOrder": 248,
     "speechId": "t-070-sp-8",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4289,7 +4613,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 231,
+    "globalOrder": 249,
     "speechId": "t-070-sp-9",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4307,7 +4631,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 232,
+    "globalOrder": 250,
     "speechId": "t-070-sp-10",
     "topicId": "t-070",
     "topicOrder": 70,
@@ -4325,7 +4649,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 233,
+    "globalOrder": 251,
     "speechId": "t-071-sp-1",
     "topicId": "t-071",
     "topicOrder": 71,
@@ -4343,7 +4667,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 234,
+    "globalOrder": 252,
     "speechId": "t-071-sp-2",
     "topicId": "t-071",
     "topicOrder": 71,
@@ -4361,7 +4685,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 235,
+    "globalOrder": 253,
     "speechId": "t-072-sp-1",
     "topicId": "t-072",
     "topicOrder": 72,
@@ -4379,7 +4703,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 236,
+    "globalOrder": 254,
     "speechId": "t-072-sp-2",
     "topicId": "t-072",
     "topicOrder": 72,
@@ -4397,7 +4721,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 237,
+    "globalOrder": 255,
     "speechId": "t-072-sp-3",
     "topicId": "t-072",
     "topicOrder": 72,
@@ -4415,7 +4739,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 238,
+    "globalOrder": 256,
     "speechId": "t-072-sp-4",
     "topicId": "t-072",
     "topicOrder": 72,
@@ -4433,7 +4757,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 239,
+    "globalOrder": 257,
     "speechId": "t-073-sp-1",
     "topicId": "t-073",
     "topicOrder": 73,
@@ -4451,25 +4775,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 240,
+    "globalOrder": 258,
     "speechId": "t-073-sp-2",
     "topicId": "t-073",
     "topicOrder": 73,
     "partNumber": 2,
     "totalParts": 4,
     "title": "عشر، خراج، جزیہ اور مرتد کے احکام — حصہ 2 از 4",
-    "estimatedMinutes": 57,
-    "wordCount": 3408,
+    "estimatedMinutes": 54,
+    "wordCount": 3267,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 1,
-      "masail": 14,
+      "masail": 13,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 241,
+    "globalOrder": 259,
     "speechId": "t-073-sp-3",
     "topicId": "t-073",
     "topicOrder": 73,
@@ -4477,17 +4801,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "عشر، خراج، جزیہ اور مرتد کے احکام — حصہ 3 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 3697,
+    "wordCount": 3600,
     "counts": {
       "ayat": 1,
       "ahadith": 3,
       "aqaid": 1,
-      "masail": 25,
+      "masail": 23,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 242,
+    "globalOrder": 260,
     "speechId": "t-073-sp-4",
     "topicId": "t-073",
     "topicOrder": 73,
@@ -4495,143 +4819,125 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "عشر، خراج، جزیہ اور مرتد کے احکام — حصہ 4 از 4",
     "estimatedMinutes": 58,
-    "wordCount": 3488,
+    "wordCount": 3465,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 1,
-      "masail": 15,
+      "masail": 17,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 243,
+    "globalOrder": 261,
     "speechId": "t-074-sp-1",
     "topicId": "t-074",
     "topicOrder": 74,
     "partNumber": 1,
-    "totalParts": 7,
-    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 1 از 7",
+    "totalParts": 6,
+    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 1 از 6",
     "estimatedMinutes": 60,
-    "wordCount": 3790,
+    "wordCount": 5182,
     "counts": {
       "ayat": 0,
-      "ahadith": 9,
+      "ahadith": 10,
+      "aqaid": 0,
+      "masail": 21,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 262,
+    "speechId": "t-074-sp-2",
+    "topicId": "t-074",
+    "topicOrder": 74,
+    "partNumber": 2,
+    "totalParts": 6,
+    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 2 از 6",
+    "estimatedMinutes": 60,
+    "wordCount": 3797,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 4,
       "aqaid": 0,
       "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 244,
-    "speechId": "t-074-sp-2",
+    "globalOrder": 263,
+    "speechId": "t-074-sp-3",
     "topicId": "t-074",
     "topicOrder": 74,
-    "partNumber": 2,
-    "totalParts": 7,
-    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 2 از 7",
-    "estimatedMinutes": 60,
-    "wordCount": 4003,
+    "partNumber": 3,
+    "totalParts": 6,
+    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 3 از 6",
+    "estimatedMinutes": 56,
+    "wordCount": 3383,
     "counts": {
       "ayat": 0,
-      "ahadith": 5,
+      "ahadith": 2,
       "aqaid": 0,
       "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 245,
-    "speechId": "t-074-sp-3",
-    "topicId": "t-074",
-    "topicOrder": 74,
-    "partNumber": 3,
-    "totalParts": 7,
-    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 3 از 7",
-    "estimatedMinutes": 60,
-    "wordCount": 6253,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 5,
-      "aqaid": 0,
-      "masail": 16,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 246,
+    "globalOrder": 264,
     "speechId": "t-074-sp-4",
     "topicId": "t-074",
     "topicOrder": 74,
     "partNumber": 4,
-    "totalParts": 7,
-    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 4 از 7",
-    "estimatedMinutes": 50,
-    "wordCount": 2131,
+    "totalParts": 6,
+    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 4 از 6",
+    "estimatedMinutes": 59,
+    "wordCount": 3543,
     "counts": {
       "ayat": 0,
-      "ahadith": 0,
+      "ahadith": 1,
       "aqaid": 0,
       "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 247,
+    "globalOrder": 265,
     "speechId": "t-074-sp-5",
     "topicId": "t-074",
     "topicOrder": 74,
     "partNumber": 5,
-    "totalParts": 7,
-    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 5 از 7",
-    "estimatedMinutes": 52,
-    "wordCount": 3132,
+    "totalParts": 6,
+    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 5 از 6",
+    "estimatedMinutes": 60,
+    "wordCount": 4682,
     "counts": {
       "ayat": 0,
-      "ahadith": 0,
+      "ahadith": 1,
       "aqaid": 0,
-      "masail": 10,
+      "masail": 6,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 248,
+    "globalOrder": 266,
     "speechId": "t-074-sp-6",
     "topicId": "t-074",
     "topicOrder": 74,
     "partNumber": 6,
-    "totalParts": 7,
-    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 6 از 7",
+    "totalParts": 6,
+    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 6 از 6",
     "estimatedMinutes": 50,
-    "wordCount": 2166,
+    "wordCount": 2247,
     "counts": {
       "ayat": 0,
-      "ahadith": 0,
+      "ahadith": 1,
       "aqaid": 0,
       "masail": 1,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 249,
-    "speechId": "t-074-sp-7",
-    "topicId": "t-074",
-    "topicOrder": 74,
-    "partNumber": 7,
-    "totalParts": 7,
-    "title": "لقیط، لقطہ اور مفقود (گمشدہ) — حصہ 7 از 7",
-    "estimatedMinutes": 50,
-    "wordCount": 2216,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 2,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 250,
+    "globalOrder": 267,
     "speechId": "t-075-sp-1",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4649,7 +4955,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 251,
+    "globalOrder": 268,
     "speechId": "t-075-sp-2",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4667,7 +4973,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 252,
+    "globalOrder": 269,
     "speechId": "t-075-sp-3",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4685,7 +4991,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 253,
+    "globalOrder": 270,
     "speechId": "t-075-sp-4",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4703,7 +5009,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 254,
+    "globalOrder": 271,
     "speechId": "t-075-sp-5",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4721,7 +5027,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 255,
+    "globalOrder": 272,
     "speechId": "t-075-sp-6",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4739,7 +5045,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 256,
+    "globalOrder": 273,
     "speechId": "t-075-sp-7",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4757,7 +5063,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 257,
+    "globalOrder": 274,
     "speechId": "t-075-sp-8",
     "topicId": "t-075",
     "topicOrder": 75,
@@ -4775,7 +5081,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 258,
+    "globalOrder": 275,
     "speechId": "t-076-sp-1",
     "topicId": "t-076",
     "topicOrder": 76,
@@ -4793,7 +5099,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 259,
+    "globalOrder": 276,
     "speechId": "t-076-sp-2",
     "topicId": "t-076",
     "topicOrder": 76,
@@ -4811,7 +5117,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 260,
+    "globalOrder": 277,
     "speechId": "t-076-sp-3",
     "topicId": "t-076",
     "topicOrder": 76,
@@ -4819,71 +5125,71 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "وقف اور مصارفِ وقف کا بیان — حصہ 3 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4632,
+    "wordCount": 4500,
     "counts": {
       "ayat": 0,
       "ahadith": 7,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 261,
+    "globalOrder": 278,
     "speechId": "t-076-sp-4",
     "topicId": "t-076",
     "topicOrder": 76,
     "partNumber": 4,
     "totalParts": 9,
     "title": "وقف اور مصارفِ وقف کا بیان — حصہ 4 از 9",
-    "estimatedMinutes": 59,
-    "wordCount": 3543,
+    "estimatedMinutes": 56,
+    "wordCount": 3387,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 17,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 262,
+    "globalOrder": 279,
     "speechId": "t-076-sp-5",
     "topicId": "t-076",
     "topicOrder": 76,
     "partNumber": 5,
     "totalParts": 9,
     "title": "وقف اور مصارفِ وقف کا بیان — حصہ 5 از 9",
-    "estimatedMinutes": 59,
-    "wordCount": 3551,
+    "estimatedMinutes": 57,
+    "wordCount": 3423,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 16,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 263,
+    "globalOrder": 280,
     "speechId": "t-076-sp-6",
     "topicId": "t-076",
     "topicOrder": 76,
     "partNumber": 6,
     "totalParts": 9,
     "title": "وقف اور مصارفِ وقف کا بیان — حصہ 6 از 9",
-    "estimatedMinutes": 51,
-    "wordCount": 3047,
+    "estimatedMinutes": 50,
+    "wordCount": 2891,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 18,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 264,
+    "globalOrder": 281,
     "speechId": "t-076-sp-7",
     "topicId": "t-076",
     "topicOrder": 76,
@@ -4891,17 +5197,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "وقف اور مصارفِ وقف کا بیان — حصہ 7 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3627,
+    "wordCount": 3629,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 19,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 265,
+    "globalOrder": 282,
     "speechId": "t-076-sp-8",
     "topicId": "t-076",
     "topicOrder": 76,
@@ -4909,25 +5215,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "وقف اور مصارفِ وقف کا بیان — حصہ 8 از 9",
     "estimatedMinutes": 50,
-    "wordCount": 2881,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 5,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 266,
-    "speechId": "t-076-sp-9",
-    "topicId": "t-076",
-    "topicOrder": 76,
-    "partNumber": 9,
-    "totalParts": 9,
-    "title": "وقف اور مصارفِ وقف کا بیان — حصہ 9 از 9",
-    "estimatedMinutes": 50,
-    "wordCount": 2800,
+    "wordCount": 2719,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -4937,7 +5225,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 267,
+    "globalOrder": 283,
+    "speechId": "t-076-sp-9",
+    "topicId": "t-076",
+    "topicOrder": 76,
+    "partNumber": 9,
+    "totalParts": 9,
+    "title": "وقف اور مصارفِ وقف کا بیان — حصہ 9 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 2844,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 7,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 284,
     "speechId": "t-077-sp-1",
     "topicId": "t-077",
     "topicOrder": 77,
@@ -4945,17 +5251,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 1 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4188,
+    "wordCount": 4091,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 23,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 268,
+    "globalOrder": 285,
     "speechId": "t-077-sp-2",
     "topicId": "t-077",
     "topicOrder": 77,
@@ -4963,25 +5269,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 2 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 3934,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 26,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 269,
-    "speechId": "t-077-sp-3",
-    "topicId": "t-077",
-    "topicOrder": 77,
-    "partNumber": 3,
-    "totalParts": 13,
-    "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 3 از 13",
-    "estimatedMinutes": 55,
-    "wordCount": 3310,
+    "wordCount": 3862,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -4991,33 +5279,33 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 270,
+    "globalOrder": 286,
+    "speechId": "t-077-sp-3",
+    "topicId": "t-077",
+    "topicOrder": 77,
+    "partNumber": 3,
+    "totalParts": 13,
+    "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 3 از 13",
+    "estimatedMinutes": 54,
+    "wordCount": 3269,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 25,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 287,
     "speechId": "t-077-sp-4",
     "topicId": "t-077",
     "topicOrder": 77,
     "partNumber": 4,
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 4 از 13",
-    "estimatedMinutes": 52,
-    "wordCount": 3097,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 23,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 271,
-    "speechId": "t-077-sp-5",
-    "topicId": "t-077",
-    "topicOrder": 77,
-    "partNumber": 5,
-    "totalParts": 13,
-    "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 5 از 13",
-    "estimatedMinutes": 53,
-    "wordCount": 3157,
+    "estimatedMinutes": 50,
+    "wordCount": 3015,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5027,15 +5315,51 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 272,
+    "globalOrder": 288,
+    "speechId": "t-077-sp-5",
+    "topicId": "t-077",
+    "topicOrder": 77,
+    "partNumber": 5,
+    "totalParts": 13,
+    "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 5 از 13",
+    "estimatedMinutes": 52,
+    "wordCount": 3109,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 22,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 289,
     "speechId": "t-077-sp-6",
     "topicId": "t-077",
     "topicOrder": 77,
     "partNumber": 6,
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 6 از 13",
-    "estimatedMinutes": 60,
-    "wordCount": 3729,
+    "estimatedMinutes": 59,
+    "wordCount": 3548,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 20,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 290,
+    "speechId": "t-077-sp-7",
+    "topicId": "t-077",
+    "topicOrder": 77,
+    "partNumber": 7,
+    "totalParts": 13,
+    "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 7 از 13",
+    "estimatedMinutes": 58,
+    "wordCount": 3506,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5045,25 +5369,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 273,
-    "speechId": "t-077-sp-7",
-    "topicId": "t-077",
-    "topicOrder": 77,
-    "partNumber": 7,
-    "totalParts": 13,
-    "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 7 از 13",
-    "estimatedMinutes": 58,
-    "wordCount": 3498,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 22,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 274,
+    "globalOrder": 291,
     "speechId": "t-077-sp-8",
     "topicId": "t-077",
     "topicOrder": 77,
@@ -5071,89 +5377,89 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 8 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4097,
+    "wordCount": 4085,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 25,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 275,
+    "globalOrder": 292,
     "speechId": "t-077-sp-9",
     "topicId": "t-077",
     "topicOrder": 77,
     "partNumber": 9,
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 9 از 13",
-    "estimatedMinutes": 58,
-    "wordCount": 3479,
+    "estimatedMinutes": 57,
+    "wordCount": 3418,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 276,
+    "globalOrder": 293,
     "speechId": "t-077-sp-10",
     "topicId": "t-077",
     "topicOrder": 77,
     "partNumber": 10,
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 10 از 13",
-    "estimatedMinutes": 59,
-    "wordCount": 3563,
+    "estimatedMinutes": 56,
+    "wordCount": 3378,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 277,
+    "globalOrder": 294,
     "speechId": "t-077-sp-11",
     "topicId": "t-077",
     "topicOrder": 77,
     "partNumber": 11,
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 11 از 13",
-    "estimatedMinutes": 53,
-    "wordCount": 3169,
+    "estimatedMinutes": 52,
+    "wordCount": 3127,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 278,
+    "globalOrder": 295,
     "speechId": "t-077-sp-12",
     "topicId": "t-077",
     "topicOrder": 77,
     "partNumber": 12,
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 12 از 13",
-    "estimatedMinutes": 53,
-    "wordCount": 3191,
+    "estimatedMinutes": 51,
+    "wordCount": 3050,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 10,
+      "masail": 11,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 279,
+    "globalOrder": 296,
     "speechId": "t-077-sp-13",
     "topicId": "t-077",
     "topicOrder": 77,
@@ -5161,17 +5467,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "مسجد، قبرستان، تولیت اور اوقاف کے اجارہ — حصہ 13 از 13",
     "estimatedMinutes": 50,
-    "wordCount": 3020,
+    "wordCount": 3003,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 7,
+      "masail": 8,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 280,
+    "globalOrder": 297,
     "speechId": "t-078-sp-1",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5189,7 +5495,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 281,
+    "globalOrder": 298,
     "speechId": "t-078-sp-2",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5207,25 +5513,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 282,
+    "globalOrder": 299,
     "speechId": "t-078-sp-3",
     "topicId": "t-078",
     "topicOrder": 78,
     "partNumber": 3,
     "totalParts": 12,
     "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 3 از 12",
-    "estimatedMinutes": 53,
-    "wordCount": 3185,
+    "estimatedMinutes": 51,
+    "wordCount": 3086,
     "counts": {
       "ayat": 0,
       "ahadith": 5,
       "aqaid": 0,
-      "masail": 17,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 283,
+    "globalOrder": 300,
     "speechId": "t-078-sp-4",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5233,7 +5539,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 4 از 12",
     "estimatedMinutes": 60,
-    "wordCount": 6969,
+    "wordCount": 6961,
     "counts": {
       "ayat": 0,
       "ahadith": 10,
@@ -5243,7 +5549,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 284,
+    "globalOrder": 301,
     "speechId": "t-078-sp-5",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5251,7 +5557,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 5 از 12",
     "estimatedMinutes": 56,
-    "wordCount": 3384,
+    "wordCount": 3375,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5261,7 +5567,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 285,
+    "globalOrder": 302,
     "speechId": "t-078-sp-6",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5269,7 +5575,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 6 از 12",
     "estimatedMinutes": 56,
-    "wordCount": 3333,
+    "wordCount": 3347,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5279,7 +5585,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 286,
+    "globalOrder": 303,
     "speechId": "t-078-sp-7",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5287,17 +5593,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 7 از 12",
     "estimatedMinutes": 60,
-    "wordCount": 4759,
+    "wordCount": 4861,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 5,
+      "masail": 6,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 287,
+    "globalOrder": 304,
     "speechId": "t-078-sp-8",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5315,7 +5621,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 288,
+    "globalOrder": 305,
     "speechId": "t-078-sp-9",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5323,7 +5629,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 9 از 12",
     "estimatedMinutes": 50,
-    "wordCount": 2537,
+    "wordCount": 1545,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 2,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 306,
+    "speechId": "t-078-sp-10",
+    "topicId": "t-078",
+    "topicOrder": 78,
+    "partNumber": 10,
+    "totalParts": 12,
+    "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 10 از 12",
+    "estimatedMinutes": 55,
+    "wordCount": 3303,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 3,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 307,
+    "speechId": "t-078-sp-11",
+    "topicId": "t-078",
+    "topicOrder": 78,
+    "partNumber": 11,
+    "totalParts": 12,
+    "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 11 از 12",
+    "estimatedMinutes": 50,
+    "wordCount": 2350,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5333,43 +5675,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 289,
-    "speechId": "t-078-sp-10",
-    "topicId": "t-078",
-    "topicOrder": 78,
-    "partNumber": 10,
-    "totalParts": 12,
-    "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 10 از 12",
-    "estimatedMinutes": 50,
-    "wordCount": 2311,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 1,
-      "masail": 2,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 290,
-    "speechId": "t-078-sp-11",
-    "topicId": "t-078",
-    "topicOrder": 78,
-    "partNumber": 11,
-    "totalParts": 12,
-    "title": "بیع (خرید و فروخت) کی شرائط و ارکان — حصہ 11 از 12",
-    "estimatedMinutes": 50,
-    "wordCount": 2631,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 5,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 291,
+    "globalOrder": 308,
     "speechId": "t-078-sp-12",
     "topicId": "t-078",
     "topicOrder": 78,
@@ -5387,7 +5693,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 292,
+    "globalOrder": 309,
     "speechId": "t-079-sp-1",
     "topicId": "t-079",
     "topicOrder": 79,
@@ -5405,7 +5711,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 293,
+    "globalOrder": 310,
     "speechId": "t-079-sp-2",
     "topicId": "t-079",
     "topicOrder": 79,
@@ -5413,17 +5719,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 2 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3718,
+    "wordCount": 3605,
     "counts": {
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 27,
+      "masail": 26,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 294,
+    "globalOrder": 311,
     "speechId": "t-079-sp-3",
     "topicId": "t-079",
     "topicOrder": 79,
@@ -5431,53 +5737,53 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 3 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4917,
+    "wordCount": 4819,
     "counts": {
       "ayat": 0,
       "ahadith": 9,
       "aqaid": 0,
-      "masail": 23,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 295,
+    "globalOrder": 312,
     "speechId": "t-079-sp-4",
     "topicId": "t-079",
     "topicOrder": 79,
     "partNumber": 4,
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 4 از 9",
-    "estimatedMinutes": 55,
-    "wordCount": 3323,
+    "estimatedMinutes": 54,
+    "wordCount": 3238,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 29,
+      "masail": 27,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 296,
+    "globalOrder": 313,
     "speechId": "t-079-sp-5",
     "topicId": "t-079",
     "topicOrder": 79,
     "partNumber": 5,
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 5 از 9",
-    "estimatedMinutes": 51,
-    "wordCount": 3039,
+    "estimatedMinutes": 50,
+    "wordCount": 2946,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 23,
+      "masail": 22,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 297,
+    "globalOrder": 314,
     "speechId": "t-079-sp-6",
     "topicId": "t-079",
     "topicOrder": 79,
@@ -5485,25 +5791,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 6 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3605,
+    "wordCount": 3573,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 33,
+      "masail": 34,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 298,
+    "globalOrder": 315,
     "speechId": "t-079-sp-7",
     "topicId": "t-079",
     "topicOrder": 79,
     "partNumber": 7,
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 7 از 9",
-    "estimatedMinutes": 56,
-    "wordCount": 3348,
+    "estimatedMinutes": 54,
+    "wordCount": 3269,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5513,7 +5819,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 299,
+    "globalOrder": 316,
     "speechId": "t-079-sp-8",
     "topicId": "t-079",
     "topicOrder": 79,
@@ -5521,17 +5827,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 8 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3878,
+    "wordCount": 4051,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 23,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 300,
+    "globalOrder": 317,
     "speechId": "t-079-sp-9",
     "topicId": "t-079",
     "topicOrder": 79,
@@ -5539,7 +5845,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "خیارِ شرط، خیارِ رؤیت اور خیارِ عیب — حصہ 9 از 9",
     "estimatedMinutes": 50,
-    "wordCount": 2889,
+    "wordCount": 2522,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5549,33 +5855,33 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 301,
+    "globalOrder": 318,
     "speechId": "t-080-sp-1",
     "topicId": "t-080",
     "topicOrder": 80,
     "partNumber": 1,
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 1 از 11",
-    "estimatedMinutes": 55,
-    "wordCount": 3303,
+    "estimatedMinutes": 54,
+    "wordCount": 3244,
     "counts": {
       "ayat": 1,
       "ahadith": 5,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 302,
+    "globalOrder": 319,
     "speechId": "t-080-sp-2",
     "topicId": "t-080",
     "topicOrder": 80,
     "partNumber": 2,
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 2 از 11",
-    "estimatedMinutes": 54,
-    "wordCount": 3214,
+    "estimatedMinutes": 53,
+    "wordCount": 3165,
     "counts": {
       "ayat": 0,
       "ahadith": 5,
@@ -5585,7 +5891,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 303,
+    "globalOrder": 320,
     "speechId": "t-080-sp-3",
     "topicId": "t-080",
     "topicOrder": 80,
@@ -5593,43 +5899,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 3 از 11",
     "estimatedMinutes": 60,
-    "wordCount": 4020,
+    "wordCount": 4128,
     "counts": {
       "ayat": 0,
       "ahadith": 7,
-      "aqaid": 0,
-      "masail": 18,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 304,
-    "speechId": "t-080-sp-4",
-    "topicId": "t-080",
-    "topicOrder": 80,
-    "partNumber": 4,
-    "totalParts": 11,
-    "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 4 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3668,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 5,
       "aqaid": 0,
       "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 305,
+    "globalOrder": 321,
+    "speechId": "t-080-sp-4",
+    "topicId": "t-080",
+    "topicOrder": 80,
+    "partNumber": 4,
+    "totalParts": 11,
+    "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 4 از 11",
+    "estimatedMinutes": 54,
+    "wordCount": 3247,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 5,
+      "aqaid": 0,
+      "masail": 17,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 322,
     "speechId": "t-080-sp-5",
     "topicId": "t-080",
     "topicOrder": 80,
     "partNumber": 5,
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 5 از 11",
-    "estimatedMinutes": 50,
-    "wordCount": 2944,
+    "estimatedMinutes": 51,
+    "wordCount": 3072,
     "counts": {
       "ayat": 0,
       "ahadith": 6,
@@ -5639,25 +5945,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 306,
+    "globalOrder": 323,
     "speechId": "t-080-sp-6",
     "topicId": "t-080",
     "topicOrder": 80,
     "partNumber": 6,
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 6 از 11",
-    "estimatedMinutes": 57,
-    "wordCount": 3432,
+    "estimatedMinutes": 59,
+    "wordCount": 3559,
     "counts": {
       "ayat": 0,
       "ahadith": 6,
       "aqaid": 0,
-      "masail": 11,
+      "masail": 12,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 307,
+    "globalOrder": 324,
     "speechId": "t-080-sp-7",
     "topicId": "t-080",
     "topicOrder": 80,
@@ -5665,43 +5971,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 7 از 11",
     "estimatedMinutes": 60,
-    "wordCount": 5148,
+    "wordCount": 4996,
     "counts": {
       "ayat": 0,
       "ahadith": 5,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 308,
+    "globalOrder": 325,
     "speechId": "t-080-sp-8",
     "topicId": "t-080",
     "topicOrder": 80,
     "partNumber": 8,
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 8 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3619,
+    "estimatedMinutes": 54,
+    "wordCount": 3226,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 20,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 309,
+    "globalOrder": 326,
     "speechId": "t-080-sp-9",
     "topicId": "t-080",
     "topicOrder": 80,
     "partNumber": 9,
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 9 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3817,
+    "estimatedMinutes": 57,
+    "wordCount": 3430,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -5711,7 +6017,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 310,
+    "globalOrder": 327,
     "speechId": "t-080-sp-10",
     "topicId": "t-080",
     "topicOrder": 80,
@@ -5719,17 +6025,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "بیعِ فاسد، مکروہ اور فضولی — حصہ 10 از 11",
     "estimatedMinutes": 60,
-    "wordCount": 3713,
+    "wordCount": 4170,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 5,
+      "masail": 7,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 311,
+    "globalOrder": 328,
     "speechId": "t-080-sp-11",
     "topicId": "t-080",
     "topicOrder": 80,
@@ -5747,7 +6053,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 312,
+    "globalOrder": 329,
     "speechId": "t-081-sp-1",
     "topicId": "t-081",
     "topicOrder": 81,
@@ -5755,35 +6061,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "اقالہ، مرابحہ و تولیہ اور تصرفِ مبیع — حصہ 1 از 5",
     "estimatedMinutes": 60,
-    "wordCount": 6270,
+    "wordCount": 6060,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
       "aqaid": 1,
-      "masail": 24,
+      "masail": 23,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 313,
+    "globalOrder": 330,
     "speechId": "t-081-sp-2",
     "topicId": "t-081",
     "topicOrder": 81,
     "partNumber": 2,
     "totalParts": 5,
     "title": "اقالہ، مرابحہ و تولیہ اور تصرفِ مبیع — حصہ 2 از 5",
-    "estimatedMinutes": 55,
-    "wordCount": 3316,
+    "estimatedMinutes": 50,
+    "wordCount": 2917,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 314,
+    "globalOrder": 331,
     "speechId": "t-081-sp-3",
     "topicId": "t-081",
     "topicOrder": 81,
@@ -5791,17 +6097,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "اقالہ، مرابحہ و تولیہ اور تصرفِ مبیع — حصہ 3 از 5",
     "estimatedMinutes": 50,
-    "wordCount": 2917,
+    "wordCount": 2696,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 18,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 315,
+    "globalOrder": 332,
     "speechId": "t-081-sp-4",
     "topicId": "t-081",
     "topicOrder": 81,
@@ -5809,17 +6115,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "اقالہ، مرابحہ و تولیہ اور تصرفِ مبیع — حصہ 4 از 5",
     "estimatedMinutes": 57,
-    "wordCount": 3416,
+    "wordCount": 3394,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 17,
+      "masail": 20,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 316,
+    "globalOrder": 333,
     "speechId": "t-081-sp-5",
     "topicId": "t-081",
     "topicOrder": 81,
@@ -5827,17 +6133,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "اقالہ، مرابحہ و تولیہ اور تصرفِ مبیع — حصہ 5 از 5",
     "estimatedMinutes": 50,
-    "wordCount": 2900,
+    "wordCount": 2344,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 6,
+      "masail": 8,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 317,
+    "globalOrder": 334,
     "speechId": "t-082-sp-1",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -5855,7 +6161,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 318,
+    "globalOrder": 335,
     "speechId": "t-082-sp-2",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -5873,7 +6179,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 319,
+    "globalOrder": 336,
     "speechId": "t-082-sp-3",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -5891,7 +6197,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 320,
+    "globalOrder": 337,
     "speechId": "t-082-sp-4",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -5909,7 +6215,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 321,
+    "globalOrder": 338,
     "speechId": "t-082-sp-5",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -5917,35 +6223,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "قرض، سود (ربا) اور استحقاق کا بیان — حصہ 5 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 3776,
+    "wordCount": 3637,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
       "aqaid": 0,
-      "masail": 11,
+      "masail": 10,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 322,
+    "globalOrder": 339,
     "speechId": "t-082-sp-6",
     "topicId": "t-082",
     "topicOrder": 82,
     "partNumber": 6,
     "totalParts": 13,
     "title": "قرض، سود (ربا) اور استحقاق کا بیان — حصہ 6 از 13",
-    "estimatedMinutes": 50,
-    "wordCount": 3001,
+    "estimatedMinutes": 52,
+    "wordCount": 3140,
     "counts": {
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 0,
-      "masail": 11,
+      "masail": 12,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 323,
+    "globalOrder": 340,
     "speechId": "t-082-sp-7",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -5963,61 +6269,61 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 324,
+    "globalOrder": 341,
     "speechId": "t-082-sp-8",
     "topicId": "t-082",
     "topicOrder": 82,
     "partNumber": 8,
     "totalParts": 13,
     "title": "قرض، سود (ربا) اور استحقاق کا بیان — حصہ 8 از 13",
-    "estimatedMinutes": 57,
-    "wordCount": 3418,
+    "estimatedMinutes": 56,
+    "wordCount": 3347,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 7,
+      "masail": 6,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 325,
+    "globalOrder": 342,
     "speechId": "t-082-sp-9",
     "topicId": "t-082",
     "topicOrder": 82,
     "partNumber": 9,
     "totalParts": 13,
     "title": "قرض، سود (ربا) اور استحقاق کا بیان — حصہ 9 از 13",
-    "estimatedMinutes": 54,
-    "wordCount": 3218,
+    "estimatedMinutes": 55,
+    "wordCount": 3289,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 11,
+      "masail": 12,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 326,
+    "globalOrder": 343,
     "speechId": "t-082-sp-10",
     "topicId": "t-082",
     "topicOrder": 82,
     "partNumber": 10,
     "totalParts": 13,
     "title": "قرض، سود (ربا) اور استحقاق کا بیان — حصہ 10 از 13",
-    "estimatedMinutes": 60,
-    "wordCount": 3724,
+    "estimatedMinutes": 50,
+    "wordCount": 2846,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 4,
+      "masail": 2,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 327,
+    "globalOrder": 344,
     "speechId": "t-082-sp-11",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -6025,17 +6331,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "قرض، سود (ربا) اور استحقاق کا بیان — حصہ 11 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4273,
+    "wordCount": 5151,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 3,
+      "masail": 5,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 328,
+    "globalOrder": 345,
     "speechId": "t-082-sp-12",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -6053,7 +6359,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 329,
+    "globalOrder": 346,
     "speechId": "t-082-sp-13",
     "topicId": "t-082",
     "topicOrder": 82,
@@ -6061,17 +6367,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "قرض، سود (ربا) اور استحقاق کا بیان — حصہ 13 از 13",
     "estimatedMinutes": 50,
-    "wordCount": 2023,
+    "wordCount": 1812,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 3,
+      "masail": 2,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 330,
+    "globalOrder": 347,
     "speechId": "t-083-sp-1",
     "topicId": "t-083",
     "topicOrder": 83,
@@ -6079,25 +6385,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 1 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 6483,
+    "wordCount": 6331,
     "counts": {
       "ayat": 0,
       "ahadith": 10,
       "aqaid": 1,
-      "masail": 19,
+      "masail": 17,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 331,
+    "globalOrder": 348,
     "speechId": "t-083-sp-2",
     "topicId": "t-083",
     "topicOrder": 83,
     "partNumber": 2,
     "totalParts": 9,
     "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 2 از 9",
-    "estimatedMinutes": 53,
-    "wordCount": 3190,
+    "estimatedMinutes": 50,
+    "wordCount": 2952,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6107,7 +6413,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 332,
+    "globalOrder": 349,
     "speechId": "t-083-sp-3",
     "topicId": "t-083",
     "topicOrder": 83,
@@ -6115,25 +6421,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 3 از 9",
     "estimatedMinutes": 57,
-    "wordCount": 3390,
+    "wordCount": 3449,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 333,
+    "globalOrder": 350,
     "speechId": "t-083-sp-4",
     "topicId": "t-083",
     "topicOrder": 83,
     "partNumber": 4,
     "totalParts": 9,
     "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 4 از 9",
-    "estimatedMinutes": 59,
-    "wordCount": 3529,
+    "estimatedMinutes": 56,
+    "wordCount": 3337,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6143,43 +6449,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 334,
+    "globalOrder": 351,
     "speechId": "t-083-sp-5",
     "topicId": "t-083",
     "topicOrder": 83,
     "partNumber": 5,
     "totalParts": 9,
     "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 5 از 9",
-    "estimatedMinutes": 56,
-    "wordCount": 3336,
+    "estimatedMinutes": 51,
+    "wordCount": 3036,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 335,
+    "globalOrder": 352,
     "speechId": "t-083-sp-6",
     "topicId": "t-083",
     "topicOrder": 83,
     "partNumber": 6,
     "totalParts": 9,
     "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 6 از 9",
-    "estimatedMinutes": 58,
-    "wordCount": 3472,
+    "estimatedMinutes": 55,
+    "wordCount": 3285,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 8,
+      "masail": 13,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 336,
+    "globalOrder": 353,
     "speechId": "t-083-sp-7",
     "topicId": "t-083",
     "topicOrder": 83,
@@ -6187,25 +6493,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 7 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4002,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 4,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 337,
-    "speechId": "t-083-sp-8",
-    "topicId": "t-083",
-    "topicOrder": 83,
-    "partNumber": 8,
-    "totalParts": 9,
-    "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 8 از 9",
-    "estimatedMinutes": 50,
-    "wordCount": 2889,
+    "wordCount": 3773,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6215,15 +6503,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 338,
-    "speechId": "t-083-sp-9",
+    "globalOrder": 354,
+    "speechId": "t-083-sp-8",
     "topicId": "t-083",
     "topicOrder": 83,
-    "partNumber": 9,
+    "partNumber": 8,
     "totalParts": 9,
-    "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 9 از 9",
-    "estimatedMinutes": 51,
-    "wordCount": 3060,
+    "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 8 از 9",
+    "estimatedMinutes": 57,
+    "wordCount": 3433,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6233,7 +6521,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 339,
+    "globalOrder": 355,
+    "speechId": "t-083-sp-9",
+    "topicId": "t-083",
+    "topicOrder": 83,
+    "partNumber": 9,
+    "totalParts": 9,
+    "title": "بیعِ سلم، استصناع اور بیعِ صرف — حصہ 9 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 2273,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 3,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 356,
     "speechId": "t-084-sp-1",
     "topicId": "t-084",
     "topicOrder": 84,
@@ -6251,33 +6557,33 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 340,
+    "globalOrder": 357,
     "speechId": "t-084-sp-2",
     "topicId": "t-084",
     "topicOrder": 84,
     "partNumber": 2,
     "totalParts": 3,
     "title": "کفالت (ضمانت) اور حوالہ — حصہ 2 از 3",
-    "estimatedMinutes": 59,
-    "wordCount": 3566,
+    "estimatedMinutes": 58,
+    "wordCount": 3476,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 341,
+    "globalOrder": 358,
     "speechId": "t-084-sp-3",
     "topicId": "t-084",
     "topicOrder": 84,
     "partNumber": 3,
     "totalParts": 3,
     "title": "کفالت (ضمانت) اور حوالہ — حصہ 3 از 3",
-    "estimatedMinutes": 57,
-    "wordCount": 3421,
+    "estimatedMinutes": 54,
+    "wordCount": 3237,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6287,13 +6593,13 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 342,
+    "globalOrder": 359,
     "speechId": "t-085-sp-1",
     "topicId": "t-085",
     "topicOrder": 85,
     "partNumber": 1,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 1 از 10",
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 1 از 9",
     "estimatedMinutes": 52,
     "wordCount": 3105,
     "counts": {
@@ -6305,13 +6611,13 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 343,
+    "globalOrder": 360,
     "speechId": "t-085-sp-2",
     "topicId": "t-085",
     "topicOrder": 85,
     "partNumber": 2,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 2 از 10",
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 2 از 9",
     "estimatedMinutes": 58,
     "wordCount": 3485,
     "counts": {
@@ -6323,87 +6629,69 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 344,
+    "globalOrder": 361,
     "speechId": "t-085-sp-3",
     "topicId": "t-085",
     "topicOrder": 85,
     "partNumber": 3,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 3 از 10",
-    "estimatedMinutes": 58,
-    "wordCount": 3477,
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 3 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 4630,
     "counts": {
       "ayat": 0,
-      "ahadith": 1,
+      "ahadith": 2,
       "aqaid": 1,
       "masail": 11,
-      "waqiat": 1
+      "waqiat": 2
     }
   },
   {
-    "globalOrder": 345,
+    "globalOrder": 362,
     "speechId": "t-085-sp-4",
     "topicId": "t-085",
     "topicOrder": 85,
     "partNumber": 4,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 4 از 10",
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 4 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4292,
+    "wordCount": 4034,
     "counts": {
       "ayat": 0,
-      "ahadith": 5,
+      "ahadith": 6,
       "aqaid": 0,
       "masail": 15,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 346,
+    "globalOrder": 363,
     "speechId": "t-085-sp-5",
     "topicId": "t-085",
     "topicOrder": 85,
     "partNumber": 5,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 5 از 10",
-    "estimatedMinutes": 50,
-    "wordCount": 2984,
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 5 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 6338,
     "counts": {
-      "ayat": 0,
-      "ahadith": 6,
-      "aqaid": 0,
+      "ayat": 1,
+      "ahadith": 9,
+      "aqaid": 1,
       "masail": 11,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 347,
+    "globalOrder": 364,
     "speechId": "t-085-sp-6",
     "topicId": "t-085",
     "topicOrder": 85,
     "partNumber": 6,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 6 از 10",
-    "estimatedMinutes": 60,
-    "wordCount": 6282,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 5,
-      "aqaid": 1,
-      "masail": 10,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 348,
-    "speechId": "t-085-sp-7",
-    "topicId": "t-085",
-    "topicOrder": 85,
-    "partNumber": 7,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 7 از 10",
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 6 از 9",
     "estimatedMinutes": 50,
-    "wordCount": 2183,
+    "wordCount": 2145,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6413,61 +6701,61 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 349,
-    "speechId": "t-085-sp-8",
+    "globalOrder": 365,
+    "speechId": "t-085-sp-7",
     "topicId": "t-085",
     "topicOrder": 85,
-    "partNumber": 8,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 8 از 10",
+    "partNumber": 7,
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 7 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4170,
+    "wordCount": 3831,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
+      "masail": 10,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 366,
+    "speechId": "t-085-sp-8",
+    "topicId": "t-085",
+    "topicOrder": 85,
+    "partNumber": 8,
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 8 از 9",
+    "estimatedMinutes": 54,
+    "wordCount": 3232,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 2,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 367,
+    "speechId": "t-085-sp-9",
+    "topicId": "t-085",
+    "topicOrder": 85,
+    "partNumber": 9,
+    "totalParts": 9,
+    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 9 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 1339,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
       "masail": 2,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 350,
-    "speechId": "t-085-sp-9",
-    "topicId": "t-085",
-    "topicOrder": 85,
-    "partNumber": 9,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 9 از 10",
-    "estimatedMinutes": 50,
-    "wordCount": 2247,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 1,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 351,
-    "speechId": "t-085-sp-10",
-    "topicId": "t-085",
-    "topicOrder": 85,
-    "partNumber": 10,
-    "totalParts": 10,
-    "title": "قضا (عدالت) اور شہادت (گواہی) — حصہ 10 از 10",
-    "estimatedMinutes": 50,
-    "wordCount": 1659,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 3,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 352,
+    "globalOrder": 368,
     "speechId": "t-086-sp-1",
     "topicId": "t-086",
     "topicOrder": 86,
@@ -6485,7 +6773,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 353,
+    "globalOrder": 369,
     "speechId": "t-086-sp-2",
     "topicId": "t-086",
     "topicOrder": 86,
@@ -6493,17 +6781,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "وکالت کا بیان — حصہ 2 از 6",
     "estimatedMinutes": 60,
-    "wordCount": 3834,
+    "wordCount": 3646,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 22,
+      "masail": 20,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 354,
+    "globalOrder": 370,
     "speechId": "t-086-sp-3",
     "topicId": "t-086",
     "topicOrder": 86,
@@ -6511,17 +6799,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "وکالت کا بیان — حصہ 3 از 6",
     "estimatedMinutes": 50,
-    "wordCount": 2764,
+    "wordCount": 2603,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 355,
+    "globalOrder": 371,
     "speechId": "t-086-sp-4",
     "topicId": "t-086",
     "topicOrder": 86,
@@ -6529,35 +6817,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "وکالت کا بیان — حصہ 4 از 6",
     "estimatedMinutes": 60,
-    "wordCount": 4571,
+    "wordCount": 4347,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 19,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 356,
+    "globalOrder": 372,
     "speechId": "t-086-sp-5",
     "topicId": "t-086",
     "topicOrder": 86,
     "partNumber": 5,
     "totalParts": 6,
     "title": "وکالت کا بیان — حصہ 5 از 6",
-    "estimatedMinutes": 56,
-    "wordCount": 3334,
+    "estimatedMinutes": 52,
+    "wordCount": 3127,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 13,
+      "masail": 16,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 357,
+    "globalOrder": 373,
     "speechId": "t-086-sp-6",
     "topicId": "t-086",
     "topicOrder": 86,
@@ -6565,7 +6853,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "وکالت کا بیان — حصہ 6 از 6",
     "estimatedMinutes": 50,
-    "wordCount": 2389,
+    "wordCount": 2474,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6575,7 +6863,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 358,
+    "globalOrder": 374,
     "speechId": "t-087-sp-1",
     "topicId": "t-087",
     "topicOrder": 87,
@@ -6593,25 +6881,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 359,
+    "globalOrder": 375,
     "speechId": "t-087-sp-2",
     "topicId": "t-087",
     "topicOrder": 87,
     "partNumber": 2,
     "totalParts": 13,
     "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 2 از 13",
-    "estimatedMinutes": 57,
-    "wordCount": 3420,
+    "estimatedMinutes": 56,
+    "wordCount": 3344,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 22,
+      "masail": 21,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 360,
+    "globalOrder": 376,
     "speechId": "t-087-sp-3",
     "topicId": "t-087",
     "topicOrder": 87,
@@ -6619,7 +6907,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 3 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4021,
+    "wordCount": 3935,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6629,7 +6917,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 361,
+    "globalOrder": 377,
     "speechId": "t-087-sp-4",
     "topicId": "t-087",
     "topicOrder": 87,
@@ -6637,35 +6925,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 4 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4028,
+    "wordCount": 4190,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 12,
+      "masail": 13,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 362,
+    "globalOrder": 378,
     "speechId": "t-087-sp-5",
     "topicId": "t-087",
     "topicOrder": 87,
     "partNumber": 5,
     "totalParts": 13,
     "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 5 از 13",
-    "estimatedMinutes": 59,
-    "wordCount": 3522,
+    "estimatedMinutes": 55,
+    "wordCount": 3288,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 16,
+      "masail": 14,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 363,
+    "globalOrder": 379,
     "speechId": "t-087-sp-6",
     "topicId": "t-087",
     "topicOrder": 87,
@@ -6673,7 +6961,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 6 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 3716,
+    "wordCount": 3758,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6683,15 +6971,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 364,
+    "globalOrder": 380,
     "speechId": "t-087-sp-7",
     "topicId": "t-087",
     "topicOrder": 87,
     "partNumber": 7,
     "totalParts": 13,
     "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 7 از 13",
-    "estimatedMinutes": 57,
-    "wordCount": 3436,
+    "estimatedMinutes": 55,
+    "wordCount": 3289,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6701,7 +6989,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 365,
+    "globalOrder": 381,
     "speechId": "t-087-sp-8",
     "topicId": "t-087",
     "topicOrder": 87,
@@ -6709,205 +6997,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 8 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 3646,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 17,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 366,
-    "speechId": "t-087-sp-9",
-    "topicId": "t-087",
-    "topicOrder": 87,
-    "partNumber": 9,
-    "totalParts": 13,
-    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 9 از 13",
-    "estimatedMinutes": 60,
-    "wordCount": 3656,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 23,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 367,
-    "speechId": "t-087-sp-10",
-    "topicId": "t-087",
-    "topicOrder": 87,
-    "partNumber": 10,
-    "totalParts": 13,
-    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 10 از 13",
-    "estimatedMinutes": 57,
-    "wordCount": 3423,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 19,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 368,
-    "speechId": "t-087-sp-11",
-    "topicId": "t-087",
-    "topicOrder": 87,
-    "partNumber": 11,
-    "totalParts": 13,
-    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 11 از 13",
-    "estimatedMinutes": 55,
-    "wordCount": 3297,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 23,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 369,
-    "speechId": "t-087-sp-12",
-    "topicId": "t-087",
-    "topicOrder": 87,
-    "partNumber": 12,
-    "totalParts": 13,
-    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 12 از 13",
-    "estimatedMinutes": 57,
-    "wordCount": 3434,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 9,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 370,
-    "speechId": "t-087-sp-13",
-    "topicId": "t-087",
-    "topicOrder": 87,
-    "partNumber": 13,
-    "totalParts": 13,
-    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 13 از 13",
-    "estimatedMinutes": 50,
-    "wordCount": 2963,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 10,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 371,
-    "speechId": "t-088-sp-1",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 1,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 1 از 16",
-    "estimatedMinutes": 60,
-    "wordCount": 5067,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 4,
-      "aqaid": 0,
-      "masail": 14,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 372,
-    "speechId": "t-088-sp-2",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 2,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 2 از 16",
-    "estimatedMinutes": 57,
-    "wordCount": 3424,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 25,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 373,
-    "speechId": "t-088-sp-3",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 3,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 3 از 16",
-    "estimatedMinutes": 50,
-    "wordCount": 3016,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 20,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 374,
-    "speechId": "t-088-sp-4",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 4,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 4 از 16",
-    "estimatedMinutes": 60,
-    "wordCount": 3609,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 23,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 375,
-    "speechId": "t-088-sp-5",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 5,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 5 از 16",
-    "estimatedMinutes": 50,
-    "wordCount": 2913,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 17,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 376,
-    "speechId": "t-088-sp-6",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 6,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 6 از 16",
-    "estimatedMinutes": 60,
-    "wordCount": 3724,
+    "wordCount": 3772,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6917,53 +7007,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 377,
-    "speechId": "t-088-sp-7",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 7,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 7 از 16",
-    "estimatedMinutes": 60,
-    "wordCount": 3702,
+    "globalOrder": 382,
+    "speechId": "t-087-sp-9",
+    "topicId": "t-087",
+    "topicOrder": 87,
+    "partNumber": 9,
+    "totalParts": 13,
+    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 9 از 13",
+    "estimatedMinutes": 57,
+    "wordCount": 3411,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 378,
-    "speechId": "t-088-sp-8",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 8,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 8 از 16",
-    "estimatedMinutes": 58,
-    "wordCount": 3501,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 20,
+      "masail": 21,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 379,
-    "speechId": "t-088-sp-9",
-    "topicId": "t-088",
-    "topicOrder": 88,
-    "partNumber": 9,
-    "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 9 از 16",
-    "estimatedMinutes": 60,
-    "wordCount": 4515,
+    "globalOrder": 383,
+    "speechId": "t-087-sp-10",
+    "topicId": "t-087",
+    "topicOrder": 87,
+    "partNumber": 10,
+    "totalParts": 13,
+    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 10 از 13",
+    "estimatedMinutes": 59,
+    "wordCount": 3543,
     "counts": {
-      "ayat": 1,
+      "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
       "masail": 19,
@@ -6971,15 +7043,141 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 380,
-    "speechId": "t-088-sp-10",
+    "globalOrder": 384,
+    "speechId": "t-087-sp-11",
+    "topicId": "t-087",
+    "topicOrder": 87,
+    "partNumber": 11,
+    "totalParts": 13,
+    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 11 از 13",
+    "estimatedMinutes": 55,
+    "wordCount": 3313,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 23,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 385,
+    "speechId": "t-087-sp-12",
+    "topicId": "t-087",
+    "topicOrder": 87,
+    "partNumber": 12,
+    "totalParts": 13,
+    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 12 از 13",
+    "estimatedMinutes": 56,
+    "wordCount": 3357,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 10,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 386,
+    "speechId": "t-087-sp-13",
+    "topicId": "t-087",
+    "topicOrder": 87,
+    "partNumber": 13,
+    "totalParts": 13,
+    "title": "دعویٰ، بینہ، حلف اور تحالف — حصہ 13 از 13",
+    "estimatedMinutes": 50,
+    "wordCount": 2853,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 9,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 387,
+    "speechId": "t-088-sp-1",
     "topicId": "t-088",
     "topicOrder": 88,
-    "partNumber": 10,
+    "partNumber": 1,
     "totalParts": 16,
-    "title": "اقرار اور اقرارِ مریض — حصہ 10 از 16",
+    "title": "اقرار اور اقرارِ مریض — حصہ 1 از 16",
+    "estimatedMinutes": 60,
+    "wordCount": 4938,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 4,
+      "aqaid": 0,
+      "masail": 13,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 388,
+    "speechId": "t-088-sp-2",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 2,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 2 از 16",
+    "estimatedMinutes": 54,
+    "wordCount": 3254,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 22,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 389,
+    "speechId": "t-088-sp-3",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 3,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 3 از 16",
     "estimatedMinutes": 50,
-    "wordCount": 2854,
+    "wordCount": 2907,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 21,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 390,
+    "speechId": "t-088-sp-4",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 4,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 4 از 16",
+    "estimatedMinutes": 55,
+    "wordCount": 3312,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 21,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 391,
+    "speechId": "t-088-sp-5",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 5,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 5 از 16",
+    "estimatedMinutes": 50,
+    "wordCount": 2911,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -6989,25 +7187,115 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 381,
+    "globalOrder": 392,
+    "speechId": "t-088-sp-6",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 6,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 6 از 16",
+    "estimatedMinutes": 59,
+    "wordCount": 3555,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 16,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 393,
+    "speechId": "t-088-sp-7",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 7,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 7 از 16",
+    "estimatedMinutes": 57,
+    "wordCount": 3415,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 20,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 394,
+    "speechId": "t-088-sp-8",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 8,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 8 از 16",
+    "estimatedMinutes": 59,
+    "wordCount": 3536,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 19,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 395,
+    "speechId": "t-088-sp-9",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 9,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 9 از 16",
+    "estimatedMinutes": 60,
+    "wordCount": 4261,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 17,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 396,
+    "speechId": "t-088-sp-10",
+    "topicId": "t-088",
+    "topicOrder": 88,
+    "partNumber": 10,
+    "totalParts": 16,
+    "title": "اقرار اور اقرارِ مریض — حصہ 10 از 16",
+    "estimatedMinutes": 50,
+    "wordCount": 2729,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 17,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 397,
     "speechId": "t-088-sp-11",
     "topicId": "t-088",
     "topicOrder": 88,
     "partNumber": 11,
     "totalParts": 16,
     "title": "اقرار اور اقرارِ مریض — حصہ 11 از 16",
-    "estimatedMinutes": 58,
-    "wordCount": 3454,
+    "estimatedMinutes": 51,
+    "wordCount": 3089,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 15,
+      "masail": 13,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 382,
+    "globalOrder": 398,
     "speechId": "t-088-sp-12",
     "topicId": "t-088",
     "topicOrder": 88,
@@ -7015,17 +7303,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 16,
     "title": "اقرار اور اقرارِ مریض — حصہ 12 از 16",
     "estimatedMinutes": 50,
-    "wordCount": 2820,
+    "wordCount": 2868,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 13,
+      "masail": 14,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 383,
+    "globalOrder": 399,
     "speechId": "t-088-sp-13",
     "topicId": "t-088",
     "topicOrder": 88,
@@ -7033,35 +7321,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 16,
     "title": "اقرار اور اقرارِ مریض — حصہ 13 از 16",
     "estimatedMinutes": 60,
-    "wordCount": 4231,
+    "wordCount": 4067,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 6,
+      "masail": 13,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 384,
+    "globalOrder": 400,
     "speechId": "t-088-sp-14",
     "topicId": "t-088",
     "topicOrder": 88,
     "partNumber": 14,
     "totalParts": 16,
     "title": "اقرار اور اقرارِ مریض — حصہ 14 از 16",
-    "estimatedMinutes": 60,
-    "wordCount": 3885,
+    "estimatedMinutes": 58,
+    "wordCount": 3456,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 6,
+      "masail": 5,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 385,
+    "globalOrder": 401,
     "speechId": "t-088-sp-15",
     "topicId": "t-088",
     "topicOrder": 88,
@@ -7069,35 +7357,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 16,
     "title": "اقرار اور اقرارِ مریض — حصہ 15 از 16",
     "estimatedMinutes": 60,
-    "wordCount": 3609,
+    "wordCount": 4513,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 2,
+      "masail": 5,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 386,
+    "globalOrder": 402,
     "speechId": "t-088-sp-16",
     "topicId": "t-088",
     "topicOrder": 88,
     "partNumber": 16,
     "totalParts": 16,
     "title": "اقرار اور اقرارِ مریض — حصہ 16 از 16",
-    "estimatedMinutes": 52,
-    "wordCount": 3107,
+    "estimatedMinutes": 50,
+    "wordCount": 2147,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 3,
+      "masail": 2,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 387,
+    "globalOrder": 403,
     "speechId": "t-089-sp-1",
     "topicId": "t-089",
     "topicOrder": 89,
@@ -7115,7 +7403,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 388,
+    "globalOrder": 404,
     "speechId": "t-089-sp-2",
     "topicId": "t-089",
     "topicOrder": 89,
@@ -7123,61 +7411,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "صلح اور تخارج کا بیان — حصہ 2 از 11",
     "estimatedMinutes": 60,
-    "wordCount": 3889,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 19,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 389,
-    "speechId": "t-089-sp-3",
-    "topicId": "t-089",
-    "topicOrder": 89,
-    "partNumber": 3,
-    "totalParts": 11,
-    "title": "صلح اور تخارج کا بیان — حصہ 3 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3864,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 19,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 390,
-    "speechId": "t-089-sp-4",
-    "topicId": "t-089",
-    "topicOrder": 89,
-    "partNumber": 4,
-    "totalParts": 11,
-    "title": "صلح اور تخارج کا بیان — حصہ 4 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3711,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 15,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 391,
-    "speechId": "t-089-sp-5",
-    "topicId": "t-089",
-    "topicOrder": 89,
-    "partNumber": 5,
-    "totalParts": 11,
-    "title": "صلح اور تخارج کا بیان — حصہ 5 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3755,
+    "wordCount": 3780,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7187,25 +7421,79 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 392,
+    "globalOrder": 405,
+    "speechId": "t-089-sp-3",
+    "topicId": "t-089",
+    "topicOrder": 89,
+    "partNumber": 3,
+    "totalParts": 11,
+    "title": "صلح اور تخارج کا بیان — حصہ 3 از 11",
+    "estimatedMinutes": 60,
+    "wordCount": 3883,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 19,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 406,
+    "speechId": "t-089-sp-4",
+    "topicId": "t-089",
+    "topicOrder": 89,
+    "partNumber": 4,
+    "totalParts": 11,
+    "title": "صلح اور تخارج کا بیان — حصہ 4 از 11",
+    "estimatedMinutes": 60,
+    "wordCount": 3705,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 15,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 407,
+    "speechId": "t-089-sp-5",
+    "topicId": "t-089",
+    "topicOrder": 89,
+    "partNumber": 5,
+    "totalParts": 11,
+    "title": "صلح اور تخارج کا بیان — حصہ 5 از 11",
+    "estimatedMinutes": 60,
+    "wordCount": 3851,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 19,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 408,
     "speechId": "t-089-sp-6",
     "topicId": "t-089",
     "topicOrder": 89,
     "partNumber": 6,
     "totalParts": 11,
     "title": "صلح اور تخارج کا بیان — حصہ 6 از 11",
-    "estimatedMinutes": 54,
-    "wordCount": 3253,
+    "estimatedMinutes": 51,
+    "wordCount": 3072,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 22,
+      "masail": 20,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 393,
+    "globalOrder": 409,
     "speechId": "t-089-sp-7",
     "topicId": "t-089",
     "topicOrder": 89,
@@ -7213,7 +7501,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "صلح اور تخارج کا بیان — حصہ 7 از 11",
     "estimatedMinutes": 55,
-    "wordCount": 3287,
+    "wordCount": 3278,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7223,43 +7511,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 394,
+    "globalOrder": 410,
     "speechId": "t-089-sp-8",
     "topicId": "t-089",
     "topicOrder": 89,
     "partNumber": 8,
     "totalParts": 11,
     "title": "صلح اور تخارج کا بیان — حصہ 8 از 11",
-    "estimatedMinutes": 57,
-    "wordCount": 3406,
+    "estimatedMinutes": 56,
+    "wordCount": 3344,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 23,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 395,
+    "globalOrder": 411,
     "speechId": "t-089-sp-9",
     "topicId": "t-089",
     "topicOrder": 89,
     "partNumber": 9,
     "totalParts": 11,
     "title": "صلح اور تخارج کا بیان — حصہ 9 از 11",
-    "estimatedMinutes": 57,
-    "wordCount": 3424,
+    "estimatedMinutes": 54,
+    "wordCount": 3237,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 9,
+      "masail": 11,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 396,
+    "globalOrder": 412,
     "speechId": "t-089-sp-10",
     "topicId": "t-089",
     "topicOrder": 89,
@@ -7267,17 +7555,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "صلح اور تخارج کا بیان — حصہ 10 از 11",
     "estimatedMinutes": 60,
-    "wordCount": 3693,
+    "wordCount": 4132,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 4,
+      "masail": 5,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 397,
+    "globalOrder": 413,
     "speechId": "t-089-sp-11",
     "topicId": "t-089",
     "topicOrder": 89,
@@ -7285,17 +7573,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "صلح اور تخارج کا بیان — حصہ 11 از 11",
     "estimatedMinutes": 50,
-    "wordCount": 2513,
+    "wordCount": 2150,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 8,
+      "masail": 6,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 398,
+    "globalOrder": 414,
     "speechId": "t-090-sp-1",
     "topicId": "t-090",
     "topicOrder": 90,
@@ -7303,61 +7591,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "مضاربت کا بیان — حصہ 1 از 5",
     "estimatedMinutes": 60,
-    "wordCount": 4115,
+    "wordCount": 4009,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 399,
+    "globalOrder": 415,
     "speechId": "t-090-sp-2",
     "topicId": "t-090",
     "topicOrder": 90,
     "partNumber": 2,
     "totalParts": 5,
     "title": "مضاربت کا بیان — حصہ 2 از 5",
-    "estimatedMinutes": 60,
-    "wordCount": 3685,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 24,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 400,
-    "speechId": "t-090-sp-3",
-    "topicId": "t-090",
-    "topicOrder": 90,
-    "partNumber": 3,
-    "totalParts": 5,
-    "title": "مضاربت کا بیان — حصہ 3 از 5",
-    "estimatedMinutes": 60,
-    "wordCount": 3807,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 26,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 401,
-    "speechId": "t-090-sp-4",
-    "topicId": "t-090",
-    "topicOrder": 90,
-    "partNumber": 4,
-    "totalParts": 5,
-    "title": "مضاربت کا بیان — حصہ 4 از 5",
-    "estimatedMinutes": 60,
-    "wordCount": 4007,
+    "estimatedMinutes": 56,
+    "wordCount": 3343,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7367,7 +7619,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 402,
+    "globalOrder": 416,
+    "speechId": "t-090-sp-3",
+    "topicId": "t-090",
+    "topicOrder": 90,
+    "partNumber": 3,
+    "totalParts": 5,
+    "title": "مضاربت کا بیان — حصہ 3 از 5",
+    "estimatedMinutes": 59,
+    "wordCount": 3523,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 24,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 417,
+    "speechId": "t-090-sp-4",
+    "topicId": "t-090",
+    "topicOrder": 90,
+    "partNumber": 4,
+    "totalParts": 5,
+    "title": "مضاربت کا بیان — حصہ 4 از 5",
+    "estimatedMinutes": 57,
+    "wordCount": 3427,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 24,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 418,
     "speechId": "t-090-sp-5",
     "topicId": "t-090",
     "topicOrder": 90,
@@ -7375,17 +7663,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 5,
     "title": "مضاربت کا بیان — حصہ 5 از 5",
     "estimatedMinutes": 55,
-    "wordCount": 3314,
+    "wordCount": 3329,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 7,
+      "masail": 8,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 403,
+    "globalOrder": 419,
     "speechId": "t-091-sp-1",
     "topicId": "t-091",
     "topicOrder": 91,
@@ -7403,7 +7691,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 404,
+    "globalOrder": 420,
     "speechId": "t-091-sp-2",
     "topicId": "t-091",
     "topicOrder": 91,
@@ -7411,17 +7699,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 2 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3715,
+    "wordCount": 3659,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 22,
+      "masail": 21,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 405,
+    "globalOrder": 421,
     "speechId": "t-091-sp-3",
     "topicId": "t-091",
     "topicOrder": 91,
@@ -7429,7 +7717,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 3 از 9",
     "estimatedMinutes": 50,
-    "wordCount": 3003,
+    "wordCount": 2882,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7439,15 +7727,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 406,
+    "globalOrder": 422,
     "speechId": "t-091-sp-4",
     "topicId": "t-091",
     "topicOrder": 91,
     "partNumber": 4,
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 4 از 9",
-    "estimatedMinutes": 55,
-    "wordCount": 3329,
+    "estimatedMinutes": 56,
+    "wordCount": 3354,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
@@ -7457,7 +7745,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 407,
+    "globalOrder": 423,
     "speechId": "t-091-sp-5",
     "topicId": "t-091",
     "topicOrder": 91,
@@ -7465,35 +7753,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 5 از 9",
     "estimatedMinutes": 55,
-    "wordCount": 3302,
+    "wordCount": 3318,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 25,
+      "masail": 24,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 408,
+    "globalOrder": 424,
     "speechId": "t-091-sp-6",
     "topicId": "t-091",
     "topicOrder": 91,
     "partNumber": 6,
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 6 از 9",
-    "estimatedMinutes": 56,
-    "wordCount": 3331,
+    "estimatedMinutes": 53,
+    "wordCount": 3168,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 409,
+    "globalOrder": 425,
     "speechId": "t-091-sp-7",
     "topicId": "t-091",
     "topicOrder": 91,
@@ -7501,17 +7789,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 7 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4039,
+    "wordCount": 4155,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 14,
+      "masail": 16,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 410,
+    "globalOrder": 426,
     "speechId": "t-091-sp-8",
     "topicId": "t-091",
     "topicOrder": 91,
@@ -7519,7 +7807,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 8 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4055,
+    "wordCount": 4110,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7529,7 +7817,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 411,
+    "globalOrder": 427,
     "speechId": "t-091-sp-9",
     "topicId": "t-091",
     "topicOrder": 91,
@@ -7537,17 +7825,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ودیعت (امانت) اور عاریت کا بیان — حصہ 9 از 9",
     "estimatedMinutes": 50,
-    "wordCount": 2566,
+    "wordCount": 2372,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 4,
+      "masail": 3,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 412,
+    "globalOrder": 428,
     "speechId": "t-092-sp-1",
     "topicId": "t-092",
     "topicOrder": 92,
@@ -7565,7 +7853,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 413,
+    "globalOrder": 429,
     "speechId": "t-092-sp-2",
     "topicId": "t-092",
     "topicOrder": 92,
@@ -7583,25 +7871,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 414,
+    "globalOrder": 430,
     "speechId": "t-092-sp-3",
     "topicId": "t-092",
     "topicOrder": 92,
     "partNumber": 3,
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 3 از 11",
-    "estimatedMinutes": 54,
-    "wordCount": 3216,
+    "estimatedMinutes": 50,
+    "wordCount": 2956,
     "counts": {
       "ayat": 0,
       "ahadith": 5,
       "aqaid": 0,
-      "masail": 17,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 415,
+    "globalOrder": 431,
     "speechId": "t-092-sp-4",
     "topicId": "t-092",
     "topicOrder": 92,
@@ -7609,25 +7897,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 4 از 11",
     "estimatedMinutes": 60,
-    "wordCount": 5874,
+    "wordCount": 5875,
     "counts": {
       "ayat": 0,
       "ahadith": 10,
       "aqaid": 0,
-      "masail": 14,
+      "masail": 13,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 416,
+    "globalOrder": 432,
     "speechId": "t-092-sp-5",
     "topicId": "t-092",
     "topicOrder": 92,
     "partNumber": 5,
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 5 از 11",
-    "estimatedMinutes": 55,
-    "wordCount": 3292,
+    "estimatedMinutes": 57,
+    "wordCount": 3409,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7637,7 +7925,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 417,
+    "globalOrder": 433,
     "speechId": "t-092-sp-6",
     "topicId": "t-092",
     "topicOrder": 92,
@@ -7645,17 +7933,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 6 از 11",
     "estimatedMinutes": 59,
-    "wordCount": 3520,
+    "wordCount": 3551,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 19,
+      "masail": 20,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 418,
+    "globalOrder": 434,
     "speechId": "t-092-sp-7",
     "topicId": "t-092",
     "topicOrder": 92,
@@ -7663,71 +7951,71 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 7 از 11",
     "estimatedMinutes": 50,
-    "wordCount": 3020,
+    "wordCount": 2831,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 419,
+    "globalOrder": 435,
     "speechId": "t-092-sp-8",
     "topicId": "t-092",
     "topicOrder": 92,
     "partNumber": 8,
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 8 از 11",
-    "estimatedMinutes": 58,
-    "wordCount": 3496,
+    "estimatedMinutes": 59,
+    "wordCount": 3529,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 19,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 420,
+    "globalOrder": 436,
     "speechId": "t-092-sp-9",
     "topicId": "t-092",
     "topicOrder": 92,
     "partNumber": 9,
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 9 از 11",
-    "estimatedMinutes": 56,
-    "wordCount": 3340,
+    "estimatedMinutes": 55,
+    "wordCount": 3284,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 12,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 421,
+    "globalOrder": 437,
     "speechId": "t-092-sp-10",
     "topicId": "t-092",
     "topicOrder": 92,
     "partNumber": 10,
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 10 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3577,
+    "estimatedMinutes": 58,
+    "wordCount": 3498,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 9,
+      "masail": 8,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 422,
+    "globalOrder": 438,
     "speechId": "t-092-sp-11",
     "topicId": "t-092",
     "topicOrder": 92,
@@ -7735,7 +8023,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "ہبہ (تحفہ و بخشش) اور رجوع — حصہ 11 از 11",
     "estimatedMinutes": 50,
-    "wordCount": 2698,
+    "wordCount": 2733,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7745,7 +8033,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 423,
+    "globalOrder": 439,
     "speechId": "t-093-sp-1",
     "topicId": "t-093",
     "topicOrder": 93,
@@ -7763,7 +8051,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 424,
+    "globalOrder": 440,
     "speechId": "t-093-sp-2",
     "topicId": "t-093",
     "topicOrder": 93,
@@ -7781,7 +8069,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 425,
+    "globalOrder": 441,
     "speechId": "t-093-sp-3",
     "topicId": "t-093",
     "topicOrder": 93,
@@ -7799,7 +8087,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 426,
+    "globalOrder": 442,
     "speechId": "t-093-sp-4",
     "topicId": "t-093",
     "topicOrder": 93,
@@ -7807,79 +8095,79 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 6,
     "title": "اجارہ (کرایہ داری و ملازمت) — حصہ 4 از 6",
     "estimatedMinutes": 60,
-    "wordCount": 4292,
+    "wordCount": 4204,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 34,
+      "masail": 33,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 427,
+    "globalOrder": 443,
     "speechId": "t-093-sp-5",
     "topicId": "t-093",
     "topicOrder": 93,
     "partNumber": 5,
     "totalParts": 6,
     "title": "اجارہ (کرایہ داری و ملازمت) — حصہ 5 از 6",
-    "estimatedMinutes": 56,
-    "wordCount": 3381,
+    "estimatedMinutes": 58,
+    "wordCount": 3469,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 6,
+      "masail": 7,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 428,
+    "globalOrder": 444,
     "speechId": "t-093-sp-6",
     "topicId": "t-093",
     "topicOrder": 93,
     "partNumber": 6,
     "totalParts": 6,
     "title": "اجارہ (کرایہ داری و ملازمت) — حصہ 6 از 6",
-    "estimatedMinutes": 59,
-    "wordCount": 3538,
+    "estimatedMinutes": 58,
+    "wordCount": 3469,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 5,
+      "masail": 4,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 429,
+    "globalOrder": 445,
     "speechId": "t-094-sp-1",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 1,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 1 از 11",
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 1 از 10",
     "estimatedMinutes": 60,
-    "wordCount": 4246,
+    "wordCount": 4292,
     "counts": {
       "ayat": 1,
       "ahadith": 6,
       "aqaid": 1,
-      "masail": 24,
+      "masail": 25,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 430,
+    "globalOrder": 446,
     "speechId": "t-094-sp-2",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 2,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 2 از 11",
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 2 از 10",
     "estimatedMinutes": 60,
-    "wordCount": 3693,
+    "wordCount": 3727,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7889,51 +8177,51 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 431,
+    "globalOrder": 447,
     "speechId": "t-094-sp-3",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 3,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 3 از 11",
-    "estimatedMinutes": 54,
-    "wordCount": 3217,
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 3 از 10",
+    "estimatedMinutes": 57,
+    "wordCount": 3421,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 23,
+      "masail": 24,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 432,
+    "globalOrder": 448,
     "speechId": "t-094-sp-4",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 4,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 4 از 11",
-    "estimatedMinutes": 58,
-    "wordCount": 3468,
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 4 از 10",
+    "estimatedMinutes": 60,
+    "wordCount": 3573,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 31,
+      "masail": 33,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 433,
+    "globalOrder": 449,
     "speechId": "t-094-sp-5",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 5,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 5 از 11",
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 5 از 10",
     "estimatedMinutes": 60,
-    "wordCount": 3843,
+    "wordCount": 3872,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7943,51 +8231,15 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 434,
+    "globalOrder": 450,
     "speechId": "t-094-sp-6",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 6,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 6 از 11",
-    "estimatedMinutes": 52,
-    "wordCount": 3109,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 27,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 435,
-    "speechId": "t-094-sp-7",
-    "topicId": "t-094",
-    "topicOrder": 94,
-    "partNumber": 7,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 7 از 11",
-    "estimatedMinutes": 55,
-    "wordCount": 3304,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 26,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 436,
-    "speechId": "t-094-sp-8",
-    "topicId": "t-094",
-    "topicOrder": 94,
-    "partNumber": 8,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 8 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3817,
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 6 از 10",
+    "estimatedMinutes": 59,
+    "wordCount": 3521,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -7997,49 +8249,67 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 437,
+    "globalOrder": 451,
+    "speechId": "t-094-sp-7",
+    "topicId": "t-094",
+    "topicOrder": 94,
+    "partNumber": 7,
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 7 از 10",
+    "estimatedMinutes": 60,
+    "wordCount": 3899,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 29,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 452,
+    "speechId": "t-094-sp-8",
+    "topicId": "t-094",
+    "topicOrder": 94,
+    "partNumber": 8,
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 8 از 10",
+    "estimatedMinutes": 52,
+    "wordCount": 3095,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 25,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 453,
     "speechId": "t-094-sp-9",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 9,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 9 از 11",
-    "estimatedMinutes": 54,
-    "wordCount": 3219,
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 9 از 10",
+    "estimatedMinutes": 60,
+    "wordCount": 4213,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 15,
+      "masail": 14,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 438,
+    "globalOrder": 454,
     "speechId": "t-094-sp-10",
     "topicId": "t-094",
     "topicOrder": 94,
     "partNumber": 10,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 10 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3825,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 9,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 439,
-    "speechId": "t-094-sp-11",
-    "topicId": "t-094",
-    "topicOrder": 94,
-    "partNumber": 11,
-    "totalParts": 11,
-    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 11 از 11",
+    "totalParts": 10,
+    "title": "اجارہ فاسدہ، ضمانِ اجیر اور فسخِ اجارہ — حصہ 10 از 10",
     "estimatedMinutes": 50,
     "wordCount": 2775,
     "counts": {
@@ -8051,7 +8321,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 440,
+    "globalOrder": 455,
     "speechId": "t-095-sp-1",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8069,7 +8339,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 441,
+    "globalOrder": 456,
     "speechId": "t-095-sp-2",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8087,7 +8357,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 442,
+    "globalOrder": 457,
     "speechId": "t-095-sp-3",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8105,25 +8375,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 443,
+    "globalOrder": 458,
     "speechId": "t-095-sp-4",
     "topicId": "t-095",
     "topicOrder": 95,
     "partNumber": 4,
     "totalParts": 11,
     "title": "اکراہ (جبر)، حجر اور بلوغ — حصہ 4 از 11",
-    "estimatedMinutes": 56,
-    "wordCount": 3343,
+    "estimatedMinutes": 53,
+    "wordCount": 3205,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 16,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 444,
+    "globalOrder": 459,
     "speechId": "t-095-sp-5",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8131,35 +8401,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "اکراہ (جبر)، حجر اور بلوغ — حصہ 5 از 11",
     "estimatedMinutes": 50,
-    "wordCount": 2832,
+    "wordCount": 2970,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 445,
+    "globalOrder": 460,
     "speechId": "t-095-sp-6",
     "topicId": "t-095",
     "topicOrder": 95,
     "partNumber": 6,
     "totalParts": 11,
     "title": "اکراہ (جبر)، حجر اور بلوغ — حصہ 6 از 11",
-    "estimatedMinutes": 59,
-    "wordCount": 3527,
+    "estimatedMinutes": 57,
+    "wordCount": 3419,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 17,
+      "masail": 16,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 446,
+    "globalOrder": 461,
     "speechId": "t-095-sp-7",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8167,35 +8437,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "اکراہ (جبر)، حجر اور بلوغ — حصہ 7 از 11",
     "estimatedMinutes": 50,
-    "wordCount": 2807,
+    "wordCount": 2737,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 24,
+      "masail": 23,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 447,
+    "globalOrder": 462,
     "speechId": "t-095-sp-8",
     "topicId": "t-095",
     "topicOrder": 95,
     "partNumber": 8,
     "totalParts": 11,
     "title": "اکراہ (جبر)، حجر اور بلوغ — حصہ 8 از 11",
-    "estimatedMinutes": 55,
-    "wordCount": 3325,
+    "estimatedMinutes": 57,
+    "wordCount": 3393,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 18,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 448,
+    "globalOrder": 463,
     "speechId": "t-095-sp-9",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8203,17 +8473,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "اکراہ (جبر)، حجر اور بلوغ — حصہ 9 از 11",
     "estimatedMinutes": 50,
-    "wordCount": 2754,
+    "wordCount": 2449,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 16,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 449,
+    "globalOrder": 464,
     "speechId": "t-095-sp-10",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8221,17 +8491,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 11,
     "title": "اکراہ (جبر)، حجر اور بلوغ — حصہ 10 از 11",
     "estimatedMinutes": 60,
-    "wordCount": 3686,
+    "wordCount": 3844,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 4,
+      "masail": 5,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 450,
+    "globalOrder": 465,
     "speechId": "t-095-sp-11",
     "topicId": "t-095",
     "topicOrder": 95,
@@ -8249,7 +8519,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 451,
+    "globalOrder": 466,
     "speechId": "t-096-sp-1",
     "topicId": "t-096",
     "topicOrder": 96,
@@ -8257,17 +8527,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 7,
     "title": "شفعہ اور طلبِ شفعہ — حصہ 1 از 7",
     "estimatedMinutes": 60,
-    "wordCount": 5428,
+    "wordCount": 5337,
     "counts": {
       "ayat": 0,
       "ahadith": 8,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 452,
+    "globalOrder": 467,
     "speechId": "t-096-sp-2",
     "topicId": "t-096",
     "topicOrder": 96,
@@ -8275,43 +8545,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 7,
     "title": "شفعہ اور طلبِ شفعہ — حصہ 2 از 7",
     "estimatedMinutes": 60,
-    "wordCount": 4031,
+    "wordCount": 3719,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 453,
+    "globalOrder": 468,
     "speechId": "t-096-sp-3",
     "topicId": "t-096",
     "topicOrder": 96,
     "partNumber": 3,
     "totalParts": 7,
     "title": "شفعہ اور طلبِ شفعہ — حصہ 3 از 7",
-    "estimatedMinutes": 53,
-    "wordCount": 3181,
+    "estimatedMinutes": 50,
+    "wordCount": 2956,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 454,
+    "globalOrder": 469,
     "speechId": "t-096-sp-4",
     "topicId": "t-096",
     "topicOrder": 96,
     "partNumber": 4,
     "totalParts": 7,
     "title": "شفعہ اور طلبِ شفعہ — حصہ 4 از 7",
-    "estimatedMinutes": 60,
-    "wordCount": 3629,
+    "estimatedMinutes": 59,
+    "wordCount": 3510,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -8321,7 +8591,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 455,
+    "globalOrder": 470,
     "speechId": "t-096-sp-5",
     "topicId": "t-096",
     "topicOrder": 96,
@@ -8329,17 +8599,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 7,
     "title": "شفعہ اور طلبِ شفعہ — حصہ 5 از 7",
     "estimatedMinutes": 50,
-    "wordCount": 2920,
+    "wordCount": 2838,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 18,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 456,
+    "globalOrder": 471,
     "speechId": "t-096-sp-6",
     "topicId": "t-096",
     "topicOrder": 96,
@@ -8347,17 +8617,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 7,
     "title": "شفعہ اور طلبِ شفعہ — حصہ 6 از 7",
     "estimatedMinutes": 60,
-    "wordCount": 4293,
+    "wordCount": 3719,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 8,
+      "masail": 12,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 457,
+    "globalOrder": 472,
     "speechId": "t-096-sp-7",
     "topicId": "t-096",
     "topicOrder": 96,
@@ -8365,7 +8635,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 7,
     "title": "شفعہ اور طلبِ شفعہ — حصہ 7 از 7",
     "estimatedMinutes": 50,
-    "wordCount": 2439,
+    "wordCount": 2513,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -8375,13 +8645,13 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 458,
+    "globalOrder": 473,
     "speechId": "t-097-sp-1",
     "topicId": "t-097",
     "topicOrder": 97,
     "partNumber": 1,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 1 از 10",
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 1 از 9",
     "estimatedMinutes": 60,
     "wordCount": 5283,
     "counts": {
@@ -8393,13 +8663,13 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 459,
+    "globalOrder": 474,
     "speechId": "t-097-sp-2",
     "topicId": "t-097",
     "topicOrder": 97,
     "partNumber": 2,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 2 از 10",
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 2 از 9",
     "estimatedMinutes": 51,
     "wordCount": 3039,
     "counts": {
@@ -8411,35 +8681,53 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 460,
+    "globalOrder": 475,
     "speechId": "t-097-sp-3",
     "topicId": "t-097",
     "topicOrder": 97,
     "partNumber": 3,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 3 از 10",
-    "estimatedMinutes": 55,
-    "wordCount": 3270,
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 3 از 9",
+    "estimatedMinutes": 57,
+    "wordCount": 3428,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 461,
+    "globalOrder": 476,
     "speechId": "t-097-sp-4",
     "topicId": "t-097",
     "topicOrder": 97,
     "partNumber": 4,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 4 از 10",
-    "estimatedMinutes": 50,
-    "wordCount": 2970,
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 4 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3912,
     "counts": {
       "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 15,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 477,
+    "speechId": "t-097-sp-5",
+    "topicId": "t-097",
+    "topicOrder": 97,
+    "partNumber": 5,
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 5 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3716,
+    "counts": {
+      "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
       "masail": 15,
@@ -8447,33 +8735,33 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 462,
-    "speechId": "t-097-sp-5",
-    "topicId": "t-097",
-    "topicOrder": 97,
-    "partNumber": 5,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 5 از 10",
-    "estimatedMinutes": 58,
-    "wordCount": 3467,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 16,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 463,
+    "globalOrder": 478,
     "speechId": "t-097-sp-6",
     "topicId": "t-097",
     "topicOrder": 97,
     "partNumber": 6,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 6 از 10",
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 6 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 2868,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 20,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 479,
+    "speechId": "t-097-sp-7",
+    "topicId": "t-097",
+    "topicOrder": 97,
+    "partNumber": 7,
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 7 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3877,
+    "wordCount": 4142,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
@@ -8483,277 +8771,295 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 464,
-    "speechId": "t-097-sp-7",
+    "globalOrder": 480,
+    "speechId": "t-097-sp-8",
     "topicId": "t-097",
     "topicOrder": 97,
-    "partNumber": 7,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 7 از 10",
-    "estimatedMinutes": 50,
-    "wordCount": 2859,
+    "partNumber": 8,
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 8 از 9",
+    "estimatedMinutes": 55,
+    "wordCount": 3305,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
+      "aqaid": 0,
+      "masail": 11,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 481,
+    "speechId": "t-097-sp-9",
+    "topicId": "t-097",
+    "topicOrder": 97,
+    "partNumber": 9,
+    "totalParts": 9,
+    "title": "تقسیم، مزارعت اور مساقات — حصہ 9 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 2663,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 6,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 482,
+    "speechId": "t-098-sp-1",
+    "topicId": "t-098",
+    "topicOrder": 98,
+    "partNumber": 1,
+    "totalParts": 5,
+    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 1 از 5",
+    "estimatedMinutes": 60,
+    "wordCount": 3599,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 9,
+      "aqaid": 1,
+      "masail": 19,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 483,
+    "speechId": "t-098-sp-2",
+    "topicId": "t-098",
+    "topicOrder": 98,
+    "partNumber": 2,
+    "totalParts": 5,
+    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 2 از 5",
+    "estimatedMinutes": 55,
+    "wordCount": 3274,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 7,
       "aqaid": 0,
       "masail": 18,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 465,
-    "speechId": "t-097-sp-8",
-    "topicId": "t-097",
-    "topicOrder": 97,
-    "partNumber": 8,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 8 از 10",
-    "estimatedMinutes": 60,
-    "wordCount": 4035,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 13,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 466,
-    "speechId": "t-097-sp-9",
-    "topicId": "t-097",
-    "topicOrder": 97,
-    "partNumber": 9,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 9 از 10",
-    "estimatedMinutes": 51,
-    "wordCount": 3049,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 4,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 467,
-    "speechId": "t-097-sp-10",
-    "topicId": "t-097",
-    "topicOrder": 97,
-    "partNumber": 10,
-    "totalParts": 10,
-    "title": "تقسیم، مزارعت اور مساقات — حصہ 10 از 10",
-    "estimatedMinutes": 50,
-    "wordCount": 2682,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 7,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 468,
-    "speechId": "t-098-sp-1",
+    "globalOrder": 484,
+    "speechId": "t-098-sp-3",
     "topicId": "t-098",
     "topicOrder": 98,
-    "partNumber": 1,
-    "totalParts": 3,
-    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 1 از 3",
-    "estimatedMinutes": 60,
-    "wordCount": 4227,
+    "partNumber": 3,
+    "totalParts": 5,
+    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 3 از 5",
+    "estimatedMinutes": 54,
+    "wordCount": 3244,
     "counts": {
       "ayat": 1,
-      "ahadith": 14,
+      "ahadith": 6,
+      "aqaid": 0,
+      "masail": 22,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 485,
+    "speechId": "t-098-sp-4",
+    "topicId": "t-098",
+    "topicOrder": 98,
+    "partNumber": 4,
+    "totalParts": 5,
+    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 4 از 5",
+    "estimatedMinutes": 60,
+    "wordCount": 3622,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 8,
+      "aqaid": 0,
+      "masail": 43,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 486,
+    "speechId": "t-098-sp-5",
+    "topicId": "t-098",
+    "topicOrder": 98,
+    "partNumber": 5,
+    "totalParts": 5,
+    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 5 از 5",
+    "estimatedMinutes": 50,
+    "wordCount": 2829,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 1,
+      "aqaid": 0,
+      "masail": 43,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 487,
+    "speechId": "t-099-sp-1",
+    "topicId": "t-099",
+    "topicOrder": 99,
+    "partNumber": 1,
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 1 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3606,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 7,
       "aqaid": 1,
+      "masail": 24,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 488,
+    "speechId": "t-099-sp-2",
+    "topicId": "t-099",
+    "topicOrder": 99,
+    "partNumber": 2,
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 2 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3853,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 3,
+      "aqaid": 0,
       "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 469,
-    "speechId": "t-098-sp-2",
-    "topicId": "t-098",
-    "topicOrder": 98,
-    "partNumber": 2,
-    "totalParts": 3,
-    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 2 از 3",
-    "estimatedMinutes": 60,
-    "wordCount": 4046,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 12,
-      "aqaid": 0,
-      "masail": 21,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 470,
-    "speechId": "t-098-sp-3",
-    "topicId": "t-098",
-    "topicOrder": 98,
-    "partNumber": 3,
-    "totalParts": 3,
-    "title": "ذبحِ شرعی اور حلال و حرام جانور — حصہ 3 از 3",
-    "estimatedMinutes": 60,
-    "wordCount": 4009,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 5,
-      "aqaid": 0,
-      "masail": 16,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 471,
-    "speechId": "t-099-sp-1",
-    "topicId": "t-099",
-    "topicOrder": 99,
-    "partNumber": 1,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 1 از 8",
-    "estimatedMinutes": 60,
-    "wordCount": 4115,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 7,
-      "aqaid": 1,
-      "masail": 23,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 472,
-    "speechId": "t-099-sp-2",
-    "topicId": "t-099",
-    "topicOrder": 99,
-    "partNumber": 2,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 2 از 8",
-    "estimatedMinutes": 58,
-    "wordCount": 3462,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 3,
-      "aqaid": 0,
-      "masail": 21,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 473,
+    "globalOrder": 489,
     "speechId": "t-099-sp-3",
     "topicId": "t-099",
     "topicOrder": 99,
     "partNumber": 3,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 3 از 8",
-    "estimatedMinutes": 56,
-    "wordCount": 3372,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 6,
-      "aqaid": 0,
-      "masail": 17,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 474,
-    "speechId": "t-099-sp-4",
-    "topicId": "t-099",
-    "topicOrder": 99,
-    "partNumber": 4,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 4 از 8",
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 3 از 9",
     "estimatedMinutes": 57,
-    "wordCount": 3410,
+    "wordCount": 3412,
     "counts": {
       "ayat": 0,
-      "ahadith": 6,
+      "ahadith": 3,
       "aqaid": 0,
       "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 475,
+    "globalOrder": 490,
+    "speechId": "t-099-sp-4",
+    "topicId": "t-099",
+    "topicOrder": 99,
+    "partNumber": 4,
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 4 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3709,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 7,
+      "aqaid": 0,
+      "masail": 23,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 491,
     "speechId": "t-099-sp-5",
     "topicId": "t-099",
     "topicOrder": 99,
     "partNumber": 5,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 5 از 8",
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 5 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 5476,
+    "wordCount": 5368,
     "counts": {
       "ayat": 0,
-      "ahadith": 4,
+      "ahadith": 6,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 20,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 476,
+    "globalOrder": 492,
     "speechId": "t-099-sp-6",
     "topicId": "t-099",
     "topicOrder": 99,
     "partNumber": 6,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 6 از 8",
-    "estimatedMinutes": 58,
-    "wordCount": 3503,
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 6 از 9",
+    "estimatedMinutes": 59,
+    "wordCount": 3510,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 10,
+      "masail": 6,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 477,
+    "globalOrder": 493,
     "speechId": "t-099-sp-7",
     "topicId": "t-099",
     "topicOrder": 99,
     "partNumber": 7,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 7 از 8",
-    "estimatedMinutes": 52,
-    "wordCount": 3091,
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 7 از 9",
+    "estimatedMinutes": 59,
+    "wordCount": 3526,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 5,
+      "masail": 3,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 478,
+    "globalOrder": 494,
     "speechId": "t-099-sp-8",
     "topicId": "t-099",
     "topicOrder": 99,
     "partNumber": 8,
-    "totalParts": 8,
-    "title": "قربانی (اضحیہ) کے احکام — حصہ 8 از 8",
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 8 از 9",
     "estimatedMinutes": 50,
-    "wordCount": 2593,
+    "wordCount": 2746,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 2,
+      "masail": 43,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 479,
+    "globalOrder": 495,
+    "speechId": "t-099-sp-9",
+    "topicId": "t-099",
+    "topicOrder": 99,
+    "partNumber": 9,
+    "totalParts": 9,
+    "title": "قربانی (اضحیہ) کے احکام — حصہ 9 از 9",
+    "estimatedMinutes": 54,
+    "wordCount": 3253,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 44,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 496,
     "speechId": "t-100-sp-1",
     "topicId": "t-100",
     "topicOrder": 100,
@@ -8761,35 +9067,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 2,
     "title": "عقیقہ اور اس کے مستحبات — حصہ 1 از 2",
     "estimatedMinutes": 60,
-    "wordCount": 3647,
+    "wordCount": 4411,
     "counts": {
       "ayat": 0,
       "ahadith": 10,
       "aqaid": 0,
-      "masail": 16,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 480,
+    "globalOrder": 497,
     "speechId": "t-100-sp-2",
     "topicId": "t-100",
     "topicOrder": 100,
     "partNumber": 2,
     "totalParts": 2,
     "title": "عقیقہ اور اس کے مستحبات — حصہ 2 از 2",
-    "estimatedMinutes": 50,
-    "wordCount": 2355,
+    "estimatedMinutes": 52,
+    "wordCount": 3137,
     "counts": {
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 3,
+      "masail": 39,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 481,
+    "globalOrder": 498,
     "speechId": "t-101-sp-1",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8807,7 +9113,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 482,
+    "globalOrder": 499,
     "speechId": "t-101-sp-2",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8825,7 +9131,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 483,
+    "globalOrder": 500,
     "speechId": "t-101-sp-3",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8843,7 +9149,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 484,
+    "globalOrder": 501,
     "speechId": "t-101-sp-4",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8861,7 +9167,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 485,
+    "globalOrder": 502,
     "speechId": "t-101-sp-5",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8879,7 +9185,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 486,
+    "globalOrder": 503,
     "speechId": "t-101-sp-6",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8897,7 +9203,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 487,
+    "globalOrder": 504,
     "speechId": "t-101-sp-7",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8915,7 +9221,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 488,
+    "globalOrder": 505,
     "speechId": "t-101-sp-8",
     "topicId": "t-101",
     "topicOrder": 101,
@@ -8933,7 +9239,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 489,
+    "globalOrder": 506,
     "speechId": "t-102-sp-1",
     "topicId": "t-102",
     "topicOrder": 102,
@@ -8951,7 +9257,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 490,
+    "globalOrder": 507,
     "speechId": "t-102-sp-2",
     "topicId": "t-102",
     "topicOrder": 102,
@@ -8969,7 +9275,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 491,
+    "globalOrder": 508,
     "speechId": "t-102-sp-3",
     "topicId": "t-102",
     "topicOrder": 102,
@@ -8987,7 +9293,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 492,
+    "globalOrder": 509,
     "speechId": "t-102-sp-4",
     "topicId": "t-102",
     "topicOrder": 102,
@@ -9005,7 +9311,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 493,
+    "globalOrder": 510,
     "speechId": "t-102-sp-5",
     "topicId": "t-102",
     "topicOrder": 102,
@@ -9023,7 +9329,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 494,
+    "globalOrder": 511,
     "speechId": "t-102-sp-6",
     "topicId": "t-102",
     "topicOrder": 102,
@@ -9041,7 +9347,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 495,
+    "globalOrder": 512,
     "speechId": "t-102-sp-7",
     "topicId": "t-102",
     "topicOrder": 102,
@@ -9059,7 +9365,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 496,
+    "globalOrder": 513,
     "speechId": "t-103-sp-1",
     "topicId": "t-103",
     "topicOrder": 103,
@@ -9077,25 +9383,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 497,
+    "globalOrder": 514,
     "speechId": "t-103-sp-2",
     "topicId": "t-103",
     "topicOrder": 103,
     "partNumber": 2,
     "totalParts": 8,
     "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 2 از 8",
-    "estimatedMinutes": 58,
-    "wordCount": 3507,
+    "estimatedMinutes": 57,
+    "wordCount": 3417,
     "counts": {
       "ayat": 0,
       "ahadith": 10,
       "aqaid": 1,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 498,
+    "globalOrder": 515,
     "speechId": "t-103-sp-3",
     "topicId": "t-103",
     "topicOrder": 103,
@@ -9103,35 +9409,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 8,
     "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 3 از 8",
     "estimatedMinutes": 60,
-    "wordCount": 3808,
+    "wordCount": 3898,
     "counts": {
       "ayat": 1,
       "ahadith": 11,
-      "aqaid": 1,
-      "masail": 11,
-      "waqiat": 3
-    }
-  },
-  {
-    "globalOrder": 499,
-    "speechId": "t-103-sp-4",
-    "topicId": "t-103",
-    "topicOrder": 103,
-    "partNumber": 4,
-    "totalParts": 8,
-    "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 4 از 8",
-    "estimatedMinutes": 57,
-    "wordCount": 3427,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 13,
       "aqaid": 1,
       "masail": 12,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 500,
+    "globalOrder": 516,
+    "speechId": "t-103-sp-4",
+    "topicId": "t-103",
+    "topicOrder": 103,
+    "partNumber": 4,
+    "totalParts": 8,
+    "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 4 از 8",
+    "estimatedMinutes": 56,
+    "wordCount": 3362,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 13,
+      "aqaid": 1,
+      "masail": 11,
+      "waqiat": 3
+    }
+  },
+  {
+    "globalOrder": 517,
     "speechId": "t-103-sp-5",
     "topicId": "t-103",
     "topicOrder": 103,
@@ -9139,7 +9445,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 8,
     "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 5 از 8",
     "estimatedMinutes": 60,
-    "wordCount": 3779,
+    "wordCount": 3753,
     "counts": {
       "ayat": 1,
       "ahadith": 10,
@@ -9149,7 +9455,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 501,
+    "globalOrder": 518,
     "speechId": "t-103-sp-6",
     "topicId": "t-103",
     "topicOrder": 103,
@@ -9157,7 +9463,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 8,
     "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 6 از 8",
     "estimatedMinutes": 59,
-    "wordCount": 3558,
+    "wordCount": 3523,
     "counts": {
       "ayat": 0,
       "ahadith": 12,
@@ -9167,7 +9473,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 502,
+    "globalOrder": 519,
     "speechId": "t-103-sp-7",
     "topicId": "t-103",
     "topicOrder": 103,
@@ -9175,35 +9481,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 8,
     "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 7 از 8",
     "estimatedMinutes": 60,
-    "wordCount": 3688,
+    "wordCount": 3814,
     "counts": {
       "ayat": 1,
       "ahadith": 11,
       "aqaid": 1,
-      "masail": 18,
+      "masail": 19,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 503,
+    "globalOrder": 520,
     "speechId": "t-103-sp-8",
     "topicId": "t-103",
     "topicOrder": 103,
     "partNumber": 8,
     "totalParts": 8,
     "title": "دیکھنے، چھونے (ستر و حجاب) اور سلام کے آداب — حصہ 8 از 8",
-    "estimatedMinutes": 51,
-    "wordCount": 3058,
+    "estimatedMinutes": 50,
+    "wordCount": 2967,
     "counts": {
       "ayat": 0,
       "ahadith": 10,
       "aqaid": 1,
-      "masail": 17,
+      "masail": 16,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 504,
+    "globalOrder": 521,
     "speechId": "t-104-sp-1",
     "topicId": "t-104",
     "topicOrder": 104,
@@ -9211,17 +9517,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "تجارت، قرض اور معاشرتی آداب — حصہ 1 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 4297,
+    "wordCount": 4104,
     "counts": {
       "ayat": 1,
       "ahadith": 16,
       "aqaid": 4,
-      "masail": 17,
+      "masail": 15,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 505,
+    "globalOrder": 522,
     "speechId": "t-104-sp-2",
     "topicId": "t-104",
     "topicOrder": 104,
@@ -9229,7 +9535,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "تجارت، قرض اور معاشرتی آداب — حصہ 2 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 3984,
+    "wordCount": 3933,
     "counts": {
       "ayat": 1,
       "ahadith": 13,
@@ -9239,7 +9545,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 506,
+    "globalOrder": 523,
     "speechId": "t-104-sp-3",
     "topicId": "t-104",
     "topicOrder": 104,
@@ -9247,17 +9553,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 4,
     "title": "تجارت، قرض اور معاشرتی آداب — حصہ 3 از 4",
     "estimatedMinutes": 60,
-    "wordCount": 4908,
+    "wordCount": 4591,
     "counts": {
       "ayat": 1,
       "ahadith": 13,
       "aqaid": 3,
-      "masail": 15,
+      "masail": 13,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 507,
+    "globalOrder": 524,
     "speechId": "t-104-sp-4",
     "topicId": "t-104",
     "topicOrder": 104,
@@ -9275,7 +9581,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 508,
+    "globalOrder": 525,
     "speechId": "t-105-sp-1",
     "topicId": "t-105",
     "topicOrder": 105,
@@ -9293,7 +9599,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 509,
+    "globalOrder": 526,
     "speechId": "t-105-sp-2",
     "topicId": "t-105",
     "topicOrder": 105,
@@ -9311,7 +9617,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 510,
+    "globalOrder": 527,
     "speechId": "t-105-sp-3",
     "topicId": "t-105",
     "topicOrder": 105,
@@ -9329,7 +9635,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 511,
+    "globalOrder": 528,
     "speechId": "t-105-sp-4",
     "topicId": "t-105",
     "topicOrder": 105,
@@ -9347,7 +9653,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 512,
+    "globalOrder": 529,
     "speechId": "t-105-sp-5",
     "topicId": "t-105",
     "topicOrder": 105,
@@ -9365,7 +9671,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 513,
+    "globalOrder": 530,
     "speechId": "t-105-sp-6",
     "topicId": "t-105",
     "topicOrder": 105,
@@ -9383,7 +9689,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 514,
+    "globalOrder": 531,
     "speechId": "t-105-sp-7",
     "topicId": "t-105",
     "topicOrder": 105,
@@ -9401,7 +9707,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 515,
+    "globalOrder": 532,
     "speechId": "t-106-sp-1",
     "topicId": "t-106",
     "topicOrder": 106,
@@ -9419,25 +9725,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 516,
+    "globalOrder": 533,
     "speechId": "t-106-sp-2",
     "topicId": "t-106",
     "topicOrder": 106,
     "partNumber": 2,
     "totalParts": 3,
     "title": "غیبت، چغلی، بغض، حسد، غصہ اور تکبر — حصہ 2 از 3",
-    "estimatedMinutes": 55,
-    "wordCount": 3315,
+    "estimatedMinutes": 54,
+    "wordCount": 3251,
     "counts": {
       "ayat": 2,
       "ahadith": 16,
       "aqaid": 3,
-      "masail": 8,
+      "masail": 7,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 517,
+    "globalOrder": 534,
     "speechId": "t-106-sp-3",
     "topicId": "t-106",
     "topicOrder": 106,
@@ -9445,7 +9751,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "غیبت، چغلی، بغض، حسد، غصہ اور تکبر — حصہ 3 از 3",
     "estimatedMinutes": 53,
-    "wordCount": 3161,
+    "wordCount": 3165,
     "counts": {
       "ayat": 1,
       "ahadith": 14,
@@ -9455,7 +9761,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 518,
+    "globalOrder": 535,
     "speechId": "t-107-sp-1",
     "topicId": "t-107",
     "topicOrder": 107,
@@ -9473,7 +9779,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 519,
+    "globalOrder": 536,
     "speechId": "t-107-sp-2",
     "topicId": "t-107",
     "topicOrder": 107,
@@ -9491,7 +9797,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 520,
+    "globalOrder": 537,
     "speechId": "t-107-sp-3",
     "topicId": "t-107",
     "topicOrder": 107,
@@ -9509,7 +9815,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 521,
+    "globalOrder": 538,
     "speechId": "t-107-sp-4",
     "topicId": "t-107",
     "topicOrder": 107,
@@ -9527,7 +9833,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 522,
+    "globalOrder": 539,
     "speechId": "t-107-sp-5",
     "topicId": "t-107",
     "topicOrder": 107,
@@ -9545,7 +9851,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 523,
+    "globalOrder": 540,
     "speechId": "t-107-sp-6",
     "topicId": "t-107",
     "topicOrder": 107,
@@ -9563,7 +9869,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 524,
+    "globalOrder": 541,
     "speechId": "t-107-sp-7",
     "topicId": "t-107",
     "topicOrder": 107,
@@ -9581,7 +9887,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 525,
+    "globalOrder": 542,
     "speechId": "t-108-sp-1",
     "topicId": "t-108",
     "topicOrder": 108,
@@ -9599,7 +9905,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 526,
+    "globalOrder": 543,
     "speechId": "t-108-sp-2",
     "topicId": "t-108",
     "topicOrder": 108,
@@ -9617,7 +9923,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 527,
+    "globalOrder": 544,
     "speechId": "t-108-sp-3",
     "topicId": "t-108",
     "topicOrder": 108,
@@ -9635,7 +9941,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 528,
+    "globalOrder": 545,
     "speechId": "t-108-sp-4",
     "topicId": "t-108",
     "topicOrder": 108,
@@ -9653,7 +9959,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 529,
+    "globalOrder": 546,
     "speechId": "t-109-sp-1",
     "topicId": "t-109",
     "topicOrder": 109,
@@ -9671,7 +9977,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 530,
+    "globalOrder": 547,
     "speechId": "t-109-sp-2",
     "topicId": "t-109",
     "topicOrder": 109,
@@ -9689,7 +9995,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 531,
+    "globalOrder": 548,
     "speechId": "t-109-sp-3",
     "topicId": "t-109",
     "topicOrder": 109,
@@ -9707,7 +10013,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 532,
+    "globalOrder": 549,
     "speechId": "t-109-sp-4",
     "topicId": "t-109",
     "topicOrder": 109,
@@ -9725,7 +10031,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 533,
+    "globalOrder": 550,
     "speechId": "t-110-sp-1",
     "topicId": "t-110",
     "topicOrder": 110,
@@ -9743,7 +10049,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 534,
+    "globalOrder": 551,
     "speechId": "t-110-sp-2",
     "topicId": "t-110",
     "topicOrder": 110,
@@ -9761,25 +10067,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 535,
+    "globalOrder": 552,
     "speechId": "t-110-sp-3",
     "topicId": "t-110",
     "topicOrder": 110,
     "partNumber": 3,
     "totalParts": 9,
     "title": "ریا و سمعہ، زیارتِ قبور، میلاد اور آدابِ سفر — حصہ 3 از 9",
-    "estimatedMinutes": 52,
-    "wordCount": 3098,
+    "estimatedMinutes": 50,
+    "wordCount": 2910,
     "counts": {
       "ayat": 0,
       "ahadith": 10,
       "aqaid": 0,
-      "masail": 13,
+      "masail": 11,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 536,
+    "globalOrder": 553,
     "speechId": "t-110-sp-4",
     "topicId": "t-110",
     "topicOrder": 110,
@@ -9787,35 +10093,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ریا و سمعہ، زیارتِ قبور، میلاد اور آدابِ سفر — حصہ 4 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 4332,
+    "wordCount": 4279,
     "counts": {
       "ayat": 1,
       "ahadith": 9,
       "aqaid": 1,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 537,
+    "globalOrder": 554,
     "speechId": "t-110-sp-5",
     "topicId": "t-110",
     "topicOrder": 110,
     "partNumber": 5,
     "totalParts": 9,
     "title": "ریا و سمعہ، زیارتِ قبور، میلاد اور آدابِ سفر — حصہ 5 از 9",
-    "estimatedMinutes": 52,
-    "wordCount": 3149,
+    "estimatedMinutes": 51,
+    "wordCount": 3050,
     "counts": {
       "ayat": 0,
       "ahadith": 7,
       "aqaid": 0,
-      "masail": 18,
+      "masail": 17,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 538,
+    "globalOrder": 555,
     "speechId": "t-110-sp-6",
     "topicId": "t-110",
     "topicOrder": 110,
@@ -9823,7 +10129,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ریا و سمعہ، زیارتِ قبور، میلاد اور آدابِ سفر — حصہ 6 از 9",
     "estimatedMinutes": 56,
-    "wordCount": 3334,
+    "wordCount": 3369,
     "counts": {
       "ayat": 0,
       "ahadith": 8,
@@ -9833,7 +10139,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 539,
+    "globalOrder": 556,
     "speechId": "t-110-sp-7",
     "topicId": "t-110",
     "topicOrder": 110,
@@ -9841,17 +10147,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ریا و سمعہ، زیارتِ قبور، میلاد اور آدابِ سفر — حصہ 7 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3840,
+    "wordCount": 3754,
     "counts": {
       "ayat": 1,
       "ahadith": 7,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 18,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 540,
+    "globalOrder": 557,
     "speechId": "t-110-sp-8",
     "topicId": "t-110",
     "topicOrder": 110,
@@ -9859,35 +10165,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 9,
     "title": "ریا و سمعہ، زیارتِ قبور، میلاد اور آدابِ سفر — حصہ 8 از 9",
     "estimatedMinutes": 60,
-    "wordCount": 3620,
+    "wordCount": 3815,
     "counts": {
       "ayat": 0,
       "ahadith": 8,
       "aqaid": 1,
-      "masail": 10,
+      "masail": 16,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 541,
+    "globalOrder": 558,
     "speechId": "t-110-sp-9",
     "topicId": "t-110",
     "topicOrder": 110,
     "partNumber": 9,
     "totalParts": 9,
     "title": "ریا و سمعہ، زیارتِ قبور، میلاد اور آدابِ سفر — حصہ 9 از 9",
-    "estimatedMinutes": 60,
-    "wordCount": 3683,
+    "estimatedMinutes": 55,
+    "wordCount": 3325,
     "counts": {
       "ayat": 0,
       "ahadith": 7,
       "aqaid": 0,
-      "masail": 5,
+      "masail": 4,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 542,
+    "globalOrder": 559,
     "speechId": "t-111-sp-1",
     "topicId": "t-111",
     "topicOrder": 111,
@@ -9905,7 +10211,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 543,
+    "globalOrder": 560,
     "speechId": "t-111-sp-2",
     "topicId": "t-111",
     "topicOrder": 111,
@@ -9913,17 +10219,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "شکار (صید) کا بیان — حصہ 2 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4164,
+    "wordCount": 3956,
     "counts": {
       "ayat": 0,
       "ahadith": 5,
       "aqaid": 0,
-      "masail": 30,
+      "masail": 27,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 544,
+    "globalOrder": 561,
     "speechId": "t-111-sp-3",
     "topicId": "t-111",
     "topicOrder": 111,
@@ -9931,17 +10237,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 3,
     "title": "شکار (صید) کا بیان — حصہ 3 از 3",
     "estimatedMinutes": 60,
-    "wordCount": 4101,
+    "wordCount": 4063,
     "counts": {
       "ayat": 0,
       "ahadith": 1,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 545,
+    "globalOrder": 562,
     "speechId": "t-112-sp-1",
     "topicId": "t-112",
     "topicOrder": 112,
@@ -9959,7 +10265,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 546,
+    "globalOrder": 563,
     "speechId": "t-112-sp-2",
     "topicId": "t-112",
     "topicOrder": 112,
@@ -9967,61 +10273,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 2 از 12",
     "estimatedMinutes": 60,
-    "wordCount": 3980,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 24,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 547,
-    "speechId": "t-112-sp-3",
-    "topicId": "t-112",
-    "topicOrder": 112,
-    "partNumber": 3,
-    "totalParts": 12,
-    "title": "رہن (گرو رکھنے) کا بیان — حصہ 3 از 12",
-    "estimatedMinutes": 58,
-    "wordCount": 3493,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 20,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 548,
-    "speechId": "t-112-sp-4",
-    "topicId": "t-112",
-    "topicOrder": 112,
-    "partNumber": 4,
-    "totalParts": 12,
-    "title": "رہن (گرو رکھنے) کا بیان — حصہ 4 از 12",
-    "estimatedMinutes": 60,
-    "wordCount": 4118,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 16,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 549,
-    "speechId": "t-112-sp-5",
-    "topicId": "t-112",
-    "topicOrder": 112,
-    "partNumber": 5,
-    "totalParts": 12,
-    "title": "رہن (گرو رکھنے) کا بیان — حصہ 5 از 12",
-    "estimatedMinutes": 60,
-    "wordCount": 3724,
+    "wordCount": 3808,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -10031,15 +10283,69 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 550,
+    "globalOrder": 564,
+    "speechId": "t-112-sp-3",
+    "topicId": "t-112",
+    "topicOrder": 112,
+    "partNumber": 3,
+    "totalParts": 12,
+    "title": "رہن (گرو رکھنے) کا بیان — حصہ 3 از 12",
+    "estimatedMinutes": 55,
+    "wordCount": 3326,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 17,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 565,
+    "speechId": "t-112-sp-4",
+    "topicId": "t-112",
+    "topicOrder": 112,
+    "partNumber": 4,
+    "totalParts": 12,
+    "title": "رہن (گرو رکھنے) کا بیان — حصہ 4 از 12",
+    "estimatedMinutes": 60,
+    "wordCount": 4002,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 18,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 566,
+    "speechId": "t-112-sp-5",
+    "topicId": "t-112",
+    "topicOrder": 112,
+    "partNumber": 5,
+    "totalParts": 12,
+    "title": "رہن (گرو رکھنے) کا بیان — حصہ 5 از 12",
+    "estimatedMinutes": 60,
+    "wordCount": 3679,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 21,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 567,
     "speechId": "t-112-sp-6",
     "topicId": "t-112",
     "topicOrder": 112,
     "partNumber": 6,
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 6 از 12",
-    "estimatedMinutes": 55,
-    "wordCount": 3284,
+    "estimatedMinutes": 51,
+    "wordCount": 3060,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -10049,7 +10355,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 551,
+    "globalOrder": 568,
     "speechId": "t-112-sp-7",
     "topicId": "t-112",
     "topicOrder": 112,
@@ -10057,35 +10363,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 7 از 12",
     "estimatedMinutes": 59,
-    "wordCount": 3558,
+    "wordCount": 3527,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 23,
+      "masail": 21,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 552,
+    "globalOrder": 569,
     "speechId": "t-112-sp-8",
     "topicId": "t-112",
     "topicOrder": 112,
     "partNumber": 8,
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 8 از 12",
-    "estimatedMinutes": 55,
-    "wordCount": 3308,
+    "estimatedMinutes": 53,
+    "wordCount": 3197,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 15,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 553,
+    "globalOrder": 570,
     "speechId": "t-112-sp-9",
     "topicId": "t-112",
     "topicOrder": 112,
@@ -10093,17 +10399,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 9 از 12",
     "estimatedMinutes": 50,
-    "wordCount": 3029,
+    "wordCount": 2973,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 18,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 554,
+    "globalOrder": 571,
     "speechId": "t-112-sp-10",
     "topicId": "t-112",
     "topicOrder": 112,
@@ -10111,35 +10417,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 10 از 12",
     "estimatedMinutes": 60,
-    "wordCount": 4472,
+    "wordCount": 4067,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 13,
+      "masail": 18,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 555,
+    "globalOrder": 572,
     "speechId": "t-112-sp-11",
     "topicId": "t-112",
     "topicOrder": 112,
     "partNumber": 11,
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 11 از 12",
-    "estimatedMinutes": 52,
-    "wordCount": 3117,
+    "estimatedMinutes": 50,
+    "wordCount": 2823,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 5,
+      "masail": 4,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 556,
+    "globalOrder": 573,
     "speechId": "t-112-sp-12",
     "topicId": "t-112",
     "topicOrder": 112,
@@ -10147,17 +10453,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "رہن (گرو رکھنے) کا بیان — حصہ 12 از 12",
     "estimatedMinutes": 50,
-    "wordCount": 2519,
+    "wordCount": 2807,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 3,
+      "masail": 4,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 557,
+    "globalOrder": 574,
     "speechId": "t-113-sp-1",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10165,35 +10471,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 1 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4353,
+    "wordCount": 4207,
     "counts": {
       "ayat": 1,
       "ahadith": 7,
       "aqaid": 1,
-      "masail": 16,
+      "masail": 14,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 558,
+    "globalOrder": 575,
     "speechId": "t-113-sp-2",
     "topicId": "t-113",
     "topicOrder": 113,
     "partNumber": 2,
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 2 از 13",
-    "estimatedMinutes": 51,
-    "wordCount": 3079,
+    "estimatedMinutes": 50,
+    "wordCount": 2877,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
       "aqaid": 0,
-      "masail": 20,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 559,
+    "globalOrder": 576,
     "speechId": "t-113-sp-3",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10201,53 +10507,53 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 3 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4431,
+    "wordCount": 4388,
     "counts": {
       "ayat": 0,
       "ahadith": 5,
       "aqaid": 1,
-      "masail": 14,
+      "masail": 15,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 560,
+    "globalOrder": 577,
     "speechId": "t-113-sp-4",
     "topicId": "t-113",
     "topicOrder": 113,
     "partNumber": 4,
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 4 از 13",
-    "estimatedMinutes": 60,
-    "wordCount": 3765,
+    "estimatedMinutes": 59,
+    "wordCount": 3532,
     "counts": {
       "ayat": 1,
       "ahadith": 5,
       "aqaid": 0,
-      "masail": 21,
+      "masail": 16,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 561,
+    "globalOrder": 578,
     "speechId": "t-113-sp-5",
     "topicId": "t-113",
     "topicOrder": 113,
     "partNumber": 5,
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 5 از 13",
-    "estimatedMinutes": 60,
-    "wordCount": 3652,
+    "estimatedMinutes": 57,
+    "wordCount": 3391,
     "counts": {
       "ayat": 0,
       "ahadith": 4,
       "aqaid": 1,
-      "masail": 30,
+      "masail": 28,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 562,
+    "globalOrder": 579,
     "speechId": "t-113-sp-6",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10255,43 +10561,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 6 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 3692,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 6,
-      "aqaid": 0,
-      "masail": 23,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 563,
-    "speechId": "t-113-sp-7",
-    "topicId": "t-113",
-    "topicOrder": 113,
-    "partNumber": 7,
-    "totalParts": 13,
-    "title": "جنایات، قتل اور قصاص — حصہ 7 از 13",
-    "estimatedMinutes": 55,
-    "wordCount": 3276,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 4,
-      "aqaid": 1,
-      "masail": 24,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 564,
-    "speechId": "t-113-sp-8",
-    "topicId": "t-113",
-    "topicOrder": 113,
-    "partNumber": 8,
-    "totalParts": 13,
-    "title": "جنایات، قتل اور قصاص — حصہ 8 از 13",
-    "estimatedMinutes": 60,
-    "wordCount": 3657,
+    "wordCount": 3583,
     "counts": {
       "ayat": 0,
       "ahadith": 6,
@@ -10301,7 +10571,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 565,
+    "globalOrder": 580,
+    "speechId": "t-113-sp-7",
+    "topicId": "t-113",
+    "topicOrder": 113,
+    "partNumber": 7,
+    "totalParts": 13,
+    "title": "جنایات، قتل اور قصاص — حصہ 7 از 13",
+    "estimatedMinutes": 53,
+    "wordCount": 3188,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 4,
+      "aqaid": 1,
+      "masail": 19,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 581,
+    "speechId": "t-113-sp-8",
+    "topicId": "t-113",
+    "topicOrder": 113,
+    "partNumber": 8,
+    "totalParts": 13,
+    "title": "جنایات، قتل اور قصاص — حصہ 8 از 13",
+    "estimatedMinutes": 57,
+    "wordCount": 3400,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 6,
+      "aqaid": 0,
+      "masail": 21,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 582,
     "speechId": "t-113-sp-9",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10309,17 +10615,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 9 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4064,
+    "wordCount": 4052,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
       "aqaid": 1,
-      "masail": 21,
+      "masail": 22,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 566,
+    "globalOrder": 583,
     "speechId": "t-113-sp-10",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10327,17 +10633,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 10 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4671,
+    "wordCount": 4257,
     "counts": {
       "ayat": 1,
       "ahadith": 4,
       "aqaid": 0,
-      "masail": 12,
+      "masail": 19,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 567,
+    "globalOrder": 584,
     "speechId": "t-113-sp-11",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10345,7 +10651,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 11 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4589,
+    "wordCount": 4241,
     "counts": {
       "ayat": 0,
       "ahadith": 3,
@@ -10355,7 +10661,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 568,
+    "globalOrder": 585,
     "speechId": "t-113-sp-12",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10363,7 +10669,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 12 از 13",
     "estimatedMinutes": 50,
-    "wordCount": 2432,
+    "wordCount": 2487,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -10373,7 +10679,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 569,
+    "globalOrder": 586,
     "speechId": "t-113-sp-13",
     "topicId": "t-113",
     "topicOrder": 113,
@@ -10381,17 +10687,17 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 13,
     "title": "جنایات، قتل اور قصاص — حصہ 13 از 13",
     "estimatedMinutes": 50,
-    "wordCount": 2081,
+    "wordCount": 2073,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 6,
+      "masail": 5,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 570,
+    "globalOrder": 587,
     "speechId": "t-114-sp-1",
     "topicId": "t-114",
     "topicOrder": 114,
@@ -10409,25 +10715,25 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 571,
+    "globalOrder": 588,
     "speechId": "t-114-sp-2",
     "topicId": "t-114",
     "topicOrder": 114,
     "partNumber": 2,
     "totalParts": 12,
     "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 2 از 12",
-    "estimatedMinutes": 60,
-    "wordCount": 3609,
+    "estimatedMinutes": 58,
+    "wordCount": 3470,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 28,
+      "masail": 26,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 572,
+    "globalOrder": 589,
     "speechId": "t-114-sp-3",
     "topicId": "t-114",
     "topicOrder": 114,
@@ -10435,35 +10741,35 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 3 از 12",
     "estimatedMinutes": 50,
-    "wordCount": 2915,
+    "wordCount": 2957,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 37,
+      "masail": 38,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 573,
+    "globalOrder": 590,
     "speechId": "t-114-sp-4",
     "topicId": "t-114",
     "topicOrder": 114,
     "partNumber": 4,
     "totalParts": 12,
     "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 4 از 12",
-    "estimatedMinutes": 60,
-    "wordCount": 3604,
+    "estimatedMinutes": 57,
+    "wordCount": 3435,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 28,
+      "masail": 26,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 574,
+    "globalOrder": 591,
     "speechId": "t-114-sp-5",
     "topicId": "t-114",
     "topicOrder": 114,
@@ -10471,133 +10777,43 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 12,
     "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 5 از 12",
     "estimatedMinutes": 60,
-    "wordCount": 4213,
+    "wordCount": 4230,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 27,
+      "masail": 28,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 575,
+    "globalOrder": 592,
     "speechId": "t-114-sp-6",
     "topicId": "t-114",
     "topicOrder": 114,
     "partNumber": 6,
     "totalParts": 12,
     "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 6 از 12",
-    "estimatedMinutes": 54,
-    "wordCount": 3262,
+    "estimatedMinutes": 52,
+    "wordCount": 3137,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 29,
+      "masail": 27,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 576,
+    "globalOrder": 593,
     "speechId": "t-114-sp-7",
     "topicId": "t-114",
     "topicOrder": 114,
     "partNumber": 7,
     "totalParts": 12,
     "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 7 از 12",
-    "estimatedMinutes": 51,
-    "wordCount": 3036,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 23,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 577,
-    "speechId": "t-114-sp-8",
-    "topicId": "t-114",
-    "topicOrder": 114,
-    "partNumber": 8,
-    "totalParts": 12,
-    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 8 از 12",
-    "estimatedMinutes": 53,
-    "wordCount": 3194,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 28,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 578,
-    "speechId": "t-114-sp-9",
-    "topicId": "t-114",
-    "topicOrder": 114,
-    "partNumber": 9,
-    "totalParts": 12,
-    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 9 از 12",
-    "estimatedMinutes": 58,
-    "wordCount": 3467,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 29,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 579,
-    "speechId": "t-114-sp-10",
-    "topicId": "t-114",
-    "topicOrder": 114,
-    "partNumber": 10,
-    "totalParts": 12,
-    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 10 از 12",
-    "estimatedMinutes": 60,
-    "wordCount": 3900,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 29,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 580,
-    "speechId": "t-114-sp-11",
-    "topicId": "t-114",
-    "topicOrder": 114,
-    "partNumber": 11,
-    "totalParts": 12,
-    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 11 از 12",
-    "estimatedMinutes": 54,
-    "wordCount": 3210,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 28,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 581,
-    "speechId": "t-114-sp-12",
-    "topicId": "t-114",
-    "topicOrder": 114,
-    "partNumber": 12,
-    "totalParts": 12,
-    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 12 از 12",
-    "estimatedMinutes": 59,
-    "wordCount": 3512,
+    "estimatedMinutes": 52,
+    "wordCount": 3131,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -10607,105 +10823,159 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 582,
+    "globalOrder": 594,
+    "speechId": "t-114-sp-8",
+    "topicId": "t-114",
+    "topicOrder": 114,
+    "partNumber": 8,
+    "totalParts": 12,
+    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 8 از 12",
+    "estimatedMinutes": 52,
+    "wordCount": 3126,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 26,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 595,
+    "speechId": "t-114-sp-9",
+    "topicId": "t-114",
+    "topicOrder": 114,
+    "partNumber": 9,
+    "totalParts": 12,
+    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 9 از 12",
+    "estimatedMinutes": 56,
+    "wordCount": 3371,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 29,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 596,
+    "speechId": "t-114-sp-10",
+    "topicId": "t-114",
+    "topicOrder": 114,
+    "partNumber": 10,
+    "totalParts": 12,
+    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 10 از 12",
+    "estimatedMinutes": 60,
+    "wordCount": 3917,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 28,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 597,
+    "speechId": "t-114-sp-11",
+    "topicId": "t-114",
+    "topicOrder": 114,
+    "partNumber": 11,
+    "totalParts": 12,
+    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 11 از 12",
+    "estimatedMinutes": 51,
+    "wordCount": 3047,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 26,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 598,
+    "speechId": "t-114-sp-12",
+    "topicId": "t-114",
+    "topicOrder": 114,
+    "partNumber": 12,
+    "totalParts": 12,
+    "title": "دیت، زخم، قسمامہ اور جانوروں سے نقصان — حصہ 12 از 12",
+    "estimatedMinutes": 59,
+    "wordCount": 3517,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 30,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 599,
     "speechId": "t-115-sp-1",
     "topicId": "t-115",
     "topicOrder": 115,
     "partNumber": 1,
-    "totalParts": 6,
-    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 1 از 6",
-    "estimatedMinutes": 52,
-    "wordCount": 3093,
+    "totalParts": 7,
+    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 1 از 7",
+    "estimatedMinutes": 54,
+    "wordCount": 3267,
     "counts": {
       "ayat": 1,
       "ahadith": 8,
       "aqaid": 1,
-      "masail": 11,
+      "masail": 13,
       "waqiat": 2
     }
   },
   {
-    "globalOrder": 583,
+    "globalOrder": 600,
     "speechId": "t-115-sp-2",
     "topicId": "t-115",
     "topicOrder": 115,
     "partNumber": 2,
-    "totalParts": 6,
-    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 2 از 6",
-    "estimatedMinutes": 53,
-    "wordCount": 3174,
+    "totalParts": 7,
+    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 2 از 7",
+    "estimatedMinutes": 57,
+    "wordCount": 3413,
     "counts": {
       "ayat": 1,
       "ahadith": 4,
       "aqaid": 1,
-      "masail": 9,
+      "masail": 11,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 584,
+    "globalOrder": 601,
     "speechId": "t-115-sp-3",
     "topicId": "t-115",
     "topicOrder": 115,
     "partNumber": 3,
-    "totalParts": 6,
-    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 3 از 6",
+    "totalParts": 7,
+    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 3 از 7",
     "estimatedMinutes": 60,
-    "wordCount": 3913,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 1,
-      "masail": 8,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 585,
-    "speechId": "t-115-sp-4",
-    "topicId": "t-115",
-    "topicOrder": 115,
-    "partNumber": 4,
-    "totalParts": 6,
-    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 4 از 6",
-    "estimatedMinutes": 60,
-    "wordCount": 4111,
+    "wordCount": 3850,
     "counts": {
       "ayat": 1,
       "ahadith": 1,
       "aqaid": 1,
-      "masail": 12,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 586,
-    "speechId": "t-115-sp-5",
-    "topicId": "t-115",
-    "topicOrder": 115,
-    "partNumber": 5,
-    "totalParts": 6,
-    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 5 از 6",
-    "estimatedMinutes": 60,
-    "wordCount": 4674,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 1,
-      "masail": 8,
+      "masail": 13,
       "waqiat": 1
     }
   },
   {
-    "globalOrder": 587,
-    "speechId": "t-115-sp-6",
+    "globalOrder": 602,
+    "speechId": "t-115-sp-4",
     "topicId": "t-115",
     "topicOrder": 115,
-    "partNumber": 6,
-    "totalParts": 6,
-    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 6 از 6",
-    "estimatedMinutes": 50,
-    "wordCount": 2110,
+    "partNumber": 4,
+    "totalParts": 7,
+    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 4 از 7",
+    "estimatedMinutes": 60,
+    "wordCount": 4349,
     "counts": {
       "ayat": 1,
       "ahadith": 2,
@@ -10715,61 +10985,115 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 588,
+    "globalOrder": 603,
+    "speechId": "t-115-sp-5",
+    "topicId": "t-115",
+    "topicOrder": 115,
+    "partNumber": 5,
+    "totalParts": 7,
+    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 5 از 7",
+    "estimatedMinutes": 60,
+    "wordCount": 4053,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 14,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 604,
+    "speechId": "t-115-sp-6",
+    "topicId": "t-115",
+    "topicOrder": 115,
+    "partNumber": 6,
+    "totalParts": 7,
+    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 6 از 7",
+    "estimatedMinutes": 52,
+    "wordCount": 3103,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 15,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 605,
+    "speechId": "t-115-sp-7",
+    "topicId": "t-115",
+    "topicOrder": 115,
+    "partNumber": 7,
+    "totalParts": 7,
+    "title": "وصیت کی مشروعیت، ارکان اور رجوع — حصہ 7 از 7",
+    "estimatedMinutes": 50,
+    "wordCount": 1919,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 2,
+      "aqaid": 0,
+      "masail": 21,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 606,
     "speechId": "t-116-sp-1",
     "topicId": "t-116",
     "topicOrder": 116,
     "partNumber": 1,
     "totalParts": 7,
     "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 1 از 7",
-    "estimatedMinutes": 53,
-    "wordCount": 3161,
+    "estimatedMinutes": 57,
+    "wordCount": 3401,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 23,
+      "masail": 25,
       "waqiat": 4
     }
   },
   {
-    "globalOrder": 589,
+    "globalOrder": 607,
     "speechId": "t-116-sp-2",
     "topicId": "t-116",
     "topicOrder": 116,
     "partNumber": 2,
     "totalParts": 7,
     "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 2 از 7",
-    "estimatedMinutes": 51,
-    "wordCount": 3068,
+    "estimatedMinutes": 55,
+    "wordCount": 3294,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 26,
+      "masail": 28,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 590,
+    "globalOrder": 608,
     "speechId": "t-116-sp-3",
     "topicId": "t-116",
     "topicOrder": 116,
     "partNumber": 3,
     "totalParts": 7,
     "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 3 از 7",
-    "estimatedMinutes": 54,
-    "wordCount": 3218,
+    "estimatedMinutes": 57,
+    "wordCount": 3439,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 14,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 591,
+    "globalOrder": 609,
     "speechId": "t-116-sp-4",
     "topicId": "t-116",
     "topicOrder": 116,
@@ -10777,25 +11101,7 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     "totalParts": 7,
     "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 4 از 7",
     "estimatedMinutes": 60,
-    "wordCount": 3878,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 9,
-      "waqiat": 3
-    }
-  },
-  {
-    "globalOrder": 592,
-    "speechId": "t-116-sp-5",
-    "topicId": "t-116",
-    "topicOrder": 116,
-    "partNumber": 5,
-    "totalParts": 7,
-    "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 5 از 7",
-    "estimatedMinutes": 55,
-    "wordCount": 3283,
+    "wordCount": 4016,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
@@ -10805,49 +11111,67 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 593,
+    "globalOrder": 610,
+    "speechId": "t-116-sp-5",
+    "topicId": "t-116",
+    "topicOrder": 116,
+    "partNumber": 5,
+    "totalParts": 7,
+    "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 5 از 7",
+    "estimatedMinutes": 59,
+    "wordCount": 3553,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 19,
+      "waqiat": 3
+    }
+  },
+  {
+    "globalOrder": 611,
     "speechId": "t-116-sp-6",
     "topicId": "t-116",
     "topicOrder": 116,
     "partNumber": 6,
     "totalParts": 7,
     "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 6 از 7",
-    "estimatedMinutes": 55,
-    "wordCount": 3324,
+    "estimatedMinutes": 59,
+    "wordCount": 3522,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 16,
+      "masail": 27,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 594,
+    "globalOrder": 612,
     "speechId": "t-116-sp-7",
     "topicId": "t-116",
     "topicOrder": 116,
     "partNumber": 7,
     "totalParts": 7,
     "title": "وصیت کے الفاظ اور اقرارِ دین — حصہ 7 از 7",
-    "estimatedMinutes": 54,
-    "wordCount": 3264,
+    "estimatedMinutes": 59,
+    "wordCount": 3551,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 22,
+      "masail": 32,
       "waqiat": 3
     }
   },
   {
-    "globalOrder": 595,
+    "globalOrder": 613,
     "speechId": "t-117-sp-1",
     "topicId": "t-117",
     "topicOrder": 117,
     "partNumber": 1,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 1 از 11",
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 1 از 12",
     "estimatedMinutes": 60,
     "wordCount": 3909,
     "counts": {
@@ -10859,13 +11183,13 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 596,
+    "globalOrder": 614,
     "speechId": "t-117-sp-2",
     "topicId": "t-117",
     "topicOrder": 117,
     "partNumber": 2,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 2 از 11",
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 2 از 12",
     "estimatedMinutes": 60,
     "wordCount": 4379,
     "counts": {
@@ -10877,705 +11201,939 @@ export const ALL_SPEECHES_META: SpeechSeriesMeta[] = [
     }
   },
   {
-    "globalOrder": 597,
+    "globalOrder": 615,
     "speechId": "t-117-sp-3",
     "topicId": "t-117",
     "topicOrder": 117,
     "partNumber": 3,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 3 از 11",
-    "estimatedMinutes": 58,
-    "wordCount": 3482,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 3 از 12",
+    "estimatedMinutes": 54,
+    "wordCount": 3217,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 19,
+      "masail": 18,
       "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 598,
-    "speechId": "t-117-sp-4",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 4,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 4 از 11",
-    "estimatedMinutes": 56,
-    "wordCount": 3381,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 21,
-      "waqiat": 3
-    }
-  },
-  {
-    "globalOrder": 599,
-    "speechId": "t-117-sp-5",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 5,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 5 از 11",
-    "estimatedMinutes": 58,
-    "wordCount": 3450,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 25,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 600,
-    "speechId": "t-117-sp-6",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 6,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 6 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3706,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 1,
-      "masail": 29,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 601,
-    "speechId": "t-117-sp-7",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 7,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 7 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3632,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 29,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 602,
-    "speechId": "t-117-sp-8",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 8,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 8 از 11",
-    "estimatedMinutes": 60,
-    "wordCount": 3617,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 27,
-      "waqiat": 3
-    }
-  },
-  {
-    "globalOrder": 603,
-    "speechId": "t-117-sp-9",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 9,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 9 از 11",
-    "estimatedMinutes": 56,
-    "wordCount": 3374,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 32,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 604,
-    "speechId": "t-117-sp-10",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 10,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 10 از 11",
-    "estimatedMinutes": 55,
-    "wordCount": 3272,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 29,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 605,
-    "speechId": "t-117-sp-11",
-    "topicId": "t-117",
-    "topicOrder": 117,
-    "partNumber": 11,
-    "totalParts": 11,
-    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 11 از 11",
-    "estimatedMinutes": 57,
-    "wordCount": 3391,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 16,
-      "waqiat": 2
-    }
-  },
-  {
-    "globalOrder": 606,
-    "speechId": "t-118-sp-1",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 1,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 1 از 9",
-    "estimatedMinutes": 60,
-    "wordCount": 7374,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 6,
-      "aqaid": 2,
-      "masail": 6,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 607,
-    "speechId": "t-118-sp-2",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 2,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 2 از 9",
-    "estimatedMinutes": 50,
-    "wordCount": 2417,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 1,
-      "aqaid": 1,
-      "masail": 0,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 608,
-    "speechId": "t-118-sp-3",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 3,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 3 از 9",
-    "estimatedMinutes": 60,
-    "wordCount": 3621,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 3,
-      "aqaid": 1,
-      "masail": 0,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 609,
-    "speechId": "t-118-sp-4",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 4,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 4 از 9",
-    "estimatedMinutes": 55,
-    "wordCount": 3312,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 1,
-      "aqaid": 1,
-      "masail": 0,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 610,
-    "speechId": "t-118-sp-5",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 5,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 5 از 9",
-    "estimatedMinutes": 60,
-    "wordCount": 3583,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 2,
-      "masail": 0,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 611,
-    "speechId": "t-118-sp-6",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 6,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 6 از 9",
-    "estimatedMinutes": 52,
-    "wordCount": 3134,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 2,
-      "aqaid": 1,
-      "masail": 0,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 612,
-    "speechId": "t-118-sp-7",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 7,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 7 از 9",
-    "estimatedMinutes": 50,
-    "wordCount": 2230,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 1,
-      "masail": 0,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 613,
-    "speechId": "t-118-sp-8",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 8,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 8 از 9",
-    "estimatedMinutes": 51,
-    "wordCount": 3077,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 2,
-      "aqaid": 1,
-      "masail": 0,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 614,
-    "speechId": "t-118-sp-9",
-    "topicId": "t-118",
-    "topicOrder": 118,
-    "partNumber": 9,
-    "totalParts": 9,
-    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 9 از 9",
-    "estimatedMinutes": 50,
-    "wordCount": 2212,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 1,
-      "aqaid": 1,
-      "masail": 0,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 615,
-    "speechId": "t-119-sp-1",
-    "topicId": "t-119",
-    "topicOrder": 119,
-    "partNumber": 1,
-    "totalParts": 3,
-    "title": "اجتہاد، تقلید اور آدابِ مفتی و فتویٰ — حصہ 1 از 3",
-    "estimatedMinutes": 60,
-    "wordCount": 5652,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 3,
-      "aqaid": 1,
-      "masail": 2,
-      "waqiat": 1
     }
   },
   {
     "globalOrder": 616,
-    "speechId": "t-119-sp-2",
-    "topicId": "t-119",
-    "topicOrder": 119,
-    "partNumber": 2,
-    "totalParts": 3,
-    "title": "اجتہاد، تقلید اور آدابِ مفتی و فتویٰ — حصہ 2 از 3",
-    "estimatedMinutes": 60,
-    "wordCount": 3747,
-    "counts": {
-      "ayat": 1,
-      "ahadith": 0,
-      "aqaid": 1,
-      "masail": 1,
-      "waqiat": 1
-    }
-  },
-  {
-    "globalOrder": 617,
-    "speechId": "t-119-sp-3",
-    "topicId": "t-119",
-    "topicOrder": 119,
-    "partNumber": 3,
-    "totalParts": 3,
-    "title": "اجتہاد، تقلید اور آدابِ مفتی و فتویٰ — حصہ 3 از 3",
-    "estimatedMinutes": 50,
-    "wordCount": 1363,
+    "speechId": "t-117-sp-4",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 4,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 4 از 12",
+    "estimatedMinutes": 55,
+    "wordCount": 3305,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 1,
-      "waqiat": 0
+      "masail": 20,
+      "waqiat": 2
+    }
+  },
+  {
+    "globalOrder": 617,
+    "speechId": "t-117-sp-5",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 5,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 5 از 12",
+    "estimatedMinutes": 58,
+    "wordCount": 3454,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 26,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 618,
-    "speechId": "t-120-sp-1",
-    "topicId": "t-120",
-    "topicOrder": 120,
-    "partNumber": 1,
-    "totalParts": 7,
-    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 1 از 7",
-    "estimatedMinutes": 60,
-    "wordCount": 6089,
+    "speechId": "t-117-sp-6",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 6,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 6 از 12",
+    "estimatedMinutes": 55,
+    "wordCount": 3295,
     "counts": {
-      "ayat": 1,
-      "ahadith": 3,
-      "aqaid": 1,
-      "masail": 2,
-      "waqiat": 1
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 24,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 619,
-    "speechId": "t-120-sp-2",
-    "topicId": "t-120",
-    "topicOrder": 120,
-    "partNumber": 2,
-    "totalParts": 7,
-    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 2 از 7",
-    "estimatedMinutes": 55,
-    "wordCount": 3298,
+    "speechId": "t-117-sp-7",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 7,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 7 از 12",
+    "estimatedMinutes": 60,
+    "wordCount": 3785,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
       "aqaid": 1,
-      "masail": 3,
-      "waqiat": 1
+      "masail": 31,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 620,
-    "speechId": "t-120-sp-3",
-    "topicId": "t-120",
-    "topicOrder": 120,
-    "partNumber": 3,
-    "totalParts": 7,
-    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 3 از 7",
-    "estimatedMinutes": 50,
-    "wordCount": 2921,
+    "speechId": "t-117-sp-8",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 8,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 8 از 12",
+    "estimatedMinutes": 57,
+    "wordCount": 3412,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
-      "aqaid": 1,
-      "masail": 1,
-      "waqiat": 1
+      "aqaid": 0,
+      "masail": 26,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 621,
-    "speechId": "t-120-sp-4",
-    "topicId": "t-120",
-    "topicOrder": 120,
-    "partNumber": 4,
-    "totalParts": 7,
-    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 4 از 7",
-    "estimatedMinutes": 55,
-    "wordCount": 3326,
+    "speechId": "t-117-sp-9",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 9,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 9 از 12",
+    "estimatedMinutes": 57,
+    "wordCount": 3390,
     "counts": {
-      "ayat": 1,
+      "ayat": 0,
       "ahadith": 0,
-      "aqaid": 1,
-      "masail": 2,
-      "waqiat": 0
+      "aqaid": 0,
+      "masail": 31,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 622,
-    "speechId": "t-120-sp-5",
-    "topicId": "t-120",
-    "topicOrder": 120,
-    "partNumber": 5,
-    "totalParts": 7,
-    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 5 از 7",
+    "speechId": "t-117-sp-10",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 10,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 10 از 12",
     "estimatedMinutes": 55,
-    "wordCount": 3291,
+    "wordCount": 3301,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
-      "aqaid": 1,
-      "masail": 1,
-      "waqiat": 1
+      "aqaid": 0,
+      "masail": 29,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 623,
-    "speechId": "t-120-sp-6",
-    "topicId": "t-120",
-    "topicOrder": 120,
-    "partNumber": 6,
-    "totalParts": 7,
-    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 6 از 7",
-    "estimatedMinutes": 60,
-    "wordCount": 4101,
+    "speechId": "t-117-sp-11",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 11,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 11 از 12",
+    "estimatedMinutes": 59,
+    "wordCount": 3539,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
-      "aqaid": 1,
-      "masail": 3,
-      "waqiat": 1
+      "aqaid": 0,
+      "masail": 18,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 624,
-    "speechId": "t-120-sp-7",
-    "topicId": "t-120",
-    "topicOrder": 120,
-    "partNumber": 7,
-    "totalParts": 7,
-    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 7 از 7",
-    "estimatedMinutes": 50,
-    "wordCount": 1357,
+    "speechId": "t-117-sp-12",
+    "topicId": "t-117",
+    "topicOrder": 117,
+    "partNumber": 12,
+    "totalParts": 12,
+    "title": "اقارب، ہمسایہ اور ذمی کے لیے وصیت — حصہ 12 از 12",
+    "estimatedMinutes": 51,
+    "wordCount": 3088,
     "counts": {
       "ayat": 0,
       "ahadith": 0,
-      "aqaid": 1,
-      "masail": 1,
-      "waqiat": 0
+      "aqaid": 0,
+      "masail": 36,
+      "waqiat": 2
     }
   },
   {
     "globalOrder": 625,
-    "speechId": "t-121-sp-1",
-    "topicId": "t-121",
-    "topicOrder": 121,
+    "speechId": "t-118-sp-1",
+    "topicId": "t-118",
+    "topicOrder": 118,
     "partNumber": 1,
-    "totalParts": 3,
-    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 1 از 3",
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 1 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 3971,
+    "wordCount": 4619,
     "counts": {
       "ayat": 1,
-      "ahadith": 13,
+      "ahadith": 5,
       "aqaid": 1,
-      "masail": 23,
+      "masail": 5,
       "waqiat": 1
     }
   },
   {
     "globalOrder": 626,
-    "speechId": "t-121-sp-2",
-    "topicId": "t-121",
-    "topicOrder": 121,
+    "speechId": "t-118-sp-2",
+    "topicId": "t-118",
+    "topicOrder": 118,
     "partNumber": 2,
-    "totalParts": 3,
-    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 2 از 3",
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 2 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 4724,
+    "wordCount": 3705,
     "counts": {
-      "ayat": 1,
-      "ahadith": 8,
+      "ayat": 0,
+      "ahadith": 2,
       "aqaid": 1,
-      "masail": 65,
-      "waqiat": 1
+      "masail": 12,
+      "waqiat": 0
     }
   },
   {
     "globalOrder": 627,
-    "speechId": "t-121-sp-3",
-    "topicId": "t-121",
-    "topicOrder": 121,
+    "speechId": "t-118-sp-3",
+    "topicId": "t-118",
+    "topicOrder": 118,
     "partNumber": 3,
-    "totalParts": 3,
-    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 3 از 3",
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 3 از 13",
     "estimatedMinutes": 55,
-    "wordCount": 3323,
+    "wordCount": 3275,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 29,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 628,
+    "speechId": "t-118-sp-4",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 4,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 4 از 13",
+    "estimatedMinutes": 59,
+    "wordCount": 3556,
     "counts": {
       "ayat": 0,
-      "ahadith": 3,
-      "aqaid": 0,
+      "ahadith": 1,
+      "aqaid": 1,
       "masail": 25,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 628,
-    "speechId": "t-122-sp-1",
-    "topicId": "t-122",
-    "topicOrder": 122,
-    "partNumber": 1,
-    "totalParts": 1,
-    "title": "عصبات اور حجب کا بیان",
-    "estimatedMinutes": 59,
-    "wordCount": 3524,
+    "globalOrder": 629,
+    "speechId": "t-118-sp-5",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 5,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 5 از 13",
+    "estimatedMinutes": 60,
+    "wordCount": 3687,
     "counts": {
       "ayat": 1,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 56,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 629,
-    "speechId": "t-123-sp-1",
-    "topicId": "t-123",
-    "topicOrder": 123,
-    "partNumber": 1,
-    "totalParts": 3,
-    "title": "عول، تخارج، رد اور مناسخہ — حصہ 1 از 3",
-    "estimatedMinutes": 56,
-    "wordCount": 3338,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
+      "ahadith": 1,
       "aqaid": 1,
-      "masail": 23,
+      "masail": 21,
       "waqiat": 0
     }
   },
   {
     "globalOrder": 630,
-    "speechId": "t-123-sp-2",
-    "topicId": "t-123",
-    "topicOrder": 123,
-    "partNumber": 2,
-    "totalParts": 3,
-    "title": "عول، تخارج، رد اور مناسخہ — حصہ 2 از 3",
-    "estimatedMinutes": 50,
-    "wordCount": 2954,
+    "speechId": "t-118-sp-6",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 6,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 6 از 13",
+    "estimatedMinutes": 60,
+    "wordCount": 4999,
     "counts": {
       "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 19,
-      "waqiat": 0
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 9,
+      "waqiat": 1
     }
   },
   {
     "globalOrder": 631,
-    "speechId": "t-123-sp-3",
-    "topicId": "t-123",
-    "topicOrder": 123,
-    "partNumber": 3,
-    "totalParts": 3,
-    "title": "عول، تخارج، رد اور مناسخہ — حصہ 3 از 3",
-    "estimatedMinutes": 51,
-    "wordCount": 3032,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 10,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 632,
-    "speechId": "t-124-sp-1",
-    "topicId": "t-124",
-    "topicOrder": 124,
-    "partNumber": 1,
-    "totalParts": 2,
-    "title": "ذوی الارحام کی وراثت — حصہ 1 از 2",
-    "estimatedMinutes": 52,
-    "wordCount": 3143,
-    "counts": {
-      "ayat": 0,
-      "ahadith": 0,
-      "aqaid": 0,
-      "masail": 13,
-      "waqiat": 0
-    }
-  },
-  {
-    "globalOrder": 633,
-    "speechId": "t-124-sp-2",
-    "topicId": "t-124",
-    "topicOrder": 124,
-    "partNumber": 2,
-    "totalParts": 2,
-    "title": "ذوی الارحام کی وراثت — حصہ 2 از 2",
+    "speechId": "t-118-sp-7",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 7,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 7 از 13",
     "estimatedMinutes": 50,
-    "wordCount": 3007,
+    "wordCount": 2785,
     "counts": {
-      "ayat": 0,
-      "ahadith": 0,
+      "ayat": 1,
+      "ahadith": 2,
       "aqaid": 0,
       "masail": 11,
       "waqiat": 0
     }
   },
   {
-    "globalOrder": 634,
-    "speechId": "t-125-sp-1",
-    "topicId": "t-125",
-    "topicOrder": 125,
-    "partNumber": 1,
-    "totalParts": 2,
-    "title": "خنثیٰ، حمل، مفقود اور مرتد کی میراث — حصہ 1 از 2",
-    "estimatedMinutes": 58,
-    "wordCount": 3487,
+    "globalOrder": 632,
+    "speechId": "t-118-sp-8",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 8,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 8 از 13",
+    "estimatedMinutes": 60,
+    "wordCount": 3573,
     "counts": {
-      "ayat": 1,
-      "ahadith": 0,
+      "ayat": 0,
+      "ahadith": 1,
       "aqaid": 1,
-      "masail": 17,
+      "masail": 18,
       "waqiat": 1
     }
   },
   {
+    "globalOrder": 633,
+    "speechId": "t-118-sp-9",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 9,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 9 از 13",
+    "estimatedMinutes": 57,
+    "wordCount": 3439,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 19,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 634,
+    "speechId": "t-118-sp-10",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 10,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 10 از 13",
+    "estimatedMinutes": 56,
+    "wordCount": 3357,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 2,
+      "aqaid": 1,
+      "masail": 14,
+      "waqiat": 0
+    }
+  },
+  {
     "globalOrder": 635,
-    "speechId": "t-125-sp-2",
-    "topicId": "t-125",
-    "topicOrder": 125,
-    "partNumber": 2,
-    "totalParts": 2,
-    "title": "خنثیٰ، حمل، مفقود اور مرتد کی میراث — حصہ 2 از 2",
+    "speechId": "t-118-sp-11",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 11,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 11 از 13",
     "estimatedMinutes": 60,
-    "wordCount": 3581,
+    "wordCount": 3650,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 26,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 636,
+    "speechId": "t-118-sp-12",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 12,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 12 از 13",
+    "estimatedMinutes": 57,
+    "wordCount": 3395,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 1,
+      "aqaid": 1,
+      "masail": 18,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 637,
+    "speechId": "t-118-sp-13",
+    "topicId": "t-118",
+    "topicOrder": 118,
+    "partNumber": 13,
+    "totalParts": 13,
+    "title": "علمِ فقہ اور طبقاتِ فقہاء — حصہ 13 از 13",
+    "estimatedMinutes": 50,
+    "wordCount": 2541,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 1,
+      "aqaid": 0,
+      "masail": 19,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 638,
+    "speechId": "t-119-sp-1",
+    "topicId": "t-119",
+    "topicOrder": 119,
+    "partNumber": 1,
+    "totalParts": 4,
+    "title": "اجتہاد، تقلید اور آدابِ مفتی و فتویٰ — حصہ 1 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 6126,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 3,
+      "aqaid": 1,
+      "masail": 8,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 639,
+    "speechId": "t-119-sp-2",
+    "topicId": "t-119",
+    "topicOrder": 119,
+    "partNumber": 2,
+    "totalParts": 4,
+    "title": "اجتہاد، تقلید اور آدابِ مفتی و فتویٰ — حصہ 2 از 4",
+    "estimatedMinutes": 50,
+    "wordCount": 1837,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 18,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 640,
+    "speechId": "t-119-sp-3",
+    "topicId": "t-119",
+    "topicOrder": 119,
+    "partNumber": 3,
+    "totalParts": 4,
+    "title": "اجتہاد، تقلید اور آدابِ مفتی و فتویٰ — حصہ 3 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 4161,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 21,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 641,
+    "speechId": "t-119-sp-4",
+    "topicId": "t-119",
+    "topicOrder": 119,
+    "partNumber": 4,
+    "totalParts": 4,
+    "title": "اجتہاد، تقلید اور آدابِ مفتی و فتویٰ — حصہ 4 از 4",
+    "estimatedMinutes": 50,
+    "wordCount": 1809,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 24,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 642,
+    "speechId": "t-120-sp-1",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 1,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 1 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 6533,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 3,
+      "aqaid": 1,
+      "masail": 4,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 643,
+    "speechId": "t-120-sp-2",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 2,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 2 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3937,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 3,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 644,
+    "speechId": "t-120-sp-3",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 3,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 3 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 2644,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 10,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 645,
+    "speechId": "t-120-sp-4",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 4,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 4 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 3966,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 12,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 646,
+    "speechId": "t-120-sp-5",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 5,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 5 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 2372,
     "counts": {
       "ayat": 1,
       "ahadith": 0,
       "aqaid": 0,
-      "masail": 13,
+      "masail": 28,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 647,
+    "speechId": "t-120-sp-6",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 6,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 6 از 9",
+    "estimatedMinutes": 60,
+    "wordCount": 4302,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 31,
       "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 648,
+    "speechId": "t-120-sp-7",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 7,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 7 از 9",
+    "estimatedMinutes": 54,
+    "wordCount": 3259,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 30,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 649,
+    "speechId": "t-120-sp-8",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 8,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 8 از 9",
+    "estimatedMinutes": 56,
+    "wordCount": 3382,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 24,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 650,
+    "speechId": "t-120-sp-9",
+    "topicId": "t-120",
+    "topicOrder": 120,
+    "partNumber": 9,
+    "totalParts": 9,
+    "title": "بنیادی فقہی قواعد اور تخفیفاتِ شرعیہ — حصہ 9 از 9",
+    "estimatedMinutes": 50,
+    "wordCount": 2193,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 36,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 651,
+    "speechId": "t-121-sp-1",
+    "topicId": "t-121",
+    "topicOrder": 121,
+    "partNumber": 1,
+    "totalParts": 5,
+    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 1 از 5",
+    "estimatedMinutes": 58,
+    "wordCount": 3496,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 10,
+      "aqaid": 1,
+      "masail": 21,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 652,
+    "speechId": "t-121-sp-2",
+    "topicId": "t-121",
+    "topicOrder": 121,
+    "partNumber": 2,
+    "totalParts": 5,
+    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 2 از 5",
+    "estimatedMinutes": 50,
+    "wordCount": 2959,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 7,
+      "aqaid": 0,
+      "masail": 57,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 653,
+    "speechId": "t-121-sp-3",
+    "topicId": "t-121",
+    "topicOrder": 121,
+    "partNumber": 3,
+    "totalParts": 5,
+    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 3 از 5",
+    "estimatedMinutes": 60,
+    "wordCount": 4292,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 4,
+      "aqaid": 1,
+      "masail": 31,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 654,
+    "speechId": "t-121-sp-4",
+    "topicId": "t-121",
+    "topicOrder": 121,
+    "partNumber": 4,
+    "totalParts": 5,
+    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 4 از 5",
+    "estimatedMinutes": 50,
+    "wordCount": 2822,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 1,
+      "aqaid": 0,
+      "masail": 29,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 655,
+    "speechId": "t-121-sp-5",
+    "topicId": "t-121",
+    "topicOrder": 121,
+    "partNumber": 5,
+    "totalParts": 5,
+    "title": "ترکہ، حقوق اور اصحابِ فرائض — حصہ 5 از 5",
+    "estimatedMinutes": 50,
+    "wordCount": 2720,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 2,
+      "aqaid": 0,
+      "masail": 50,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 656,
+    "speechId": "t-122-sp-1",
+    "topicId": "t-122",
+    "topicOrder": 122,
+    "partNumber": 1,
+    "totalParts": 1,
+    "title": "عصبات اور حجب کا بیان",
+    "estimatedMinutes": 60,
+    "wordCount": 4218,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 74,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 657,
+    "speechId": "t-123-sp-1",
+    "topicId": "t-123",
+    "topicOrder": 123,
+    "partNumber": 1,
+    "totalParts": 4,
+    "title": "عول، تخارج، رد اور مناسخہ — حصہ 1 از 4",
+    "estimatedMinutes": 60,
+    "wordCount": 3662,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 26,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 658,
+    "speechId": "t-123-sp-2",
+    "topicId": "t-123",
+    "topicOrder": 123,
+    "partNumber": 2,
+    "totalParts": 4,
+    "title": "عول، تخارج، رد اور مناسخہ — حصہ 2 از 4",
+    "estimatedMinutes": 58,
+    "wordCount": 3505,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 19,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 659,
+    "speechId": "t-123-sp-3",
+    "topicId": "t-123",
+    "topicOrder": 123,
+    "partNumber": 3,
+    "totalParts": 4,
+    "title": "عول، تخارج، رد اور مناسخہ — حصہ 3 از 4",
+    "estimatedMinutes": 57,
+    "wordCount": 3410,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 36,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 660,
+    "speechId": "t-123-sp-4",
+    "topicId": "t-123",
+    "topicOrder": 123,
+    "partNumber": 4,
+    "totalParts": 4,
+    "title": "عول، تخارج، رد اور مناسخہ — حصہ 4 از 4",
+    "estimatedMinutes": 57,
+    "wordCount": 3414,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 67,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 661,
+    "speechId": "t-124-sp-1",
+    "topicId": "t-124",
+    "topicOrder": 124,
+    "partNumber": 1,
+    "totalParts": 3,
+    "title": "ذوی الارحام کی وراثت — حصہ 1 از 3",
+    "estimatedMinutes": 58,
+    "wordCount": 3458,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 15,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 662,
+    "speechId": "t-124-sp-2",
+    "topicId": "t-124",
+    "topicOrder": 124,
+    "partNumber": 2,
+    "totalParts": 3,
+    "title": "ذوی الارحام کی وراثت — حصہ 2 از 3",
+    "estimatedMinutes": 57,
+    "wordCount": 3398,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 24,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 663,
+    "speechId": "t-124-sp-3",
+    "topicId": "t-124",
+    "topicOrder": 124,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "ذوی الارحام کی وراثت — حصہ 3 از 3",
+    "estimatedMinutes": 57,
+    "wordCount": 3400,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 59,
+      "waqiat": 0
+    }
+  },
+  {
+    "globalOrder": 664,
+    "speechId": "t-125-sp-1",
+    "topicId": "t-125",
+    "topicOrder": 125,
+    "partNumber": 1,
+    "totalParts": 3,
+    "title": "خنثیٰ، حمل، مفقود اور مرتد کی میراث — حصہ 1 از 3",
+    "estimatedMinutes": 52,
+    "wordCount": 3134,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 0,
+      "aqaid": 1,
+      "masail": 16,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 665,
+    "speechId": "t-125-sp-2",
+    "topicId": "t-125",
+    "topicOrder": 125,
+    "partNumber": 2,
+    "totalParts": 3,
+    "title": "خنثیٰ، حمل، مفقود اور مرتد کی میراث — حصہ 2 از 3",
+    "estimatedMinutes": 60,
+    "wordCount": 3934,
+    "counts": {
+      "ayat": 1,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 14,
+      "waqiat": 1
+    }
+  },
+  {
+    "globalOrder": 666,
+    "speechId": "t-125-sp-3",
+    "topicId": "t-125",
+    "topicOrder": 125,
+    "partNumber": 3,
+    "totalParts": 3,
+    "title": "خنثیٰ، حمل، مفقود اور مرتد کی میراث — حصہ 3 از 3",
+    "estimatedMinutes": 50,
+    "wordCount": 2258,
+    "counts": {
+      "ayat": 0,
+      "ahadith": 0,
+      "aqaid": 0,
+      "masail": 21,
+      "waqiat": 0
     }
   }
 ];

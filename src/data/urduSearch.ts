@@ -6,17 +6,18 @@ const URDU_STOPWORDS = new Set([
   'اپنی', 'کر', 'کرنا', 'کرنے', 'کرتا', 'کرتی', 'دیا', 'دینا', 'دینے', 'لیا', 'لینا', 'لینے',
   'گیا', 'جانا', 'جانے', 'والا', 'والی', 'والے', 'بارے', 'متعلق', 'حکم', 'شریعت', 'شرعی', 'بتائیں',
   'بتائیے', 'پوچھنا', 'مسئلہ', 'سوال', 'جواب', 'اگر', 'بھی', 'ہی', 'نہ', 'نہیں',
-  'کچھ', 'کسی', 'کوئی', 'سب', 'طرح', 'پھر',
+  'کچھ', 'کسی', 'کوئی', 'سب', 'طرح', 'پھر', 'دیتا', 'دیتی', 'دیتے', 'دے', 'لے', 'لیتے',
 ]);
 
-// Directional / ruling modifier words: don't require them, but boost matches that include them near hits
+// Directional / ruling modifier words: boost matches that include them near hits
 const OPTIONAL_CONTEXT_WORDS = new Set([
-  'بعد', 'پہلے', 'درست', 'جائز', 'ناجائز', 'مکروہ', 'حرام', 'واجب', 'فرض', 'سنت', 'مستحب',
+  'بعد', 'پہلے', 'درمیان', 'دوران', 'بغیر', 'ساتھ', 'درست', 'جائز', 'ناجائز',
+  'مکروہ', 'حرام', 'واجب', 'فرض', 'سنت', 'مستحب',
 ]);
 
 const FIQH_SYNONYM_GROUPS: string[][] = [
-  ['میت', 'مردہ', 'فوت', 'انتقال', 'دفن', 'مرنے', 'مرتا', 'مرجائے'],
-  ['غسل', 'نہانا', 'نہانے', 'نہائے', 'نہلانا', 'نہلانے', 'نہلایا', 'نہلائے'],
+  ['میت', 'مردہ', 'فوت', 'انتقال', 'مرنے', 'مرتا', 'مرجائے'],
+  ['غسل', 'نہانا', 'نہانے', 'نہائے', 'نہایا', 'نہلانا', 'نہلانے', 'نہلایا', 'نہلائے'],
   ['وضو', 'طہارت', 'استنجا'],
   ['نماز', 'صلاۃ', 'صلوۃ', 'رکعت', 'سجدہ', 'قیام', 'جماعت'],
   ['روزہ', 'صوم', 'افطار', 'سحری', 'رمضان', 'کفارہ'],
@@ -39,7 +40,7 @@ const FIQH_SYNONYM_GROUPS: string[][] = [
 ];
 
 const RULING_SIGNAL_WORDS = [
-  'مستحب', 'مسنون', 'سنت', 'فرض', 'واجب', 'حرام', 'مکروہ', 'جائز', 'ناجائز', 'فاسد', 'باطل',
+  'مستحب', 'مسنون', 'سنت', 'فرض', 'واجب', 'حرام', 'مکروہ', 'جائز', 'ناجائز', 'فاسد', 'باطل', 'مباح',
 ];
 
 export function normalizeUrdu(str: string): string {
@@ -93,16 +94,18 @@ export function parseUrduQuery(query: string): UrduSearchQuery {
       : rawWords.filter((w) => w.length >= 2);
 
   const concepts: string[][] = [];
-  const seenGroupHeads = new Set<string>();
+  const seenGroupKeys = new Set<string>();
   const rawTerms: string[] = [];
 
   for (const w of wordsToUse) {
     if (!rawTerms.includes(w)) rawTerms.push(w);
     const grp = TERM_TO_GROUP.get(w);
     if (grp) {
-      const head = grp[0];
-      if (!seenGroupHeads.has(head)) {
-        seenGroupHeads.add(head);
+      // Keep distinct user words separate even if they share a broad domain group
+      // (e.g. "غسل" and "نہانا" in "میت کو غسل دینے کے بعد نہانا")
+      const key = `${grp[0]}:${w}`;
+      if (!seenGroupKeys.has(key)) {
+        seenGroupKeys.add(key);
         concepts.push([w, ...grp.filter((x) => x !== w)]);
       }
     } else {
@@ -121,19 +124,45 @@ export function parseUrduQuery(query: string): UrduSearchQuery {
   return { concepts, rawTerms, contextModifiers };
 }
 
+const WORD_CHAR_RE = /[\u0600-\u06FFa-z0-9]/;
+
+function isWordBoundaryTrailing(normHay: string, end: number, termLen: number): boolean {
+  if (end >= normHay.length) return true;
+  const next = normHay[end];
+  if (!WORD_CHAR_RE.test(next)) return true;
+  if (termLen >= 3) {
+    const next2 = normHay[end + 1] ?? ' ';
+    if ((next === 'ے' || next === 'ی' || next === 'ا') && !WORD_CHAR_RE.test(next2)) {
+      return true;
+    }
+    const two = normHay.slice(end, end + 2);
+    const next3 = normHay[end + 2] ?? ' ';
+    if ((two === 'وں' || two === 'یں' || two === 'ات') && !WORD_CHAR_RE.test(next3)) {
+      return true;
+    }
+  }
+  return false;
+}
+
 function findWordPositions(normHay: string, term: string): number[] {
   const positions: number[] = [];
   let idx = normHay.indexOf(term);
   while (idx >= 0) {
     const prev = idx > 0 ? normHay[idx - 1] : ' ';
-    const isUrduChar = /[\u0600-\u06FFa-z0-9]/.test(prev);
-    if (!isUrduChar) {
+    if (!WORD_CHAR_RE.test(prev) && isWordBoundaryTrailing(normHay, idx + term.length, term.length)) {
       positions.push(idx);
-      if (positions.length >= 8) break;
+      if (positions.length >= 10) break;
     }
     idx = normHay.indexOf(term, idx + term.length);
   }
   return positions;
+}
+
+export interface UrduMatchEvaluation {
+  matchedConcepts: number;
+  score: number;
+  bestCenter: number;
+  minSpread: number;
 }
 
 export function evaluateUrduMatch(
@@ -141,9 +170,9 @@ export function evaluateUrduMatch(
   phraseNorm: string,
   concepts: string[][],
   parsed?: UrduSearchQuery
-): { matchedConcepts: number; score: number; bestCenter: number } {
+): UrduMatchEvaluation {
   if (!phraseNorm || concepts.length === 0) {
-    return { matchedConcepts: 1, score: 1, bestCenter: 0 };
+    return { matchedConcepts: 1, score: 1, bestCenter: 0, minSpread: 0 };
   }
   const normHay = normalizeUrdu(rawText);
 
@@ -151,8 +180,9 @@ export function evaluateUrduMatch(
   if (exactIdx >= 0) {
     return {
       matchedConcepts: concepts.length,
-      score: 700 + concepts.length * 100,
+      score: 900 + concepts.length * 100,
       bestCenter: exactIdx,
+      minSpread: 0,
     };
   }
 
@@ -160,6 +190,7 @@ export function evaluateUrduMatch(
   let totalVariantHits = 0;
   let exactWordBonus = 0;
   const conceptPosLists: number[][] = [];
+  const usedPositions = new Set<number>();
 
   for (const grp of concepts) {
     const allHitsForConcept: number[] = [];
@@ -168,130 +199,153 @@ export function evaluateUrduMatch(
       const pts = findWordPositions(normHay, term);
       if (pts.length > 0) {
         totalVariantHits += 1;
-        if (i === 0) exactWordBonus += 24;
+        if (i === 0) exactWordBonus += 32;
         allHitsForConcept.push(...pts);
       }
     }
     if (allHitsForConcept.length > 0) {
+      // If two concepts share the same synonym group (e.g. "غسل" and "نہانا"),
+      // prefer distinct occurrence positions when checking spread
+      const distinctPts = allHitsForConcept.filter((p) => !usedPositions.has(p));
+      const chosenPts = distinctPts.length > 0 ? distinctPts : allHitsForConcept;
+      usedPositions.add(chosenPts[0]);
       matchedConcepts += 1;
-      conceptPosLists.push(allHitsForConcept);
+      conceptPosLists.push(chosenPts);
     }
   }
 
   if (matchedConcepts === 0) {
-    return { matchedConcepts: 0, score: 0, bestCenter: 0 };
+    return { matchedConcepts: 0, score: 0, bestCenter: 0, minSpread: 999999 };
   }
 
-  // Distinct raw user word hits bonus (rewards texts hitting more of the user's exact words even if in same concept group)
   let rawTermMatchCount = 0;
-  const rawPosLists: number[][] = [];
   if (parsed && parsed.rawTerms.length > 0) {
     for (const rt of parsed.rawTerms) {
-      const pts = findWordPositions(normHay, rt);
-      if (pts.length > 0) {
+      if (findWordPositions(normHay, rt).length > 0) {
         rawTermMatchCount += 1;
-        rawPosLists.push(pts);
       }
     }
   }
 
-  let minSpread = 999999;
+  let minSpread = 0;
   let bestCenter = conceptPosLists[0][0];
   let hasAdjacentModifier = false;
 
   if (conceptPosLists.length >= 2) {
-    for (let a = 0; a < conceptPosLists.length; a++) {
-      for (let b = a + 1; b < conceptPosLists.length; b++) {
-        for (const p1 of conceptPosLists[a]) {
-          for (const p2 of conceptPosLists[b]) {
-            const sp = Math.abs(p1 - p2);
-            const mid = Math.floor((p1 + p2) / 2);
-            let localModHit = false;
-            if (parsed && parsed.contextModifiers.length > 0 && sp <= 140) {
-              const localSlice = normHay.slice(Math.max(0, mid - 50), mid + 70);
-              localModHit = parsed.contextModifiers.some((mod) =>
-                localSlice.includes(mod)
-              );
-            }
-            if (
-              (localModHit && !hasAdjacentModifier && sp <= 140) ||
-              (localModHit === hasAdjacentModifier && sp < minSpread)
-            ) {
-              minSpread = sp;
-              bestCenter = mid;
-              if (localModHit) hasAdjacentModifier = true;
-            }
+    minSpread = 999999;
+    // Find tightest window covering all matched concepts
+    for (const anchor of conceptPosLists[0]) {
+      let lo = anchor;
+      let hi = anchor;
+      for (let cIdx = 1; cIdx < conceptPosLists.length; cIdx++) {
+        let closest = conceptPosLists[cIdx][0];
+        let bestDist = Math.abs(closest - anchor);
+        for (const p of conceptPosLists[cIdx]) {
+          const d = Math.abs(p - anchor);
+          if (d < bestDist) {
+            bestDist = d;
+            closest = p;
           }
         }
+        if (closest < lo) lo = closest;
+        if (closest > hi) hi = closest;
+      }
+      const span = hi - lo;
+      const mid = Math.floor((lo + hi) / 2);
+      let localModHit = false;
+      if (parsed && parsed.contextModifiers.length > 0 && span <= 150) {
+        const localSlice = normHay.slice(Math.max(0, lo - 45), hi + 65);
+        localModHit = parsed.contextModifiers.some((mod) => localSlice.includes(mod));
+      }
+      if (
+        (localModHit && !hasAdjacentModifier && span <= 150) ||
+        (localModHit === hasAdjacentModifier && span < minSpread)
+      ) {
+        minSpread = span;
+        bestCenter = mid;
+        if (localModHit) hasAdjacentModifier = true;
       }
     }
   }
 
+  // Strongly reward tight same-sentence matches; penalize wide cross-paragraph scatter
   const proximityBonus =
-    minSpread <= 45
-      ? 140
+    minSpread <= 55
+      ? 190
       : minSpread <= 110
-      ? 95
-      : minSpread <= 220
-      ? 55
-      : minSpread <= 420
-      ? 20
-      : 0;
+      ? 135
+      : minSpread <= 185
+      ? 75
+      : minSpread <= 280
+      ? 15
+      : -120;
 
   let rulingBonus = 0;
   const windowText = normHay.slice(
-    Math.max(0, bestCenter - 120),
-    bestCenter + 220
+    Math.max(0, bestCenter - 110),
+    bestCenter + 190
   );
   for (const rw of RULING_SIGNAL_WORDS) {
     if (windowText.includes(rw)) {
-      rulingBonus += 15;
+      rulingBonus += 25;
       break;
     }
   }
 
-  // Boost optional modifier words (e.g., "بعد", "پہلے", "جائز") appearing right near the cluster
-  let modifierBonus = hasAdjacentModifier ? 65 : 0;
+  let modifierBonus = hasAdjacentModifier ? 95 : 0;
   if (!hasAdjacentModifier && parsed && parsed.contextModifiers.length > 0) {
     for (const mod of parsed.contextModifiers) {
       if (windowText.includes(mod)) {
-        modifierBonus += 35;
+        modifierBonus += 45;
       }
     }
   }
 
   const score =
-    matchedConcepts * 150 +
-    rawTermMatchCount * 10 +
-    totalVariantHits * 8 +
+    matchedConcepts * 160 +
+    rawTermMatchCount * 35 +
+    totalVariantHits * 6 +
     exactWordBonus +
     proximityBonus +
     modifierBonus +
     rulingBonus;
 
-  return { matchedConcepts, score, bestCenter };
+  return { matchedConcepts, score, bestCenter, minSpread };
 }
 
 export function buildSmartSnippet(text: string, bestCenter: number): string {
-  if (text.length <= 360) return text;
-  let start = Math.max(0, bestCenter - 85);
-  if (start > 0) {
-    // Prefer snapping backward to a Urdu full stop or comma within 95 chars before bestCenter
-    const lookbackStart = Math.max(0, bestCenter - 110);
-    const segment = text.slice(lookbackStart, bestCenter);
-    const periodIdx = segment.lastIndexOf('۔');
-    if (periodIdx >= 0) {
-      start = lookbackStart + periodIdx + 1;
-      while (start < text.length && text[start] === ' ') start += 1;
-    } else {
-      const sp = text.indexOf(' ', start);
-      if (sp > 0 && sp - start < 25) start = sp + 1;
-    }
+  if (text.length <= 240) return text;
+  const safeCenter = Math.max(0, Math.min(text.length - 1, bestCenter));
+  const lookbackStart = Math.max(0, safeCenter - 110);
+  const before = text.slice(lookbackStart, safeCenter);
+  const lastSep = Math.max(
+    before.lastIndexOf('۔'),
+    before.lastIndexOf('؟'),
+    before.lastIndexOf('،')
+  );
+  let start = 0;
+  if (lastSep >= 0) {
+    start = lookbackStart + lastSep + 1;
+    while (start < text.length && text[start] === ' ') start += 1;
+  } else if (lookbackStart > 0) {
+    const sp = text.indexOf(' ', lookbackStart);
+    start = sp > 0 && sp < safeCenter ? sp + 1 : lookbackStart;
   }
-  let end = Math.min(text.length, start + 360);
-  if (end < text.length) {
+
+  // Guarantee bestCenter + ruling fits cleanly inside the 240-char window
+  if (safeCenter - start > 110) {
+    const sp = text.indexOf(' ', Math.max(0, safeCenter - 90));
+    start = sp > 0 && sp < safeCenter ? sp + 1 : Math.max(0, safeCenter - 90);
+  }
+
+  const minEnd = Math.min(text.length, safeCenter + 120);
+  const maxEnd = Math.min(text.length, Math.max(minEnd, start + 240));
+  const afterSlice = text.slice(start, maxEnd);
+  const firstEnd = afterSlice.indexOf('۔', Math.max(50, safeCenter - start + 30));
+  let end = firstEnd >= 0 ? start + firstEnd + 1 : maxEnd;
+  if (end < text.length && firstEnd < 0) {
     const sp = text.lastIndexOf(' ', end);
-    if (sp > start + 180) end = sp;
+    if (sp > safeCenter + 30) end = sp;
   }
   return `${start > 0 ? '…' : ''}${text.slice(start, end)}${end < text.length ? '…' : ''}`;
 }

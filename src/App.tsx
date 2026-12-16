@@ -109,7 +109,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#020814] text-white font-nastaliq">
       {/* Dedicated Mobile Display Shell */}
-      <div className="mx-auto flex min-h-screen max-w-lg flex-col bg-gradient-to-b from-[#040D1E] via-[#061124] to-[#050E20] sm:border-x sm:border-[#E5C158]/20 sm:shadow-2xl pb-16">
+      <div className="mx-auto flex min-h-screen max-w-lg flex-col overflow-x-hidden bg-gradient-to-b from-[#040D1E] via-[#061124] to-[#050E20] sm:border-x sm:border-[#E5C158]/20 sm:shadow-2xl pb-20">
         <TopBar
           activeSection={activeNavSection}
           bookmarkCount={bookmarks.length}
@@ -140,15 +140,15 @@ export default function App() {
           onOpenBookmarks={() => setIsBookmarksOpen(true)}
         />
 
-        <main className="flex-1">
+        <main className="flex-1 min-w-0">
           {view === 'home' && (
             <>
               {/* Main Page Header: بہارِ شریعت ۲۰۲۷ with PDF File access on the left */}
               <section className="px-4 pt-5 pb-4">
                 <div className="rounded-2xl border border-[#E5C158]/30 bg-gradient-to-b from-[#0C2044] to-[#081733] px-4 py-5 text-center shadow-lg">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="w-[74px] shrink-0" aria-hidden="true" />
-                    <h1 className="flex-1 text-center text-2xl sm:text-3xl font-bold text-[#E5C158] leading-[2.0] text-balance">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="hidden sm:inline-block sm:w-[78px] shrink-0" aria-hidden="true" />
+                    <h1 className="flex-1 text-center text-xl sm:text-3xl font-bold text-[#E5C158] leading-[2.0] text-balance">
                       بہارِ شریعت ۲۰۲۷
                     </h1>
                     <button
@@ -158,7 +158,7 @@ export default function App() {
                         window.scrollTo({ top: 0, behavior: 'smooth' });
                       }}
                       title="مکمل کتاب (20jildall.pdf) دیکھیں یا ڈاؤنلوڈ کریں"
-                      className="cursor-pointer shrink-0 inline-flex h-8 items-center gap-1 rounded-lg border border-[#E5C158]/50 bg-[#0B1D3D] px-2.5 text-[11px] font-bold text-[#E5C158] transition-colors hover:border-[#E5C158] hover:bg-[#143266]"
+                      className="cursor-pointer shrink-0 inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[#E5C158]/50 bg-[#0B1D3D] px-2.5 py-1 text-[11px] font-bold leading-[1.6] text-[#E5C158] transition-colors hover:border-[#E5C158] hover:bg-[#143266]"
                     >
                       <FileDown className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       <span>کتاب PDF</span>
@@ -169,7 +169,7 @@ export default function App() {
                   <form onSubmit={handleHomeSearchSubmit} className="mt-4 text-right">
                     <label
                       htmlFor="kya-farmate-search"
-                      className="mb-1.5 block text-xs font-bold text-blue-100/90"
+                      className="mb-1.5 block text-xs font-bold leading-[1.85] text-blue-100/90"
                     >
                       کیا فرماتے ہیں علمائے کرام؟
                     </label>
@@ -183,12 +183,12 @@ export default function App() {
                         type="search"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
-                        placeholder="مسئلہ یا سوال تلاش کریں..."
-                        className="w-full rounded-xl border border-[#E5C158]/35 bg-[#061124] py-2.5 pr-9 pl-20 text-xs sm:text-sm font-bold text-white placeholder:text-blue-200/60 focus:border-[#E5C158] focus:outline-none"
+                        placeholder="شرعی مسئلہ یا سوال لکھیں..."
+                        className="w-full rounded-xl border border-[#E5C158]/35 bg-[#061124] py-2.5 pr-9 pl-20 text-xs sm:text-sm font-bold leading-[1.9] text-white placeholder:text-blue-200/60 focus:border-[#E5C158] focus:outline-none"
                       />
                       <button
                         type="submit"
-                        className="cursor-pointer absolute left-1.5 top-1/2 -translate-y-1/2 rounded-lg border border-[#E5C158] bg-[#143266] px-3 py-1 text-xs font-bold text-[#E5C158] hover:bg-[#1A3F80] whitespace-nowrap"
+                        className="cursor-pointer absolute left-1.5 top-1/2 -translate-y-1/2 rounded-lg border border-[#E5C158] bg-[#143266] px-3 py-1 text-xs font-bold leading-[1.6] text-[#E5C158] hover:bg-[#1A3F80]"
                       >
                         تلاش
                       </button>
